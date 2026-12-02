@@ -122,6 +122,38 @@ svg.bg .gt:not(.p):not(.d):not(.b):not(.hl) text{fill:var(--ink)!important;opaci
 </div>
 </div>
 <script>
+  (function() {
+  // 1. 網域鎖定：只允許在您的 GitHub Pages 網域下運作
+  const allowedHosts = ["canna720-hub.github.io", "localhost", "127.0.0.1", ""];
+  const currentHost = window.location.hostname;
+
+  if (!allowedHosts.includes(currentHost)) {
+    // 自動抓取目前檔案名稱（例如 ME.html 或 index.html），導回您網站上的對應頁面
+    const currentPath = window.location.pathname.split("/").pop() || "";
+    const targetUrl = "https://canna720-hub.github.io/pacidal101/" + currentPath.replace(".html", "");
+    
+    document.body.innerHTML = "<div style='text-align:center;padding:50px;font-family:serif;'>此為未經授權之複製頁面，正在導向至正版網站...</div>";
+    window.location.replace(targetUrl);
+    return;
+  }
+
+  // 2. 動態版權保護（自動依主題補回版權宣告）
+  window.addEventListener("DOMContentLoaded", function() {
+    const isRedMansion = window.location.pathname.toLowerCase().includes("red");
+    const brandKeyword = isRedMansion ? "LEE HUI-YUN" : "PACiDAL";
+    const copyrightText = isRedMansion
+      ? "課程概念、教學設計與內容編寫｜LEE HUI-YUN 使用 Claude 協作開發 © 2026 LEE HUI-YUN. All rights reserved."
+      : "版權所有 © 2026 PACiDAL HUMAN DESIGN．All rights reserved.";
+
+    const footerEl = document.querySelector("footer") || document.body;
+    if (!footerEl.innerText.includes(brandKeyword)) {
+      const guardDiv = document.createElement("div");
+      guardDiv.style.cssText = "text-align:center;font-size:12px;color:#888;margin:24px 0;";
+      guardDiv.textContent = copyrightText;
+      footerEl.appendChild(guardDiv);
+    }
+  });
+})();
 (function(){
  var ov=document.getElementById('hi-intro');if(!ov)return;
  var RM=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
