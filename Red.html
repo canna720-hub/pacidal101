@@ -1312,7 +1312,7 @@ ${GEN.map(([g,n,r])=>`<tr><th><span class="vt">${[...g].join("<br>")}</span></th
 ${CLAN.map(([t,sub,rows])=>`<section class="clan"><h3>${t}${sub?`<span class="nm" style="letter-spacing:0;margin-left:.5rem;font-weight:400">${sub}</span>`:""}</h3><div>${rows.map(([k,v])=>`<span class="ln"><b>${k}</b>${v}</span>`).join("")}</div></section>`).join("")}
 <section class="clan"><h3>各房丫鬟</h3><div class="maids">${MAIDS.map(([m,ms])=>`<b>${m}</b><span>${ms.map(n=>c(n)).join(" ")}</span>`).join("")}</div></section>
 </div>`;
-$("idx").addEventListener("click",e=>{const b=e.target.closest(".chip"); if(b&&!busy) show(+b.dataset.i);});
+$("idx").addEventListener("click",e=>{const b=e.target.closest(".chip"); if(!b||busy) return; setTab("qian"); show(+b.dataset.i); const top=$("slip").parentNode.querySelector(".kback")||$("slip"); window.scrollTo({top:top.getBoundingClientRect().top+scrollY,behavior:"instant"});});
 
 $("draw").addEventListener("click",draw);
 $("tube").addEventListener("click",draw);
@@ -1861,14 +1861,15 @@ function kitBlocks(oracleName){const ex=$("explain"),B=[{el:document.querySelect
 const kH3=el=>{const h=el.querySelector("h3");if(!h)return "";const c=h.cloneNode(true);c.querySelectorAll(".who,small").forEach(n=>n.remove());return c.textContent.trim();};
 
 /* ===== 新分頁：回目情節、相關知識 ===== */
-document.querySelector(".tabs").insertAdjacentHTML("beforeend",'<button role="tab" id="tab-hui" aria-selected="false" aria-controls="page-hui">回目情節</button><button role="tab" id="tab-know" aria-selected="false" aria-controls="page-know">相關知識</button>');
-document.querySelector(".note").insertAdjacentHTML("beforebegin",'<div id="page-hui" role="tabpanel" hidden><div class="kpage" id="huiPage"></div></div><div id="page-know" role="tabpanel" hidden><div class="kpage" id="knowPage"></div></div>');
-const KXTRA=["hui","know"];
+document.querySelector(".tabs").insertAdjacentHTML("beforeend",'<button role="tab" id="tab-hui" aria-selected="false" aria-controls="page-hui">回目情節</button><button role="tab" id="tab-know" aria-selected="false" aria-controls="page-know">相關知識</button><button role="tab" id="tab-tree" aria-selected="false" aria-controls="page-tree">家族世系表</button>');
+document.querySelector(".note").insertAdjacentHTML("beforebegin",'<div id="page-hui" role="tabpanel" hidden><div class="kpage" id="huiPage"></div></div><div id="page-know" role="tabpanel" hidden><div class="kpage" id="knowPage"></div></div><div id="page-tree" role="tabpanel" aria-labelledby="tab-tree" hidden><p class="sub">依輩分與家族排列，點名字可直接翻閱靈籤。</p></div>');$("page-tree").appendChild(document.querySelector("section.index"));
+const KXTRA=["hui","know","tree"];
 {const _st=setTab;setTab=function(t){KXTRA.forEach(k=>{$("page-"+k).hidden=k!==t;$("tab-"+k).setAttribute("aria-selected",String(k===t));});
   if(KXTRA.includes(t)){["qian","quiz","mbti","hua"].forEach(k=>{$("page-"+k).hidden=true;$("tab-"+k).setAttribute("aria-selected","false");});if(typeof updatePick==="function")updatePick();}
   else _st(t);
   if(window.KIT&&KIT.navRender)KIT.navRender();};}
-$("tab-hui").onclick=()=>setTab("hui");$("tab-know").onclick=()=>setTab("know");
+$("tab-hui").onclick=()=>setTab("hui");$("tab-know").onclick=()=>setTab("know");$("tab-tree").onclick=()=>setTab("tree");
+{const h='<div class="goto-tree" style="text-align:center;margin:2.2rem 0 .6rem"><button type="button" class="btn ghost goto-tree-btn">看家族世系表 →</button></div>';["page-qian","page-mbti"].forEach(id=>$(id).insertAdjacentHTML("beforeend",h));document.querySelectorAll(".goto-tree-btn").forEach(b=>b.onclick=()=>{setTab("tree");window.scrollTo({top:document.querySelector(".tabs").getBoundingClientRect().top+scrollY,behavior:"instant"});});}
 const kOpen=i=>{setTab("qian");show(i);};
 
 /* ===== 護眼、換籤、閱讀頁、截圖設定 ===== */
