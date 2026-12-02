@@ -1,0 +1,2299 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>炊金饌玉紅樓夢</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6EBD3; --bg2:#EEDDB8;
+  --lacquer:#A3201C; --lacquer-deep:#6E1210;
+  --gold:#B8871F; --paper:#FBF1D2; --ink:#2B1A10; --muted:#6B5440;
+  --bad:#3C4A57;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1E0F0C; --bg2:#2A1511;
+    --lacquer:#C23A2F; --lacquer-deep:#7A1A14;
+    --gold:#D9AE4A; --paper:#EFE0B8; --ink:#2B1A10; --muted:#C9B08C;
+    --bad:#8FA3B5;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1E0F0C; --bg2:#2A1511;
+  --lacquer:#C23A2F; --lacquer-deep:#7A1A14;
+  --gold:#D9AE4A; --paper:#EFE0B8; --ink:#2B1A10; --muted:#C9B08C;
+  --bad:#8FA3B5;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;min-height:100%;
+  background:
+    radial-gradient(circle at 50% 0%, var(--bg2), transparent 60%),
+    var(--bg);
+  color:var(--muted);
+  font-family:"Noto Serif TC","Songti TC","PMingLiU","MingLiU",serif;
+  line-height:1.8;
+}
+main{max-width:560px;margin:0 auto;padding:2.5rem 1.25rem 3rem;text-align:center}
+h1{
+  margin:0;font-size:clamp(2.6rem,11vw,3.6rem);font-weight:900;
+  color:var(--lacquer);letter-spacing:.35em;text-indent:.35em;line-height:1.2;
+}
+.sub{margin:.6rem 0 2rem;font-size:1rem}
+
+/* 籤筒 */
+.tube-wrap{position:relative;height:560px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-bottom:1.5rem}
+/* 籤筒：朱漆木作，直紋飾柱、上下線腳，仿廟中籤筒 */
+.shaker{position:relative;width:132px;height:176px;transform-origin:50% 100%;z-index:2}
+.tube{
+  position:absolute;inset:0;z-index:1;border:none;padding:0;cursor:pointer;
+  border-radius:6px 6px 8px 8px;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.42),rgba(0,0,0,0) 22%,rgba(255,235,220,.16) 42%,rgba(0,0,0,0) 62%,rgba(0,0,0,.46)),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 1.5px,rgba(255,220,200,.10) 1.5px 3px,transparent 3px 11px),
+    #8C1A17;
+}
+.tube::before{ /* 上緣線腳 */
+  content:"";position:absolute;left:-9px;right:-9px;top:-4px;height:18px;border-radius:9px;
+  background:linear-gradient(#C0392F,#8C1A17 55%,#5E0F0C);
+  box-shadow:0 2px 3px rgba(0,0,0,.35);
+}
+.tube::after{ /* 筒口 */
+  content:"";position:absolute;left:-4px;right:-4px;top:-9px;height:13px;border-radius:50%;
+  background:radial-gradient(ellipse at center,#240605 0 58%,#6B120F 60%,#A8261F 100%);
+}
+.tube .rim-b{ /* 下緣線腳 */
+  position:absolute;left:-9px;right:-9px;bottom:-6px;height:20px;border-radius:10px;
+  background:linear-gradient(#B5332A,#8C1A17 45%,#4F0B09);
+  box-shadow:0 4px 6px rgba(0,0,0,.35);
+}
+.tube span{ /* 金字匾額，仿籤櫃抽屜名牌 */
+  position:absolute;top:34px;bottom:30px;left:26px;right:26px;
+  display:flex;flex-direction:row-reverse;align-items:center;justify-content:center;gap:.3rem;
+  background:linear-gradient(#7A1512,#951D19);
+  border-radius:3px;
+  box-shadow:inset 0 0 0 2px #5A0E0B,inset 0 0 0 4px #A8261F,inset 0 0 0 5px rgba(212,166,70,.75),0 1px 0 rgba(255,220,200,.25);
+}
+.tube span em{
+  display:block;font-style:normal;font-weight:900;text-align:center;
+  font-size:1.55rem;line-height:1.15;
+  color:#E3B458;text-shadow:0 1px 0 rgba(0,0,0,.45);
+}
+/* 籤枝：長條竹片，一端削成葫蘆形並漆紅 */
+.sticks{position:absolute;bottom:128px;left:50%;transform:translateX(-50%);width:112px;height:240px;pointer-events:none;z-index:0}
+.sticks i{
+  position:absolute;bottom:0;width:18px;margin-left:-9px;height:var(--h);
+  transform-origin:50% 100%;transform:rotate(var(--r));font-style:normal;
+}
+.sticks i svg{display:block;width:100%;height:100%;overflow:visible}
+.sticks i.back{filter:brightness(.78) saturate(.95)}
+.shaker.stir .sticks i{animation:rattle .11s ease-in-out infinite alternate}
+.shaker.stir .sticks i:nth-child(3n){animation-delay:.04s}
+.shaker.stir .sticks i:nth-child(3n+1){animation-delay:.07s}
+@keyframes rattle{from{transform:rotate(calc(var(--r) - 2deg)) translateY(0)}to{transform:rotate(calc(var(--r) + 2.5deg)) translateY(-8px)}}
+.sticks i.picked{animation:none!important;z-index:3!important}
+@keyframes pop{0%{transform:rotate(var(--r)) translateY(0)}60%{transform:rotate(calc(var(--r) * .3)) translateY(-90px);opacity:1}100%{transform:rotate(0deg) translateY(-110px);opacity:0}}
+@keyframes shake{0%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}100%{transform:rotate(0)}}
+.tube:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+
+.btn{
+  font:inherit;font-weight:700;font-size:1.15rem;letter-spacing:.2em;
+  padding:.7rem 2.2rem;border-radius:999px;border:2px solid var(--lacquer);
+  background:var(--lacquer);color:#FFF4DC;cursor:pointer;
+}
+.btn.ghost{background:transparent;color:var(--lacquer)}
+.btn[disabled]{opacity:.5;cursor:default}
+
+/* 籤紙 */
+.slip{
+  display:none;margin:0 auto;background:var(--paper);color:var(--ink);
+  border:3px double var(--lacquer);padding:1.4rem 1.2rem 1.6rem;max-width:460px;
+  box-shadow:0 12px 30px rgba(60,20,10,.25);
+}
+.slip.show{display:block;animation:unfold .5s ease-out}
+@keyframes unfold{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.slip-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--lacquer);padding-bottom:.6rem}
+.no{font-size:1.1rem;font-weight:700;color:var(--lacquer)}
+.level{
+  font-size:1.3rem;font-weight:900;color:#FFF4DC;background:var(--lacquer);
+  padding:.1rem .8rem;letter-spacing:.2em;text-indent:.2em;
+}
+.level.xiong{background:#3C4A57}
+.level.shang{background:linear-gradient(#E3B458,#B8871F);color:#5A0E0B;box-shadow:0 0 0 2px #7A1512 inset}
+.poem{
+  display:flex;flex-direction:row-reverse;justify-content:center;gap:clamp(.9rem,4vw,1.4rem);
+  margin:1.4rem auto;font-size:clamp(1.3rem,5.6vw,1.6rem);font-weight:700;
+}
+.poem div{display:flex;flex-direction:column;align-items:center;line-height:1.4}
+.story{margin:.7rem 0 0;font-size:.95rem;color:var(--lacquer);letter-spacing:.1em}
+.oracle{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px solid var(--gold);background:rgba(184,135,31,.08)}
+.oracle-h{font-weight:900;font-size:1.1rem;color:var(--lacquer);letter-spacing:.3em;text-align:center}
+.oracle-t{font-weight:700;margin:.4rem 0 .2rem;text-align:center}
+.oracle-src{text-align:center;font-size:.9rem;color:var(--muted);margin-bottom:.2rem}
+.oracle p{margin:.4rem 0 0}
+.essay{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px solid var(--lacquer)}
+.essay-t{font-weight:700;margin:.4rem 0 .6rem;text-align:center;font-size:.95rem}
+.essay-k{margin-top:.7rem}
+.essay-k p{margin:.3rem 0 0;text-indent:2em}
+.tag{display:inline-block;font-size:.85rem;font-weight:700;color:#FFF4DC;background:var(--gold);padding:0 .6rem;letter-spacing:.1em}
+.modern{margin:.4rem 0 .2rem;padding:.6rem .8rem;background:rgba(184,135,31,.08)}
+.modern-h{font-weight:700;font-size:.95rem;color:var(--lacquer);margin-bottom:.2rem}
+.modern p{margin:.35rem 0 0}
+.media-note{font-size:.8rem;color:var(--muted);margin-top:.3rem!important}
+.mtag{display:inline-block;font-size:.8rem;border:1px solid var(--lacquer);color:var(--lacquer);padding:0 .35rem;margin-right:.4rem}
+.explain{text-align:left;font-size:1rem;line-height:1.9;border-top:1px solid var(--lacquer);padding-top:.8rem}
+.explain b{color:var(--lacquer)}
+.remedy{margin-top:.8rem;padding:.7rem .9rem;border-left:4px solid #3C4A57;background:rgba(60,74,87,.08)}
+.remedy b{color:#3C4A57}
+.again{margin-top:1.6rem;display:none;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.again.show{display:flex}
+.foot{margin-top:2.2rem;font-size:.85rem}
+@media (prefers-reduced-motion: reduce){
+  .shaker.stir .sticks i,.slip.show{animation:none}
+}
+
+.slip{--slip-muted:#5A4330}
+.cat{display:block;font-size:.95rem;font-weight:700;letter-spacing:.2em}
+.pname{display:block;margin:.15rem 0 .1rem;font-size:clamp(1.9rem,8vw,2.3rem);font-weight:900;letter-spacing:.2em;text-indent:.2em;line-height:1.3;color:var(--lacquer)}
+.fam{display:block;font-size:1rem;font-weight:700;color:var(--ink);letter-spacing:.05em}
+.slip .oracle-src,.slip .judge-pic,.slip .judge-note,.slip .mbti small,.slip .media-note{color:var(--slip-muted)}
+.judge{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px solid var(--lacquer);background:rgba(163,32,28,.06)}
+.judge .poem{margin:.9rem auto .4rem;font-size:clamp(1.1rem,4.8vw,1.3rem);color:var(--lacquer)}
+.judge-pic{text-align:left;font-size:.92rem;color:var(--muted);margin:.3rem 0 0}
+.judge-note{text-align:left;font-size:.85rem;color:var(--muted);margin:.2rem 0 0}
+.psy{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px solid #3C4A57;background:rgba(60,74,87,.06)}
+.psy .oracle-h{color:#3C4A57}
+.psy-t{font-weight:700;margin:.4rem 0 .2rem;text-align:center}
+.psy p{margin:.4rem 0 0}
+.mbti{margin-top:1rem;display:flex;gap:.8rem;align-items:flex-start;padding:.8rem 1rem;border:1px dashed var(--gold)}
+.mbti-code{flex:none;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.35rem;letter-spacing:.12em;color:#FFF4DC;background:var(--gold);padding:.1rem .55rem;line-height:1.5}
+.mbti p{margin:0;font-size:.95rem}
+.mbti small{display:block;color:var(--muted);font-size:.8rem;margin-top:.2rem}
+.index{margin-top:2.6rem;text-align:left}
+.index h2{font-size:1.2rem;color:var(--lacquer);letter-spacing:.3em;text-align:center;margin:0 0 .3rem}
+.index .hint{text-align:center;font-size:.85rem;margin:0 0 1rem}
+.fam-row{margin:.7rem 0;display:flex;gap:.6rem;align-items:baseline}
+.fam-row>b{flex:none;width:4.2em;color:var(--lacquer);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{font:inherit;font-size:.92rem;padding:.15rem .7rem;border:1px solid var(--muted);background:transparent;color:inherit;cursor:pointer;border-radius:2px}
+.chip.jc{border:2px solid var(--gold);color:var(--lacquer);font-weight:700}
+.chip.fc{border:2px dashed var(--gold);color:var(--lacquer)}
+.chip small{font-size:.75rem;color:var(--muted);margin-left:.15rem}
+.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.note{margin-top:1.8rem;text-align:left;font-size:.85rem;line-height:1.8;border-top:1px solid var(--gold);padding-top:.8rem}
+.card{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px solid var(--gold);background:rgba(184,135,31,.06)}
+.card .oracle-h{margin-bottom:.4rem}
+.facts{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.45rem .8rem}
+.facts dt{font-weight:900;color:var(--lacquer);white-space:nowrap}
+.facts dd{margin:0}
+.src{display:block;font-size:.85rem;color:var(--slip-muted);margin-top:.15rem}
+.quote{margin:.2rem 0 0;padding:.2rem 0 .2rem .9rem;border-left:4px solid var(--lacquer);font-size:1.08rem;font-weight:700;line-height:1.9}
+.work-t{text-align:center;font-weight:900;margin:.1rem 0 .5rem}
+.work-l{text-align:center;font-size:1.05rem;line-height:2}
+.work-l p{margin:0}
+.tabs{display:flex;justify-content:center;gap:0;margin:1.1rem auto 0;max-width:460px;border:2px solid var(--lacquer)}
+.tabs button{flex:1 1 auto;white-space:nowrap;font:inherit;font-weight:700;font-size:clamp(.82rem,3.6vw,.95rem);letter-spacing:.03em;padding:.5rem .55rem;line-height:1.3;border:0;background:transparent;color:var(--lacquer);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--lacquer);color:#FFF4DC}
+.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.quiz{margin:0 auto;max-width:460px;background:var(--paper);color:var(--ink);border:3px double var(--lacquer);padding:1.3rem 1.1rem 1.5rem;text-align:left;box-shadow:0 12px 30px rgba(60,20,10,.25);--slip-muted:#5A4330}
+.q-prog{display:flex;justify-content:space-between;font-size:.9rem;font-weight:700;color:var(--lacquer)}
+.q-bar{height:6px;background:rgba(163,32,28,.15);margin:.4rem 0 1rem}
+.q-bar i{display:block;height:100%;background:var(--lacquer);transition:width .3s}
+.q-text{font-size:1.25rem;font-weight:900;line-height:1.6;margin:0 0 1rem}
+.q-opts{display:grid;gap:.6rem}
+.q-opt{font:inherit;font-size:1.02rem;text-align:left;padding:.7rem .9rem;border:1.5px solid var(--lacquer);background:transparent;color:var(--ink);cursor:pointer;line-height:1.5}
+.q-opt:hover,.q-opt:focus-visible{background:rgba(163,32,28,.08);outline:none}
+.q-opt b{color:var(--lacquer);margin-right:.5rem}
+.q-back{margin-top:1rem;font:inherit;font-size:.9rem;background:none;border:0;color:var(--slip-muted);cursor:pointer;text-decoration:underline}
+.r-head{text-align:center}
+.r-pct{display:inline-block;margin-top:.3rem;font-weight:700;color:#FFF4DC;background:var(--gold);padding:0 .7rem}
+.r-bars{margin-top:1rem}
+.r-row{display:grid;grid-template-columns:3em 1fr 3em;align-items:center;gap:.4rem;margin:.55rem 0;font-size:.9rem;font-weight:700}
+.r-row span:last-child{text-align:right}
+.r-track{position:relative;height:10px;background:rgba(90,67,48,.15)}
+.r-track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:rgba(90,67,48,.4)}
+.r-me,.r-ch{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px}
+.r-me{background:var(--lacquer);border-radius:50%;z-index:1}
+.r-ch{background:var(--gold);transform:rotate(45deg);width:12px;height:12px;margin:-6px 0 0 -6px}
+.r-legend{display:flex;gap:1rem;justify-content:center;font-size:.85rem;color:var(--slip-muted);margin-top:.3rem}
+.r-legend i{display:inline-block;width:10px;height:10px;margin-right:.3rem;vertical-align:middle}
+.r-actions{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.2rem}
+.r-actions .btn{font-size:1rem;padding:.55rem 1.4rem}
+.r-note{font-size:.82rem;color:var(--slip-muted);margin-top:1rem}
+.share-wrap{text-align:center;margin-top:1rem}
+.btn.share{background:var(--gold);border-color:var(--gold);color:#3A1A0A}
+.pv{position:fixed;inset:0;z-index:50;background:rgba(20,8,5,.82);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;padding:calc(env(safe-area-inset-top,0px) + 1rem) 1rem calc(env(safe-area-inset-bottom,0px) + 1rem)}
+.pv[hidden]{display:none}
+.pv img{max-width:min(92vw,420px);max-height:72vh;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.pv p{color:#FFF4DC;margin:0;font-size:.95rem}
+.share-msg{font-size:.85rem;color:var(--muted);margin:.4rem 0 0;min-height:1.2em}
+.mbx{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px dashed var(--gold)}
+.mbx-top{display:flex;gap:.8rem;align-items:flex-start}
+.mbx-top p{margin:0;font-size:.98rem;font-weight:700}
+.mbx-rows{margin:.8rem 0 0;display:grid;gap:.55rem}
+.mbx-row{display:grid;grid-template-columns:2.2rem 1fr;gap:.6rem;align-items:start}
+.mbx-l{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.2rem;text-align:center;color:var(--lacquer);border:1.5px solid var(--lacquer);line-height:1.6}
+.mbx-row b{display:block;font-size:.88rem;color:var(--lacquer)}
+.mbx-row span{font-size:.95rem;line-height:1.7}
+.mbx-alt{margin:.7rem 0 0;font-size:.9rem;padding-top:.6rem;border-top:1px dotted var(--gold)}
+.mbx small{display:block;color:var(--slip-muted);font-size:.8rem;margin-top:.6rem}
+.judge,.psy,.card,.mbx,.oracle{position:relative}
+.dl{position:absolute;top:.45rem;right:.45rem;font:inherit;font-size:.78rem;font-weight:700;padding:.15rem .5rem;border:1.5px solid var(--gold);background:var(--paper);color:#6B4A12;cursor:pointer;border-radius:2px;line-height:1.4}
+.dl:hover,.dl:focus-visible{background:var(--gold);color:#FFF4DC;outline:none}
+.dl-poem{text-align:center;margin:.2rem 0 .6rem}
+.pick{position:absolute;top:.45rem;right:.45rem;display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:700;padding:.15rem .5rem .15rem .35rem;border:1.5px solid var(--gold);background:var(--paper);color:#6B4A12;cursor:pointer;border-radius:2px;line-height:1.4;user-select:none}
+.pick input{width:1.05rem;height:1.05rem;accent-color:#A3201C;margin:0;cursor:pointer}
+.pick:has(input:checked){background:#A3201C;border-color:#A3201C;color:#FFF4DC}
+.dl-poem .pick{position:static}
+.dl-poem{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.guess{font:inherit;font-size:.8rem;font-weight:700;padding:.15rem .6rem;border:1.5px solid #3C4A57;background:#3C4A57;color:#FFF4DC;cursor:pointer;border-radius:2px;line-height:1.4}
+body:not(.is-owner) .pick,body:not(.is-owner) .dl-poem,body:not(.is-owner) .pickbar{display:none!important}
+.picked{outline:3px solid #A3201C;outline-offset:2px}
+.pickbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + .8rem);z-index:40;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem;width:min(94vw,460px);padding:.6rem .7rem;background:#2B1A10;color:#FFF4DC;border:2px solid var(--gold);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.pickbar[hidden]{display:none}
+.pickbar span{font-weight:700;font-size:.92rem;margin-right:auto}
+.pickbar button{font:inherit;font-size:.88rem;font-weight:700;padding:.35rem .7rem;border:1.5px solid var(--gold);background:transparent;color:#FFF4DC;cursor:pointer}
+.pickbar button.go{background:var(--gold);color:#2B1A10}
+.pickbar button:disabled{opacity:.45;cursor:default}
+.pvs{position:fixed;inset:0;z-index:60;background:rgba(20,8,5,.88);overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + 1rem) 1rem calc(env(safe-area-inset-bottom,0px) + 1.2rem);text-align:center}
+.pvs[hidden]{display:none}
+.pvs h3{color:#FFF4DC;margin:.2rem 0 .3rem;font-size:1.1rem;letter-spacing:.1em}
+.pvs .tip{color:#EAD9B8;font-size:.88rem;margin:0 0 .8rem}
+.pvs figure{margin:0 auto 1rem;max-width:420px}
+.pvs img{width:100%;height:auto;display:block;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.pvs figcaption{display:flex;justify-content:space-between;align-items:center;color:#FFF4DC;font-size:.88rem;margin-top:.4rem}
+.pvs figcaption button,.pvs .pvs-act button{font:inherit;font-weight:700;font-size:.9rem;padding:.35rem .9rem;border:1.5px solid var(--gold);background:var(--gold);color:#2B1A10;cursor:pointer}
+.pvs .pvs-act{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:.4rem}
+.pvs .pvs-act button.ghost{background:transparent;color:#FFF4DC}
+/* 世系表 */
+.mb-page{max-width:640px;margin:0 auto;text-align:left}
+.mb-legend{display:grid;grid-template-columns:repeat(2,1fr);gap:.3rem .8rem;font-size:.85rem;margin-bottom:1rem;padding:.7rem .8rem;border:1px solid var(--gold)}
+.mb-legend b{color:var(--lacquer);font-family:Georgia,"Times New Roman",serif;margin-right:.2rem}
+.mb-filter{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin-bottom:.5rem}
+.mb-seg{display:flex;border:1.5px solid var(--lacquer)}
+.mb-seg button{flex:1;font:inherit;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:.95rem;padding:.3rem 0;border:0;background:transparent;color:var(--lacquer);cursor:pointer}
+.mb-seg button+button{border-left:1px solid rgba(163,32,28,.4)}
+.mb-seg button[aria-pressed="true"]{background:var(--lacquer);color:#FFF4DC}
+.mb-count{text-align:center;font-size:.85rem;margin:.3rem 0 .8rem}
+.mb-grp{margin-bottom:1.3rem}
+.mb-grp h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--lacquer);letter-spacing:.1em;border-bottom:2px solid var(--lacquer);padding-bottom:.2rem}
+.mb-grp h3 span{font-size:.8rem;color:var(--muted);font-weight:400;letter-spacing:0;margin-left:.4rem}
+.mb-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.6rem}
+.mb-card{border:1px solid var(--gold);padding:.6rem .7rem .7rem;background:rgba(184,135,31,.06)}
+.mb-card.empty{opacity:.6}
+.mb-card header{display:flex;align-items:baseline;gap:.5rem;margin-bottom:.3rem}
+.mb-card .code{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.25rem;letter-spacing:.08em;color:#FFF4DC;background:var(--gold);padding:0 .4rem}
+.mb-card .nick{font-weight:900;color:var(--lacquer)}
+.mb-card .n{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.mb-card p{margin:.1rem 0 .45rem;font-size:.88rem;line-height:1.6}
+.mb-card .chips{gap:.35rem}
+.chip.alt{border-style:dashed}
+.chip.alt small{color:var(--muted)}
+.tree-note{text-align:center;font-size:.85rem;margin:0 0 .9rem}
+.gen{width:100%;border-collapse:collapse;font-size:.92rem}
+.gen th,.gen td{border:1px solid rgba(163,32,28,.35);padding:.45rem .4rem;vertical-align:top;text-align:left}
+.gen thead th{background:var(--lacquer);color:#FFF4DC;text-align:center;letter-spacing:.1em}
+.gen tbody th,.gen thead th:first-child{width:2.1em;padding:.4rem .2rem;text-align:center;color:var(--lacquer);background:rgba(163,32,28,.07);font-size:.85rem;line-height:1.35}
+.gen tbody th small{display:block;font-weight:400;color:var(--muted);font-size:.72rem}
+.fam-u{margin:.1rem 0 .5rem;line-height:1.9}
+.vt{display:inline-block;line-height:1.25}
+.gen{table-layout:fixed}
+.gen col.c1{width:2.2em}.gen col.c2{width:36%}
+.tree{overflow-x:auto}
+.cp{display:inline-flex;align-items:center;white-space:nowrap}
+.tg{font-size:.62rem;font-weight:700;color:#FFF4DC;background:var(--gold);padding:0 .2rem;margin-left:.15rem;border-radius:2px;vertical-align:.35em;line-height:1.3}
+.gen .sub{display:block;font-size:.82rem;color:var(--muted)}
+@media (max-width:480px){.gen{font-size:.85rem}.tree .chip{font-size:.8rem;padding:.02rem .35rem}.gen td{padding:.4rem .3rem}}
+.fam-u:last-child{margin-bottom:0}
+.fam-u .fr{display:block;font-size:.72rem;color:var(--muted);line-height:1.3}
+.nm{font-size:.9rem;color:var(--muted);white-space:nowrap}
+.eq{color:var(--lacquer);font-weight:700;margin:0 .1rem}
+.tree .chip{font-size:.86rem;padding:.05rem .45rem;margin:.1rem 0}
+.clan{margin-top:1rem;border:1px solid rgba(163,32,28,.35)}
+.clan h3{margin:0;padding:.35rem .6rem;background:rgba(163,32,28,.1);color:var(--lacquer);font-size:1rem;letter-spacing:.15em}
+.clan>div{padding:.5rem .6rem;line-height:2}
+.clan .ln{display:block}
+.clan .ln b{font-size:.8rem;color:var(--muted);font-weight:700;margin-right:.3rem}
+.maids{display:grid;grid-template-columns:auto 1fr;gap:.2rem .6rem;align-items:center}
+.maids>b{font-size:.85rem;color:var(--lacquer);white-space:nowrap}
+.slip.tianji{box-shadow:0 0 0 3px #B8871F,0 0 28px rgba(184,135,31,.55);border-color:#2E3A6B}
+.level.tianji{background:linear-gradient(135deg,#2E3A6B,#1B2447);color:#F3DFA2;border-color:#B8871F}
+.slip.tianji .pname{color:#2E3A6B}
+.slip.tianji .cat{color:#2E3A6B}
+.ot{margin:.6rem 0 .2rem;font-size:1.02rem;line-height:1.9;text-align:left;color:var(--lacquer);font-weight:700}
+.symb{margin-top:1rem;padding:.9rem 1rem 1rem;border:1px dashed #2E3A6B;background:rgba(46,58,107,.06);position:relative}
+.symb .oracle-h{color:#2E3A6B}
+.symb p{margin:.4rem 0 0}
+.objc .obj-n{text-align:center;font-weight:900;font-size:1.25rem;color:var(--lacquer);margin:.1rem 0 .5rem}
+.objc .obj-ot{text-align:center;font-weight:700;line-height:1.8;margin:0 0 .6rem;padding:.4rem;border:1px dotted var(--gold)}
+.objc .obj-ot p{margin:0}
+.clan.myth{margin:0 0 1rem;border-color:#2E3A6B}
+.clan.myth h3{background:rgba(46,58,107,.12);color:#2E3A6B}
+.hua-wrap{max-width:560px;margin:0 auto;text-align:center}
+.hua-card{margin:1.2rem auto 0;max-width:420px;text-align:left;background:var(--paper);color:var(--ink);border:3px double var(--hc,#A3201C);padding:1.1rem 1.1rem 1.2rem;box-shadow:0 12px 30px rgba(60,20,10,.25);--slip-muted:#5A4330}
+.hua-card[hidden]{display:none}
+.hua-flower{text-align:center;font-size:2.3rem;font-weight:900;letter-spacing:.3em;text-indent:.3em;color:var(--hc,#A3201C);line-height:1.3}
+.hua-t{text-align:center;font-weight:700;letter-spacing:.4em;text-indent:.4em;margin:.2rem 0 .6rem;color:var(--slip-muted)}
+.hua-v{text-align:center;font-size:1.3rem;font-weight:900;margin:.3rem 0}
+.hua-src{text-align:center;font-size:.85rem;color:var(--slip-muted);margin:0 0 .8rem}
+.hua-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.45rem .7rem}
+.hua-card dt{font-weight:900;color:var(--hc,#A3201C);white-space:nowrap}
+.hua-card dd{margin:0}
+.hua-h{margin:2rem 0 .6rem;font-size:1.15rem;color:var(--lacquer);letter-spacing:.2em}
+.hua-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem;text-align:left}
+.hua-item{font:inherit;cursor:pointer;text-align:left;border:1px solid var(--gold);background:rgba(184,135,31,.06);color:inherit;padding:.5rem .6rem;border-left:5px solid var(--hc)}
+.hua-item b{display:block;font-size:1rem;color:var(--hc)}
+.hua-item span{font-size:.82rem}
+@media (max-width:520px){.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs button{border-bottom:1px solid rgba(163,32,28,.3)}}
+
+
+/* ===== 共用：大字護眼切換鈕（只有擁有者看得到） ===== */
+.eyebtn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);left:8px;z-index:75;display:none;align-items:stretch;gap:0;padding:3px;border-radius:999px;border:2px solid #6B4A42;background:#F8F5EF;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+body.kit-owner .eyebtn{display:inline-flex}
+.eyebtn button{font:inherit;font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-weight:900;font-size:.92rem;letter-spacing:.08em;min-height:38px;min-width:3.4em;padding:.2rem .7rem;border:0;border-radius:999px;background:transparent;color:#4A3F37;cursor:pointer}
+.eyebtn button[aria-pressed="true"]{background:#6B4A42;color:#FFF}
+.eyebtn button:focus-visible{outline:3px solid #6A5A3C;outline-offset:1px}
+html.lecture .kshot,html.lecture #kpickbar{display:none!important}
+html.eye .eyebtn{border-width:3px}
+body:has(#kpvs:not([hidden])) .eyebtn,body:has(.pvs:not([hidden])) .eyebtn,body:has(.pv:not([hidden])) .eyebtn{display:none}
+@media print{.eyebtn{display:none}}
+
+/* ===== 共用：上一籤／下一籤、回到籤筒 ===== */
+.qnav2{display:flex;align-items:center;justify-content:space-between;gap:.5rem;max-width:460px;margin:1.2rem auto 0;padding:.4rem;border:2px solid var(--nav-c);border-radius:999px;background:var(--paper)}
+.qnav2.top{margin:.6rem auto .9rem}
+.qnav2[hidden]{display:none}
+.qnav2 button{font:inherit;font-weight:700;font-size:1rem;letter-spacing:.05em;min-height:44px;padding:.45rem 1rem;border-radius:999px;border:none;background:var(--nav-c);color:#FFF;cursor:pointer;white-space:nowrap}
+.qnav2 button[disabled]{opacity:.35;cursor:default}
+.qnav2 button:focus-visible{outline:3px solid var(--nav-c);outline-offset:3px}
+.qnav2 span{flex:1;text-align:center;font-weight:700;font-size:.88rem;line-height:1.35;color:var(--nav-ink,#2B1A10)}
+.qnav2-hint{text-align:center;font-size:.8rem;margin:.35rem 0 0;opacity:.85}
+.qnav2-hint[hidden]{display:none}
+.kback{display:none;font:inherit;font-weight:700;font-size:.95rem;letter-spacing:.08em;min-height:40px;margin:.4rem auto 0;padding:.35rem 1.1rem;border-radius:999px;border:1.5px solid var(--nav-c);background:transparent;color:var(--nav-c);cursor:pointer}
+body.kit-reading .kback{display:block}
+
+/* ===== 共用：區塊截圖（只有擁有者看得到） ===== */
+body:not(.kit-owner) .kshot,body:not(.kit-owner) #kpickbar{display:none!important}
+.kblk{position:relative}
+.kshot{display:flex;justify-content:flex-end;align-items:center;gap:.4rem;width:100%;flex:0 0 100%;margin:0 0 .4rem;font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;text-indent:0;letter-spacing:0;line-height:1.4;writing-mode:horizontal-tb}
+.kshot label{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:700;padding:.2rem .6rem .2rem .45rem;border:1.5px solid #B8871F;background:#FBF1D2;color:#6B4A12;border-radius:999px;cursor:pointer;user-select:none}
+.kshot label:has(input:checked){background:#A3201C;border-color:#A3201C;color:#FFF4DC}
+.kshot input{width:1.05rem;height:1.05rem;margin:0;accent-color:#A3201C;cursor:pointer}
+.kshot .kcam{font:inherit;font-size:.8rem;font-weight:700;padding:.2rem .7rem;border:1.5px solid #A3201C;background:#A3201C;color:#FFF4DC;border-radius:999px;cursor:pointer}
+.kpicked{outline:3px solid #A3201C;outline-offset:3px}
+#kpickbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + .8rem);z-index:70;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem;width:min(94vw,480px);padding:.6rem .7rem;background:#2B1A10;color:#FFF4DC;border:2px solid #B8871F;box-shadow:0 8px 24px rgba(0,0,0,.35);font-family:"Noto Serif TC","Songti TC",serif}
+#kpickbar[hidden]{display:none}
+#kpickbar span{font-weight:700;font-size:.95rem;margin-right:auto}
+#kpickbar button{font:inherit;font-size:.95rem;font-weight:700;padding:.4rem .9rem;min-height:40px;border:1.5px solid #B8871F;background:transparent;color:#FFF4DC;cursor:pointer}
+#kpickbar button.go{background:#E3B458;color:#2B1A10;border-color:#E3B458}
+body.kit-owner:has(#kpickbar:not([hidden])) main{padding-bottom:7rem}
+#kpvs{position:fixed;inset:0;z-index:80;background:rgba(20,8,5,.92);overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + .8rem) 1rem calc(env(safe-area-inset-bottom,0px) + 1.2rem);text-align:center;font-family:"Noto Serif TC","Songti TC",serif}
+#kpvs[hidden]{display:none}
+.kpvs-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;max-width:720px;margin:0 auto .3rem}
+#kpvs h3{color:#FFF4DC;margin:0;font-size:1.1rem;letter-spacing:.08em;text-align:left}
+#kpvs .tip{color:#F4E4BE;font-size:.95rem;margin:.2rem 0 .8rem}
+#kpvs figure{margin:0 auto 1rem;max-width:440px}
+#kpvs figure.wide{max-width:720px}
+#kpvs img{width:100%;height:auto;display:block;box-shadow:0 8px 24px rgba(0,0,0,.5);-webkit-touch-callout:default}
+#kpvs figcaption{display:flex;justify-content:space-between;align-items:center;gap:.6rem;color:#FFF4DC;font-size:.9rem;margin-top:.4rem;text-align:left}
+#kpvs button{font:inherit;font-weight:700;font-size:.95rem;padding:.4rem 1rem;min-height:40px;border:1.5px solid #E3B458;background:#E3B458;color:#2B1A10;cursor:pointer;flex:none}
+#kpvs .kpvs-x,#kpvs button.ghost{background:transparent;color:#FFF4DC;border-color:#FFF4DC}
+.kpvs-act{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:.4rem}
+#kpvs .pv-msg{color:#F4DFA0;font-size:.9rem;min-height:1.2em;margin:.4rem 0 0}
+
+/* ===== 共用：相關知識頁、回目頁 ===== */
+.kpage{max-width:640px;margin:0 auto;text-align:left}
+.kpage-head{text-align:center;margin:.4rem 0 1rem}
+.kpage-head h2{margin:0;font-size:1.4rem;letter-spacing:.2em;color:var(--kacc)}
+.kpage-head p{margin:.4rem 0 0;font-size:.92rem}
+.kfilter{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin:0 0 1rem}
+.kfilter button,.kjump select{font:inherit;font-weight:700;font-size:.9rem;padding:.3rem .8rem;border-radius:999px;border:1.5px solid var(--kacc);background:transparent;color:var(--kacc);cursor:pointer}
+.kfilter button small{font-weight:400;margin-left:.25rem;opacity:.8}
+.kfilter button[aria-pressed="true"]{background:var(--kacc);color:var(--kon,#FFF4DC)}
+.kgroup[hidden]{display:none}
+.kgroup-h{font-size:1.1rem;letter-spacing:.15em;color:var(--kacc);border-bottom:2px solid var(--kacc);padding-bottom:.2rem;margin:1.2rem 0 .6rem}
+.kcard{background:var(--paper);color:var(--ink);border:1px solid rgba(184,135,31,.6);border-left:5px solid var(--kacc2,var(--kacc));padding:.75rem .95rem .85rem;margin:0 0 .7rem;border-radius:3px;line-height:1.8}
+.kcard h3{margin:0;font-size:1.08rem;color:var(--kacc2,var(--kacc));line-height:1.5}
+.kcard .ktag{margin:.1rem 0 .3rem;font-size:.8rem;color:#5A4330}
+.kcard p{margin:.3rem 0}
+.kcard .kq{margin:.4rem 0;padding:.1rem 0 .1rem .8rem;border-left:4px solid var(--kacc2,var(--kacc));font-weight:700}
+.kcard .kmeta{font-size:.85rem;color:#5A4330}
+.kcard .kl{font-weight:700;color:var(--kacc2,var(--kacc))}
+.krefs{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.4rem}
+.krefs button{font:inherit;font-size:.85rem;padding:.1rem .6rem;border:1px solid #B8871F;background:rgba(184,135,31,.12);color:#5A0E0B;border-radius:4px;cursor:pointer}
+.kchap{margin:0 0 1.4rem}
+.kchap > h3{position:sticky;top:0;z-index:2;margin:0 0 .6rem;padding:.4rem .6rem;background:var(--bg);color:var(--kacc);font-size:1.05rem;border-bottom:2px solid var(--kacc);line-height:1.5}
+.kchap > h3 small{display:block;font-weight:400;font-size:.88rem;color:inherit;opacity:.85}
+.kjump{display:flex;justify-content:center;margin:0 0 1rem}
+.kjump select{border-radius:6px;background:var(--paper);color:var(--ink);max-width:100%}
+.ktabs{display:flex;justify-content:center;max-width:460px;margin:1.1rem auto 0;border:2px solid var(--kacc)}
+.ktabs button{flex:1;font:inherit;font-weight:700;font-size:1rem;padding:.5rem;border:0;background:transparent;color:var(--kacc);cursor:pointer}
+.ktabs button[aria-selected="true"]{background:var(--kacc);color:#FFF4DC}
+
+/* ===== 大字護眼模式：字級放大、低彩度配色 ===== */
+:root{--nav-c:var(--lacquer)}
+html.eye{
+  font-size:125%;
+  --bg:#EFEBE3; --bg2:#E6E0D4; --paper:#F8F5EF; --ink:#2B2622; --muted:#3A332D;
+  --lacquer:#6B4A42; --acc-bg:#6B4A42; --gold:#6A5A3C; --gold-bg:#6A5A3C; --bad:#44505A;
+  --nav-c:#6B4A42; --nav-ink:#2B2622;
+}
+@media (prefers-color-scheme: dark){
+  html.eye:not([data-theme="light"]){
+    --bg:#1C1B19; --bg2:#252321; --paper:#E9E4DB; --ink:#26221E; --muted:#E3DDD2;
+    --lacquer:#D9B8AC; --acc-bg:#7A564C; --gold:#D4C4A0; --gold-bg:#6A5A3C; --bad:#B7C1C9;
+  }
+}
+html.eye[data-theme="dark"]{
+  --bg:#1C1B19; --bg2:#252321; --paper:#E9E4DB; --ink:#26221E; --muted:#E3DDD2;
+  --lacquer:#D9B8AC; --acc-bg:#7A564C; --gold:#D4C4A0; --gold-bg:#6A5A3C; --bad:#B7C1C9;
+}
+/* 淺色紙面上的區塊一律用深色字 */
+html.eye .slip,html.eye .quiz,html.eye .hua-card,html.eye .qcard,html.eye .pcard,html.eye .who-box,html.eye .cls-card,html.eye .menupop,html.eye .qnav,html.eye .qnav2,html.eye .menubtn{--lacquer:#6B4A42;--gold:#6A5A3C;--muted:#3A332D;--slip-muted:#3A332D}
+html.eye body{background:var(--bg)}
+html.eye main{max-width:760px;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+html.eye .slip,html.eye .quiz,html.eye .hua-card,html.eye .tabs,html.eye .qnav,html.eye .qnav2{max-width:680px}
+/* 裝飾降低彩度 */
+html.eye .tube-wrap,html.eye .muyu,html.eye .level.shang,html.eye .hua-item,html.eye .prog .fill{filter:saturate(.45)}
+/* 深底白字的元件 */
+html.eye .btn{background:var(--acc-bg);border-color:var(--acc-bg);color:#FFF;min-height:48px}
+html.eye .btn.ghost{background:transparent;color:var(--lacquer);border-color:var(--lacquer)}
+html.eye .btn.share{background:#D8CDB6;border-color:#6A5A3C;color:#2B2622}
+html.eye .btn[disabled]{opacity:.6}
+html.eye .level{color:#FFF}
+html.eye .level.xiong{background:#44505A}
+html.eye .level.shang{background:#D8CDB6;color:#2B2622;box-shadow:0 0 0 2px #6B4A42 inset}
+html.eye .tabs button[aria-selected="true"],html.eye .mb-seg button[aria-pressed="true"],html.eye .gen thead th,html.eye .qnav-btn{background:var(--acc-bg);color:#FFF}
+html.eye .modes button[aria-pressed="true"],html.eye .readbtn[aria-pressed="true"]{background:var(--gold-bg);color:#FFF}
+html.eye .tag,html.eye .mbti-code,html.eye .r-pct,html.eye .tg,html.eye .mb-card .code,html.eye .qsrc,html.eye .streak{background:var(--gold-bg);color:#FFF}
+html.eye .tip-seal{color:#FFF;box-shadow:none}
+/* 原本與底色太接近的文字 */
+html.eye .clan.myth h3{color:var(--muted)}
+html.eye .hua-item b{color:inherit}
+html.eye .hua-flower,html.eye .hua-card dt{color:var(--ink)}
+html.eye .mb-card.empty{opacity:1}
+html.eye .chip{font-size:1rem;border-width:1.5px}
+html.eye .gen,html.eye .tree .chip{font-size:1rem}
+html.eye .src span{white-space:normal!important}
+html.eye .copyright .oneline,html.eye .copyright .nw{white-space:normal}
+html.eye .copyright .cr-small p{font-size:.9rem}
+/* 內文與小字放大 */
+html.eye .sub{font-size:1.1rem}
+html.eye .explain{font-size:1.1rem;line-height:2}
+html.eye .poem{font-size:clamp(1.5rem,7vw,2rem)}
+html.eye .judge .poem{font-size:clamp(1.3rem,6vw,1.6rem)}
+html.eye .q-text{font-size:1.35rem}
+html.eye .q-opt,html.eye .qopts button{font-size:1.1rem}
+html.eye .tabs button{font-size:1.05rem}
+html.eye .oracle-src,html.eye .judge-pic,html.eye .judge-note,html.eye .src,html.eye .mbx small,html.eye .mbti small,
+html.eye .media-note,html.eye .r-note,html.eye .r-legend,html.eye .note,html.eye .foot,html.eye .hint,html.eye .tree-note,
+html.eye .mb-count,html.eye .mb-foot,html.eye .share-msg,html.eye .hua-src,html.eye .hua-item span,html.eye .mb-card p,
+html.eye .mb-card .n,html.eye .mb-grp h3 span,html.eye .nm,html.eye .gen .sub,html.eye .fam-u .fr,html.eye .gen tbody th small,
+html.eye .chip small,html.eye .clan .ln b,html.eye .maids>b,html.eye .mb-legend,html.eye .mtag,html.eye .pick,html.eye .guess,
+html.eye .dl,html.eye .q-back,html.eye .r-row,html.eye .q-prog,html.eye .pickbar span,html.eye .pickbar button,html.eye .pvs .tip,
+html.eye .pvs figcaption,html.eye .mbx-row b,html.eye .mbx-alt,html.eye .gen tbody th,html.eye .cat,html.eye .story,
+html.eye .rv-sub,html.eye .qhead,html.eye .qsrc,html.eye .qtag,html.eye .qnav-label,html.eye .qnav-hint,html.eye .onlyunread,
+html.eye .prog .ptext,html.eye .prog .cheer,html.eye .pcard .who,html.eye .pcard p,html.eye .chips button,html.eye .tips summary,
+html.eye .tips ol,html.eye .news-tie,html.eye .linetip,html.eye .sync,html.eye .linkbtn,html.eye .menupop button,html.eye .who-box p,
+html.eye .done-tip,html.eye .done-list,html.eye .wrong-note,html.eye .streak,html.eye .who-row label,html.eye .tip-no,html.eye .bkmsg,
+html.eye .essay-t,html.eye .modern-h,html.eye .tag,html.eye .quote-src,html.eye .qnav2 span,html.eye .qnav2-hint,html.eye .topbar,
+html.eye .modern p,html.eye .qfb,html.eye .qpassage{font-size:.95rem}
+html.eye .tg{font-size:.8rem}
+html.eye .modern p,html.eye .qpassage,html.eye .pcard p,html.eye .qfb{font-size:1.02rem}
+@media (max-width:520px){
+  html.eye .mb-filter{grid-template-columns:repeat(2,1fr)}
+  html.eye .gen,html.eye .tree .chip{font-size:.95rem}
+  html.eye .facts{grid-template-columns:1fr}
+  html.eye .qnav2 button{padding:.45rem .7rem}
+}
+
+.kpage,.kcard,.kfilter,.ktabs,.kjump,.kchap{--kacc:var(--lacquer)}
+.kcard{--kacc2:#A3201C}
+html.eye .kcard{--kacc2:#6B4A42}
+
+#pickbar{display:none!important}#slip .pick{display:none!important}
+
+.tabs{flex-wrap:wrap}.tabs button{flex:1 1 30%}
+.kit-e{margin:0}
+/* 預覽視窗開著時，收起護眼鈕，避免遮住標題 */
+body:has(.pvs:not([hidden])) .eyebtn,body:has(.pv:not([hidden])) .eyebtn{display:none}
+html.eye .again{flex-wrap:wrap;gap:.6rem}
+html.eye .again .btn{white-space:nowrap}
+html.eye .again .pickmode{margin-left:0}
+@media (max-width:520px){
+  html.eye .qnav2 button,html.eye .qnav-btn{font-size:.92rem;padding:.4rem .65rem;letter-spacing:0}
+  html.eye .qnav2 span,html.eye .qnav-label{font-size:.8rem}
+  html.eye .again .btn{padding-left:1rem;padding-right:1rem}
+}
+/* 新元件的大字護眼 */
+html.eye .kshot label,html.eye .kshot .kcam{font-size:.9rem;padding:.3rem .8rem}
+html.eye .kback{font-size:1rem}
+html.eye .kcard{font-size:1.02rem;line-height:1.9}
+html.eye .kcard .ktag,html.eye .kcard .kmeta{font-size:.9rem;color:#3A332D}
+html.eye .kfilter button,html.eye .krefs button,html.eye .kjump select{font-size:.95rem}
+html.eye .kpage-head p{font-size:1rem}
+html.eye .kchap > h3 small{font-size:.9rem}
+html.eye .kcard,html.eye .kfilter button[aria-pressed="true"]{--kon:#FFF}
+.kfoot{line-height:1.7;margin-top:1.2rem!important}.kfoot .nw{white-space:nowrap}.kfoot .cr-main{font-weight:700;margin:0 0 .5rem}
+.kfoot .cr-small p{font-size:.8rem;margin:.1rem 0;opacity:.85}html.eye .kfoot .cr-small p{font-size:.95rem}
+</style>
+
+<script>try{var m=localStorage.getItem("kit-mode")||(localStorage.getItem("kit-eye")==="1"?"teacher":"student");if(m!=="student")document.documentElement.classList.add("eye");if(m==="class")document.documentElement.classList.add("lecture");}catch(e){}</script>
+</head>
+<body>
+<main>
+  <h1>紅樓靈籤</h1>
+  <nav class="tabs" role="tablist" aria-label="頁面切換">
+    <button role="tab" id="tab-qian" aria-selected="true" aria-controls="page-qian">求籤</button>
+    <button role="tab" id="tab-quiz" aria-selected="false" aria-controls="page-quiz">我是紅樓裡的誰</button>
+    <button role="tab" id="tab-mbti" aria-selected="false" aria-controls="page-mbti">MBTI 分類</button>
+    <button role="tab" id="tab-hua" aria-selected="false" aria-controls="page-hua">占花名</button>
+  </nav>
+  <div id="page-qian" role="tabpanel" aria-labelledby="tab-qian">
+  <p class="sub">默念心中所問，抽一支金陵人物籤，<br>看看你今天是紅樓裡的誰。</p>
+
+  <div class="tube-wrap" id="stage">
+    <div class="shaker" id="shaker">
+    <div class="sticks" id="sticks"></div>
+    <button class="tube" id="tube" aria-label="太虛幻境籤筒，點擊求籤"><span><em>太<br>虛</em><em>幻<br>境</em></span><i class="rim-b" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="lacq" x1="0" x2="1"><stop offset="0" stop-color="#6E110E"/><stop offset=".35" stop-color="#C7362C"/><stop offset=".6" stop-color="#A8231C"/><stop offset="1" stop-color="#5E0E0B"/></linearGradient>
+      <linearGradient id="bamboo" x1="0" x2="1"><stop offset="0" stop-color="#B89560"/><stop offset=".35" stop-color="#EBD3A0"/><stop offset=".65" stop-color="#DDBF86"/><stop offset="1" stop-color="#A9844F"/></linearGradient>
+    </defs>
+  </svg>
+  <button class="btn" id="draw">求籤</button>
+
+  <article class="slip" id="slip" aria-live="polite">
+    <div class="slip-head"><span class="no" id="no"></span><span class="level" id="level"></span></div>
+    <p class="story" id="story"></p>
+    <div class="poem" id="poem"></div>
+    <div class="dl-poem"><label class="pick"><input type="checkbox" data-sec="qian">選取籤詩</label><button class="guess" id="guessBtn">猜猜我是誰（題目＋謎底）</button></div>
+    <div class="explain" id="explain"></div>
+  </article>
+  <div class="again" id="again">
+    <button class="btn share" id="shareQian">下載籤詩圖</button>
+    <button class="btn" id="redraw">再求一支籤</button>
+  </div>
+
+  <section class="index" aria-labelledby="idx-h">
+    <h2 id="idx-h">家族世系表</h2>
+    <p class="hint">同一橫列為同輩，由寧、榮二府往下排；「＝」表示夫妻，金色小字標示娘家（史、王、薛）。金框為十二金釵正冊，虛線金框為副冊、又副冊，灰字為未收錄籤的人物。點名字可直接翻閱。</p>
+    <div id="idx"></div>
+  </section>
+  </div>
+
+  <div id="page-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden>
+    <p class="sub">十二道題，憑直覺作答，<br>看看你的性格最像大觀園裡的哪一位。</p>
+    <div class="quiz" id="quiz"></div>
+  </div>
+
+  <div id="page-hua" role="tabpanel" aria-labelledby="tab-hua" hidden>
+    <p class="sub">第六十三回〈壽怡紅群芳開夜宴〉，眾人為寶玉慶生，<br>輪流從竹雕籤筒中抽花名籤。你會抽到哪一枝？</p>
+    <div class="hua-wrap">
+      <button class="btn" id="huaDraw">抽一枝花名籤</button>
+      <article class="hua-card" id="huaCard" hidden aria-live="polite"></article>
+      <h2 class="hua-h">八枝花名籤一覽</h2>
+      <div class="hua-list" id="huaList"></div>
+      <p class="mb-foot">題字、詩句與酒令注語依第六十三回原文。詩句皆截自前人詩作，讀原詩的上下句，常能讀出人物命運的伏筆。</p>
+    </div>
+  </div>
+
+  <div id="page-mbti" role="tabpanel" aria-labelledby="tab-mbti" hidden>
+    <p class="sub">把大觀園裡的人物，依 MBTI 十六型歸類。<br>同一型的人，有什麼相似？又有什麼不同？</p>
+    <div class="mb-page">
+      <div class="mb-legend" id="mbLegend"></div>
+      <div class="mb-filter" id="mbFilter" role="group" aria-label="依字母篩選"></div>
+      <p class="mb-count" id="mbCount" aria-live="polite"></p>
+      <div id="mbGroups"></div>
+      <p class="mb-foot">實線框為主要判斷；虛線框、標「另說」者，為另一種常見說法。點名字可看該人物的完整靈籤與四個字母的判斷理由。MBTI 為依文本行為所做的趣味推測，並非定論。</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>關於 MBTI</b>　MBTI 在課堂與網路上很好用，但心理學研究界對它的信效度多有保留（例如同一人重測常得到不同類型），學術研究較常使用「五大人格模型」。本籤的 MBTI 為依文本行為所做的趣味推測，並非定論，歡迎和同學辯論。<br>
+    <b>關於文本</b>　判詞出自《紅樓夢》第五回；原文與回目依馮其庸等校注《紅樓夢校注》（臺北：里仁書局，以庚辰本為底本），程甲、程乙本等版本字句或有不同；人物結局兼採前八十回伏筆與今本後四十回情節，兩者不一致處在介紹中註明。籤詩為本站新作。
+  </div>
+
+  <p class="share-msg" id="shareMsg" aria-live="polite"></p>
+  <div class="pickbar" id="pickbar" hidden><span id="pickCount">已選 0 個區塊</span><button id="pickAll">全選</button><button id="pickNone">清除</button><button class="go" id="pickGo" disabled>生成 1:1 圖</button></div>
+  <div class="pvs" id="pvs" hidden role="dialog" aria-label="1:1 圖片預覽"><h3 id="pvsTitle">1:1 教學圖</h3><p class="tip">若下載沒有反應，長按或右鍵圖片即可儲存。</p><div id="pvsList"></div><div class="pvs-act"><button id="pvsAll">全部下載</button><button class="ghost" id="pvsClose">關閉</button></div></div>
+  <div class="pv" id="pv" hidden role="dialog" aria-label="分享圖預覽"><img id="pvImg" alt="分享圖"><p>長按或右鍵圖片即可儲存、分享</p><button class="btn ghost" id="pvClose" style="color:#FFF4DC;border-color:#FFF4DC">關閉</button></div>
+  <p class="foot">假作真時真亦假，讀懂一個人，也更懂自己一點。</p>
+  <footer class="foot copyright kfoot">
+    <p class="cr-main"><span class="nw">課程概念、教學設計與內容編寫｜</span><span class="nw">LEE HUI-YUN 使用 Claude 協作開發</span></p>
+    <div class="cr-small">
+      <p>© 2026 LEE HUI-YUN. All rights reserved.</p>
+      <p>歡迎於非商業教學中直接分享本網站原始連結</p>
+      <p>未經作者同意，不得複製內容、改作、移除署名、另行部署或作商業使用。</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+/* lv 籤等｜n 名｜f 身分｜b 出身家族｜jc 十二金釵｜p 籤詩｜j 判詞｜pic 冊頁畫意｜i 人物介紹｜e 人生智慧｜r 化解之道｜psy 心理學｜m MBTI */
+const PPL = [
+{n:"林黛玉",jc:1,b:"姻",f:"賈母外孫女，寄居榮國府瀟湘館",lv:"中平",
+ p:["瀟湘竹上淚痕斑","一片冰心寄落花","莫把春愁藏入骨","開窗還有月光華"],
+ j:["可歎停機德","堪憐詠絮才","玉帶林中掛","金簪雪裡埋"],pic:"兩株枯木，木上懸一圍玉帶；又有一堆雪，雪下一股金簪。",jn:"此首判詞為林黛玉、薛寶釵合寫。",
+ i:"巡鹽御史林如海之女，母親賈敏是賈母的女兒。母親早逝後進京，寄居榮國府瀟湘館。才思敏捷，〈葬花吟〉、〈桃花行〉都是名篇，詩社中常奪魁。與寶玉心意相通，卻體弱多病、敏感多疑。神話設定中，她前世是靈河岸的絳珠仙草，以一生眼淚償還神瑛侍者的灌溉之恩。",
+ e:"敏銳是天賦，也是負擔。你感受得比別人深，就更需要把感受說出口，而不是在心裡反覆推敲別人的一句話。真正的知己，是可以直接說「我在意」的人。",
+ psy:["反芻思考（Rumination）","心理學家 Nolen-Hoeksema 的研究發現，反覆咀嚼負面事件的原因與後果、卻沒有轉向行動，會延長低落情緒，並提高憂鬱的風險。與其在腦中一再重播，不如寫下來，或把擔心轉成一個可以問出口的問題。黛玉的「多心」也接近「拒絕敏感」：對可能被冷落的訊號格外警覺。"],
+ m:["INFP","內在價值感強，重真情、厭虛禮；聯想豐富、詩才縱橫。"]},
+
+{n:"薛寶釵",jc:1,b:"薛",f:"皇商薛家之女，住蘅蕪苑",lv:"中吉",
+ p:["蘅蕪院裡冷香浮","滿腹經綸不出頭","藏鋒也要留真意","莫教春心鎖玉樓"],
+ j:["可歎停機德","堪憐詠絮才","玉帶林中掛","金簪雪裡埋"],pic:"兩株枯木，木上懸一圍玉帶；又有一堆雪，雪下一股金簪。",jn:"此首判詞為林黛玉、薛寶釵合寫。「停機德」用樂羊子妻斷織勸學之典。",
+ i:"薛姨媽之女，出身皇商薛家，隨母兄進京後住蘅蕪苑。博學周到、進退得體，上下人緣極好；自幼服用「冷香丸」壓制胎裡帶來的熱毒。身戴金鎖，與寶玉的通靈寶玉合稱「金玉良緣」。今本後四十回中，她與寶玉成婚，卻留不住寶玉出家的心。",
+ e:"周到與分寸是可貴的能力，但如果永遠只說「合宜」的話，別人看見的就只是你的角色，而不是你。偶爾讓人知道你也會累、也有想要的東西，關係才會真的靠近。",
+ psy:["表達抑制與認知重評","情緒研究者 James Gross 區分兩種調節策略：「表達抑制」是把情緒壓住不表現；「認知重評」是換一個角度理解事件。研究發現，長期壓抑較容易耗損記憶與人際親密感，重評則較能真正降低負面情緒。寶釵用冷香丸壓下熱毒，正像情緒的壓抑——有效，卻治標。"],
+ m:["ISTJ","重規範、務實穩健，通曉人情而少外露。亦有人認為是 ISFJ。"]},
+
+{n:"賈元春",jc:1,b:"賈",f:"賈政長女，鳳藻宮賢德妃",lv:"中吉",
+ p:["鳳藻宮中月色寒","省親一夜淚闌干","繁華背後誰相問","且把真心說與看"],
+ j:["二十年來辨是非","榴花開處照宮闈","三春爭及初春景","虎兕相逢大夢歸"],pic:"一張弓，弓上掛著香櫞。",jn:"末句部分版本作「虎兔相逢」。",
+ i:"賈政與王夫人的長女，生於正月初一，故名元春。選入宮中，晉封鳳藻宮尚書、加封賢德妃，賈府特地興建大觀園迎她省親。省親當夜，她對父母哭訴當日送她到「不得見人的去處」，富貴至極卻身不由己。她早逝之後，賈府失去了最大的靠山。",
+ e:"別人眼中的光環，常是當事人肩上的重量。你若正站在高處，允許自己承認辛苦；你若羨慕高處的人，也別忘了光鮮背後的代價。",
+ psy:["情緒勞動（Emotional Labor）","社會學家 Arlie Hochschild 提出：許多角色要求人展現特定情緒——永遠微笑、永遠得體。只改變表情的「表層扮演」，比真正調整感受的「深層扮演」更容易導致倦怠與疏離。元春在省親夜既是妃子也是女兒，兩種角色的拉扯，就是典型的角色衝突。"],
+ m:["INFJ","顧全大局、深藏情感，對家族盛極而衰隱有預感。"]},
+
+{n:"賈探春",jc:1,b:"賈",f:"賈政與趙姨娘之女，住秋爽齋",lv:"上吉",
+ p:["秋爽齋前志氣高","敢將興革整衰朝","風箏縱遠線猶在","才識隨身不怕遙"],
+ j:["才自精明志自高","生於末世運偏消","清明涕送江邊望","千里東風一夢遙"],pic:"兩人放風箏，一片大海，一隻大船，船中一女子掩面泣涕。",
+ i:"賈政與趙姨娘所生之女，住秋爽齋，發起海棠詩社。精明果斷，鳳姐生病時與李紈、寶釵一同理家，推行「興利除弊」，把大觀園的花木承包給婆子經營。抄檢大觀園時，她當眾打了王善保家的一記耳光，並痛陳大家族往往是從內部先衰敗的。判詞與今本情節皆指向她遠嫁他鄉。",
+ e:"出身不能選，但格局可以選。探春不因庶出自卑，也不靠抱怨翻身，而是用能力說話。把力氣放在你能改變的事情上，是最實在的逆轉。",
+ psy:["內外控信念（Locus of Control）","Rotter 提出：「內控」的人相信結果多半取決於自己的努力，「外控」的人傾向歸因於運氣或他人。內控傾向與較好的學業表現、較主動的問題解決有關。探春的限制是真實的（庶出、身為女子），她卻專注在能控制的範圍內改革——這不是否認環境，而是分清「可控」與「不可控」。"],
+ m:["ENTJ","策略思考、組織改革、決斷明快。"]},
+
+{n:"史湘雲",jc:1,b:"史",f:"史侯家孤女，賈母的姪孫女",lv:"上吉",
+ p:["醉臥花茵芍藥香","英豪闊大不思量","雲飛水逝尋常事","笑看風霜也是晴"],
+ j:["富貴又何為","襁褓之間父母違","展眼弔斜暉","湘江水逝楚雲飛"],pic:"幾縷飛雲，一灣逝水。",
+ i:"出身金陵史侯家，是賈母的姪孫女。襁褓中父母雙亡，由叔嬸撫養，在家還得做針線到深夜。性格爽朗豪邁，愛說愛笑，會在雪天大口烤鹿肉，醉後臥在芍藥花叢中睡著；說話咬舌，把「二哥哥」叫成「愛哥哥」。紅樓夢曲〈樂中悲〉說她英豪闊大、寬宏大量。",
+ e:"身世的缺憾，不必成為性格的底色。湘雲沒有否認苦，只是不讓苦佔滿生活。能在逆境中替自己找到一點樂趣的人，往往走得最遠。",
+ psy:["心理韌性（Resilience）","發展心理學家 Ann Masten 稱韌性為「平凡的魔法」：它不是少數人的天賦，而是由支持關係、自我調節、意義感等一般資源累積而成。Fredrickson 的「擴展－建構理論」也指出，正向情緒能打開思考、累積人際與心理資源，成為日後面對壓力的本錢。"],
+ m:["ESFP","熱情直率、活在當下、享受生活。亦有人認為是 ENFP。"]},
+
+{n:"妙玉",jc:1,b:"姻",f:"帶髮修行，住櫳翠庵",lv:"中平",
+ p:["櫳翠庵中雪水茶","一杯嫌俗擲泥沙","心高莫把人推遠","紅梅原本近人家"],
+ j:["欲潔何曾潔","云空未必空","可憐金玉質","終陷淖泥中"],pic:"一塊美玉，落在泥垢之中。",jn:"妙玉不屬四大家族，但名列金陵十二釵正冊。",
+ i:"出身蘇州讀書仕宦之家，自幼多病，帶髮修行，後被請入大觀園櫳翠庵。精通茶道與詩文，用五年前收集的梅花上的雪水烹茶；劉姥姥喝過的成窯杯，她嫌髒不要了。孤高自許、不合時宜，對寶玉卻另眼相看，寶玉生日時還送來「檻外人」的拜帖。",
+ e:"高標準能成就品味，也可能築成一道牆。講究不是錯，但當「怕被弄髒」大過「想要親近」，人會越來越孤單。允許世界有一點不完美，自己才有地方安放。",
+ psy:["完美主義的兩面","研究者區分「追求卓越」（高標準本身）與「完美主義式擔憂」（害怕犯錯、在意他人評價、無法容忍瑕疵）。前者可能提升表現；後者則與焦慮、憂鬱、人際疏離較相關。妙玉的潔癖，更接近後者。"],
+ m:["INFJ","理想主義、內斂孤高、品味獨到。亦有人認為是 INTJ。"]},
+
+{n:"賈迎春",jc:1,b:"賈",f:"賈赦之女，住紫菱洲",lv:"下下",
+ p:["紫菱洲畔草荒涼","一味退讓少主張","溫柔須得有邊界","該說不時莫自傷"],
+ j:["子係中山狼","得志便猖狂","金閨花柳質","一載赴黃粱"],pic:"一隻惡狼，追撲一名美女，欲啖之意。",jn:"「子係」二字合為「孫」，暗指孫紹祖。",
+ i:"賈赦之女，住紫菱洲，因性情木訥被下人叫作「二木頭」。乳母偷她的攢珠累絲金鳳拿去賭錢，她也不追究，只顧低頭讀《太上感應篇》。後來被父親嫁給孫紹祖——賈赦曾欠孫家五千兩銀子。婚後受盡虐待，一年後便含恨而死。",
+ e:"善良若沒有界線，就會被當成可以任意取用的資源。拒絕不是壞，沉默也不等於和平。",
+ r:"從低風險的小事練習說出需求，例如想吃什麼、想坐哪裡；遇到被侵犯的事，找一位信任的大人或朋友一起面對，不必獨自承受。",
+ psy:["習得無助（Learned Helplessness）","Seligman 早期實驗發現，反覆經歷無法控制的負面事件後，個體會停止嘗試。四十年後，Maier 與 Seligman（2016）修正了這個理論：被動其實是面對壓力的預設反應，真正需要「學習」的是「我有控制力」。換句話說，每一次成功替自己發聲，都在重新訓練大腦。"],
+ m:["ISFP","溫和、避免衝突、安靜內斂。亦有人認為是 INFP。"]},
+
+{n:"賈惜春",jc:1,b:"賈",f:"賈珍之妹，住蓼風軒",lv:"中平",
+ p:["藕香榭裡畫難成","冷眼觀人百事輕","看破不妨留掛念","青燈之外有人情"],
+ j:["勘破三春景不長","緇衣頓改昔年妝","可憐繡戶侯門女","獨臥青燈古佛旁"],pic:"一所古廟，裡面一位美人獨坐看經。",
+ i:"寧國府賈珍的妹妹，四春中年紀最小，住蓼風軒，奉賈母之命畫大觀園圖。自幼失去母親，由賈母撫養，與寧府疏遠。抄檢大觀園時，她堅持攆走自己的丫鬟入畫，要與寧府劃清界線，自言「不作狠心人，難得自了漢」。看透三位姐姐的遭遇後，終於出家為尼。",
+ e:"看清人生無常是一種智慧，但把所有人都擋在門外，最後就只剩下自己。保護自己之外，也可以選擇讓一兩個人靠近。",
+ psy:["迴避型依附（Avoidant Attachment）","依附理論（Bowlby、Ainsworth）指出，早年照顧者若難以回應需求，孩子可能學會「不需要別人」來保護自己，長大後傾向壓抑依賴、在關係中保持距離。依附風格不是命定，穩定而安全的關係可以逐步修正它，研究者稱為「習得的安全感」（earned security）。"],
+ m:["INTJ","冷靜獨立、決斷不受人情左右。"]},
+
+{n:"王熙鳳",jc:1,b:"王",f:"賈璉之妻，榮國府當家",lv:"下下",
+ p:["協理寧國手段高","千頭萬緒一身挑","弦繃太緊終須斷","留得餘地好收梢"],
+ j:["凡鳥偏從末世來","都知愛慕此生才","一從二令三人木","哭向金陵事更哀"],pic:"一片冰山，上面一隻雌鳳。",jn:"「凡鳥」合為繁體「鳳」字。「一從二令三人木」歷來解說紛紜，尚無定論。",
+ i:"賈璉之妻，王夫人的內姪女，出身金陵王家，掌管榮國府家務。口才一流、手腕精明，協理寧國府辦秦可卿喪事時井井有條。但她也放高利貸、弄權鐵檻寺拆散他人姻緣、設相思局捉弄賈瑞、逼死尤二姐。紅樓夢曲〈聰明累〉說她機關算盡，反誤了自己的性命。",
+ e:"能力可以讓你掌控局面，卻不能讓你掌控一切。把每一步都算到極致的人，往往沒算到自己的身體、人心的反彈，以及時勢的變化。",
+ r:"把「凡事自己扛」改成「學會授權」；每贏一件事，檢查一下有沒有輸掉信任。身體發出警訊時，不要硬撐。",
+ psy:["控制錯覺（Illusion of Control）","心理學家 Ellen Langer 發現，人常高估自己對結果的影響力，在熟悉、主動參與的情境中尤其明顯。越能幹的人越容易陷入「以前都搞得定，這次也一定可以」。鳳姐自稱從不信陰司報應，正是這種過度自信。"],
+ m:["ESTJ","管理效率高、果斷務實、重掌控。亦有人認為是 ESTP。"]},
+
+{n:"賈巧姐",jc:1,b:"賈",f:"賈璉與王熙鳳之女",lv:"上吉",
+ p:["七夕生來喚巧名","家傾猶有故人情","當年濟困今朝報","荒村紡線自安寧"],
+ j:["勢敗休云貴","家亡莫論親","偶因濟劉氏","巧得遇恩人"],pic:"一座荒村野店，一位美人在那裡紡績。",
+ i:"賈璉與王熙鳳的女兒，生於七月初七，劉姥姥替她取名「巧姐」，取逢凶化吉之意。賈府敗落後，她險遭親族出賣，紅樓夢曲〈留餘慶〉以「狠舅奸兄」形容；幸得當年受過鳳姐接濟的劉姥姥相救，在鄉間安身。",
+ e:"你今天隨手給出的善意，可能在最意想不到的時候，回到你或你在乎的人身上。不必為了回報而行善，但善意從不白費。",
+ psy:["互惠原則與社會支持","社會心理學家 Cialdini 將「互惠」列為人類最普遍的影響原則之一：受人恩惠，會產生回報的動機。流行病學研究也一再發現，社會支持網絡與身心健康、危機應對能力密切相關。鳳姐一生算計，最後救了女兒的，卻是一次不經意的善意。"],
+ m:["ISFJ","文本對巧姐的描寫不多，難以判定，此為勉強擬之：安靜、適應環境、念舊情。"]},
+
+{n:"李紈",jc:1,b:"姻",f:"賈珠遺孀，住稻香村",lv:"中吉",
+ p:["稻香村裡課兒勤","槁木心中自有春","莫把一生全押後","今朝也該疼自身"],
+ j:["桃李春風結子完","到頭誰似一盆蘭","如冰水好空相妒","枉與他人作笑談"],pic:"一盆茂蘭，旁有一位鳳冠霞帔的美人。",jn:"「蘭」暗指其子賈蘭。",
+ i:"賈珠的遺孀，國子監祭酒李守中之女。丈夫早逝，她住在稻香村，心如槁木死灰，一心教養兒子賈蘭、陪小姑們讀書做針線。海棠詩社的社長，號「稻香老農」，評詩公允。賈蘭後來中舉，她得以鳳冠霞帔，但判詞暗示好景不長。",
+ e:"為目標忍耐是美德，但人生不只是「等到以後」。延遲享樂的同時，別把現在的自己餓壞了——此刻的你，同樣值得被好好照顧。",
+ psy:["延遲滿足（Delay of Gratification）","Mischel 的「棉花糖實驗」發現，能忍住等待較大獎勵的孩子，日後學業表現較佳。但 2018 年 Watts 等人的大規模重複研究指出，控制家庭背景與早期能力之後，這個關聯縮小許多。啟示是：自制力重要，但環境是否穩定、等待是否值得信任，同樣關鍵。"],
+ m:["ISTJ","守禮自持、盡責穩定、情感收斂。"]},
+
+{n:"秦可卿",jc:1,b:"姻",f:"賈蓉之妻，寧國府長孫媳",lv:"中吉",
+ p:["月滿須知虧有時","盛時先為衰時思","祭田家塾早安頓","夢裡叮嚀莫等遲"],
+ j:["情天情海幻情身","情既相逢必主淫","漫言不肖皆榮出","造釁開端實在寧"],pic:"高樓大廈，一位美人懸樑自縊。",jn:"脂批透露原稿有「淫喪天香樓」一回，今本改寫為病逝。",
+ i:"賈蓉之妻，寧國府的長孫媳婦，溫柔和順，深得賈母歡心；寶玉就是在她房中午睡時夢遊太虛幻境。她年紀輕輕便病逝，臨終託夢王熙鳳，以「月滿則虧，水滿則溢」提醒她：趁家族興盛時，在祖墳附近多置田莊房舍，將來即使家道敗落，祭祀與家塾仍有依靠。",
+ e:"最好的準備，是在順境時就替逆境打算。這不是悲觀，而是清醒：趁有餘力時，先為自己留一條退路。",
+ psy:["事前驗屍（Pre-mortem）","決策心理學家 Gary Klein 提出：計畫啟動前，先假設「一年後它失敗了」，請大家寫下失敗的原因。這能抵銷「計畫謬誤」與群體中的過度樂觀，找出平時沒人敢說的風險。可卿的託夢，正是一場替賈府做的事前驗屍——可惜沒有人真正執行。"],
+ m:["ENFJ","善解人意、人緣極好、具有遠見。"]},
+
+{n:"賈寶玉",b:"賈",f:"賈政與王夫人之子，住怡紅院",lv:"中平",
+ p:["銜玉而來性本真","憐花惜淚是深心","多情也要擔當起","莫待曲終才認真"],
+ i:"賈政與王夫人之子，出生時口中銜著一塊美玉，是賈母的心頭肉，住怡紅院。厭惡科舉仕途，稱追求功名的人為「祿蠹」，說女兒是水作的骨肉、男人是泥作的骨肉。他對身邊的女孩一片真心，卻無力保護金釧、晴雯，也無法決定自己的婚姻。今本結局中，他中舉後出家。",
+ e:"敏感與溫柔是珍貴的，但光有同情，不足以改變現實。在乎一個人，就要學著為他做點什麼，而不只是事後流淚。",
+ psy:["高敏感特質（Sensory Processing Sensitivity）","心理學家 Elaine Aron 提出，約有 15～20% 的人對環境刺激與他人情緒特別敏銳，處理資訊也較深入。這是一種氣質特質，不是疾病：在支持性的環境中能發揮同理心與創造力，在高壓環境中則容易過載。「差異感受性」理論也認為，這類人對好環境、壞環境的反應都比一般人大。"],
+ m:["ENFP","熱情理想、厭惡體制束縛、重視真情。"]},
+
+{n:"賈母",b:"史",f:"史太君，榮寧二府老祖宗",lv:"上吉",
+ p:["史家千金老祖宗","笑看兒孫福滿門","會吃會玩兼識人","福壽原來靠寬心"],
+ i:"賈代善之妻，出身金陵史侯家，人稱史太君、老祖宗，是賈府輩分最高的長輩。愛熱鬧、懂享受，品茶、賞月、聽戲、行令樣樣講究；看似溺愛寶玉、寬厚糊塗，實則洞察人情——賈赦強要鴛鴦為妾時，她一眼看穿、當場回絕。抄家之後，她拿出自己的積蓄分給子孫，安頓一家老小。",
+ e:"年紀越長，越懂得把時間花在讓自己快樂、也讓別人溫暖的事上。會生活、有分寸、關鍵時刻挺得住——這是閱歷給人的真正福氣。",
+ psy:["社會情緒選擇理論（Socioemotional Selectivity Theory）","Laura Carstensen 的研究發現，當人感覺「剩下的時間有限」，會更重視情感意義，偏好少而深的關係，也更注意正向訊息，稱為「正向效應」。這解釋了為什麼許多長者看起來比年輕人更知足。"],
+ m:["ESFJ","重人情和諧、善於凝聚家族、懂得營造歡樂。"]},
+
+{n:"賈政",b:"賈",f:"賈母次子，工部員外郎",lv:"中吉",
+ p:["工部郎中守禮嚴","棍棒之下父心煎","方正也須留溫軟","孩兒纔肯吐真言"],
+ i:"賈母次子，寶玉之父，官任工部員外郎。為人端方正直，崇尚讀書，對寶玉極為嚴厲。聽說寶玉與戲子琪官往來，又聽信賈環讒言，以為寶玉逼死了金釧，便把寶玉打得皮開肉綻。他不擅理家，家務多交給賈璉與門下清客，連下人私下剝削都未察覺。",
+ e:"嚴格可以是愛，但只有要求、沒有理解，孩子學會的是害怕，而不是方向。規矩與溫度，缺一不可。",
+ psy:["教養風格（Parenting Styles）","Diana Baumrind 將教養分為「威信型」（高要求、高回應）、「專制型」（高要求、低回應）與「放任型」（低要求、高回應）。研究多發現，威信型與孩子的自律、學業、心理健康最為正相關。賈政偏向專制型；對照溺愛薛蟠的薛姨媽，恰好是另一個極端。"],
+ m:["ISTJ","守規重禮、責任感強，不擅表達情感。"]},
+
+{n:"賈赦",b:"賈",f:"賈母長子，襲一等將軍",lv:"下下",
+ p:["襲爵承恩不自修","貪杯貪色更貪求","石呆子扇何須奪","欲壑難填百事休"],
+ i:"賈母長子，襲一等將軍爵。好色貪財，年老還強要母親身邊的鴛鴦為妾，鴛鴦當眾鉸髮明志；看上石呆子珍藏的古扇，便與賈雨村勾結，以拖欠官銀為由抄沒了扇子，害得石呆子不知生死。還把親生女兒迎春嫁給孫紹祖，抵了欠下的五千兩銀子。",
+ e:"想要的，永遠比擁有的多。當「得到」只帶來下一次的渴望，就該停下來問：我真正缺的是什麼？",
+ r:"練習「足夠」的感覺：每天記下三件已經擁有、值得感謝的事；想買、想要之前，先等四十八小時再決定。",
+ psy:["享樂適應（Hedonic Adaptation）","研究發現，人會很快習慣新得到的東西，快樂感隨之回到原點，於是需要更多刺激，俗稱「享樂跑步機」。Brickman 等人對樂透得主的研究即顯示，中獎者一段時間後的快樂程度，並未明顯高於一般人。把資源用在經驗、關係與助人上，比累積物品更能延長幸福感。"],
+ m:["ESTJ","固執己見、看重地位與掌控。亦有人認為是 ESTP。"]},
+
+{n:"賈璉",b:"賈",f:"賈赦之子，王熙鳳之夫",lv:"中平",
+ p:["風流公子性輕浮","眼前歡樂不回頭","一時快意千金債","今日貪歡明日愁"],
+ i:"賈赦之子，王熙鳳之夫，捐了個同知，在榮府管外頭的事務。能說會道，辦事還算俐落，對下人也不算刻薄；但好色輕浮，趁鳳姐生日與人私通，又瞞著鳳姐在外偷娶尤二姐。事發之後，他沒能保護尤二姐，眼看她被逼吞金而死。",
+ e:"衝動的當下很甜，代價卻總是分期付款。做決定前，想像三個月後的自己會怎麼看待這件事。",
+ psy:["現時偏誤（Present Bias）","行為經濟學發現，人會不成比例地看重「現在」的報酬，低估未來的代價；因此明知該存錢、該讀書，仍選擇眼前的享樂。對策是「預先承諾」：趁理性時先綁住未來的自己，例如讀書時把手機放到另一個房間。"],
+ m:["ESFP","隨和好交際、追求感官享樂、重當下。"]},
+
+{n:"賈珍",b:"賈",f:"寧國府當家，威烈將軍",lv:"下下",
+ p:["寧府當家一手遮","揮金如土恣奢華","權高最怕無人諫","身正方能正一家"],
+ i:"賈敬之子，襲三品爵威烈將軍，寧國府的實際當家人。父親出城修道，他在府中為所欲為：為兒媳秦可卿辦喪事極盡奢華，還為兒子賈蓉捐官撐場面；以練射為名聚眾賭博，與尤氏姊妹也糾纏不清。柳湘蓮曾諷刺寧府只有門口的石獅子是乾淨的。",
+ e:"權力越大，越需要有人敢對你說「不」。一個沒有人能提醒的領導者，犯錯只是時間問題。",
+ r:"刻意在身邊留一位敢唱反調的人；每當覺得「我說了算」時，多問一句：這件事若公開，我站得住腳嗎？",
+ psy:["權力的去抑制效應","Dacher Keltner 等人的「權力趨近／抑制理論」指出，掌權者較關注獎賞、較少顧慮風險與他人觀點，行為更衝動、更少自我約束；也有研究發現權力會降低換位思考的能力。這不是說有權的人都會變壞，而是說明權力需要外在制衡。"],
+ m:["ESTP","追求刺激、我行我素、重即時享樂。"]},
+
+{n:"賈環",b:"賈",f:"賈政與趙姨娘之子",lv:"下下",
+ p:["燈前推倒蠟油傾","只為心頭意不平","比來比去皆是苦","何如自己步前行"],
+ i:"賈政與趙姨娘之子，探春的同母弟弟。因庶出而受冷落，舉止粗糙，和丫鬟玩骰子輸了還耍賴。嫉妒寶玉得寵，故意推倒蠟燈，用滾燙的蠟油燙傷寶玉的臉；又在賈政面前誣告寶玉逼死金釧，害寶玉挨了一頓毒打。",
+ e:"被偏心對待確實不公平，但把人生花在盯著別人，只會讓自己越走越偏。同樣是庶出，探春選擇了另一條路。",
+ r:"把「他憑什麼有」換成「我可以練出什麼」：挑一項自己的本事，專注練三個月，只和昨天的自己比。",
+ psy:["社會比較理論（Social Comparison）","Festinger 指出，人會透過與他人比較來評估自己。長期「向上比較」又覺得差距無法縮小時，容易產生嫉妒與相對剝奪感。研究者進一步區分「良性嫉妒」（我也想變好）與「惡性嫉妒」（我想讓他變差），關鍵在於是否相信自己有改善的機會。"],
+ m:["ISTP","文本多寫其行為、少寫內心，難以定型，此為一說：衝動行事、不善表達情感。"]},
+
+{n:"賈蘭",b:"賈",f:"賈珠與李紈之子",lv:"上上",
+ p:["稻香村裡讀書聲","日日功夫不暫停","小樹終成桃李實","青雲路上步步登"],
+ i:"賈珠與李紈之子，自幼喪父，隨母親住在稻香村。讀書刻苦，閒時還在園中拿小弓追鹿、練習騎射。性情沉穩少言，不像賈環惹是生非。今本後四十回中，他與叔叔寶玉同科應試，雙雙中舉。",
+ e:"沒有捷徑的累積，就是最可靠的捷徑。你每天多練的那一點點，會在某一天一次兌現。",
+ psy:["刻意練習（Deliberate Practice）","Anders Ericsson 研究頂尖表現者，發現關鍵不只是練習時數，而是「有明確目標、在能力邊緣、有即時回饋、持續修正」的練習方式。後續統合研究顯示，練習量能解釋的差異因領域而異，天分與環境同樣有影響；但「怎麼練」確實比「練多久」重要。"],
+ m:["ISTJ","沉穩自律、目標明確、踏實累積。"]},
+
+{n:"賈瑞",b:"賈",f:"賈代儒之孫",lv:"下下",
+ p:["一心妄想入迷津","寶鑑休看正面人","反照骷髏方醒悟","執迷須早轉回身"],
+ i:"賈府家塾塾師賈代儒的長孫。對王熙鳳起了非分之想，鳳姐假意應允，兩度設下「相思局」：讓他在寒夜的穿堂凍了一整晚，又被潑了一身屎尿。他仍不死心，終於一病不起。跛足道人送來「風月寶鑑」，叮囑只能照背面，他卻偏偏去照正面，最後喪命。",
+ e:"最危險的不是得不到，而是明知不可能，還不斷「再試一次」。看清鏡子的背面很痛，卻能救命。",
+ r:"當你一直在等某個人的回應、反覆解讀對方的訊號時，先暫停互動一段時間，請旁觀的朋友幫你看清局勢。",
+ psy:["間歇性增強（Intermittent Reinforcement）","操作制約研究發現，「不定時才給獎勵」比「每次都給」更讓行為難以消失——這也是賭博讓人上癮的原理。鳳姐時冷時熱的回應，就像間歇性的獎勵，讓賈瑞越陷越深。再加上「動機性推理」：人會把模糊的訊號，解讀成自己希望的樣子。"],
+ m:["ISFP","此為一說：受感官與情緒驅動，難以抽身看清全局。"]},
+
+{n:"趙姨娘",b:"姻",f:"賈政之妾，探春與賈環之母",lv:"下下",
+ p:["一腔怨氣滿心田","處處疑人欺我先","敵意看人人亦敵","退步三分海闊天"],
+ i:"賈政之妾，生下探春與賈環。在府中地位低微，心懷怨懟，常為小事和丫鬟、小戲子吵鬧，曾因芳官拿茉莉粉充作薔薇硝而大鬧怡紅院。更買通馬道婆施魘魔法，讓寶玉與鳳姐幾乎喪命。探春理家時，她為兄弟趙國基的喪葬銀兩哭鬧，反讓女兒難堪。",
+ e:"處境不公平時，憤怒是正常的；但把每個人都當成敵人，最先失去的，是本來可能站在你這邊的人——包括自己的孩子。",
+ r:"生氣時先問自己：「有沒有別的解釋？」寫下三種不同的可能，再決定要不要反應。",
+ psy:["敵意歸因偏誤（Hostile Attribution Bias）","Kenneth Dodge 的研究發現，有些人面對模稜兩可的情境（被撞了一下、別人在笑），傾向解讀成「對方是故意針對我」，進而引發攻擊反應。這種偏誤與長期被排斥、缺乏安全感的經驗有關，也能透過練習「替代解釋」逐步改善。"],
+ m:["ESFP","此為一說：情緒外放、反應直接、容易衝動。"]},
+
+{n:"王夫人",b:"王",f:"賈政之妻，寶玉之母",lv:"中平",
+ p:["吃齋念佛面慈和","一怒之間禍患多","莫憑容貌斷人品","細查原委再評說"],
+ i:"賈政之妻，元春與寶玉的母親，出身金陵王家，是王熙鳳的姑母、薛姨媽的姊姊。平日吃齋念佛、寬厚少言，把家務交給鳳姐。但只要聽到可能「帶壞寶玉」的風聲就雷霆大怒：金釧因一句玩笑被攆出府而投井；晴雯只因長得俏麗，病中被攆出大觀園，含冤而死。",
+ e:"愛之深，容易防之過。當你擔心的只是「可能」，傷害的卻是真實的人。下判斷之前，多問一句：「有證據嗎？」",
+ psy:["基本歸因謬誤（Fundamental Attribution Error）","心理學家 Lee Ross 指出，人們解釋他人行為時，常高估個性、低估情境的影響。王夫人把寶玉的「不長進」歸咎於身邊丫鬟的品性，而不是教養方式或寶玉自己的性情。此外，「外貌偏誤」也在作祟：她以晴雯的長相推論她的品行。"],
+ m:["ISFJ","守舊護家、重倫常，情緒內斂，但爆發時嚴厲。"]},
+
+{n:"薛姨媽",b:"王",f:"王夫人之妹，嫁入薛家",lv:"中吉",
+ p:["慈母心腸軟似綿","孩兒闖禍替周全","疼他也要教擔當","方保家門百世安"],
+ i:"王夫人的妹妹，嫁入皇商薛家。丈夫早逝，帶著寶釵、薛蟠進京，寄住賈府梨香院。為人慈和，憐愛黛玉，常陪賈母說笑解悶。但對兒子一味溺愛：薛蟠打死人、在外惹禍，她總是花錢託人擺平。",
+ e:"保護孩子，不等於替他承擔所有後果。有時讓人吃一點虧，才是真正救了他。",
+ psy:["放任型教養","延續 Baumrind 的分類，高溫暖、低要求的「放任型」教養，孩子較容易衝動、自我控制較弱。近年研究也發現，過度介入、替孩子排除所有困難的教養方式（俗稱直升機父母），與孩子成年後的焦慮和低自我效能有關。"],
+ m:["ESFJ","親和溫厚、重家庭和睦、善於照顧人。"]},
+
+{n:"薛蟠",b:"薛",f:"薛姨媽之子，人稱呆霸王",lv:"下下",
+ p:["呆霸王名震金陵","揮拳鬧事不知停","事事有人收殘局","何年方得自長成"],
+ i:"薛姨媽之子、寶釵之兄，人稱「呆霸王」。為爭買香菱，縱奴打死馮淵，靠賈雨村徇情枉法了結此案；後來又因酒後鬧事打死人，再吃官司。不學無術，行酒令時說出粗俗的句子，惹得滿座哄笑。但他對母親、妹妹也有真心，從江南回來，特地給寶釵帶了一箱土儀。",
+ e:"如果每一次犯錯都有人替你收拾，你就永遠學不會長大。承擔後果雖然痛，卻是成熟唯一的路。",
+ r:"下次出了狀況，試著自己去道歉、自己想辦法補救，一次也好，不讓家人代勞。",
+ psy:["行為後果與學習","操作制約的基本原理：行為之後若沒有不愉快的後果，就不會減少。薛蟠每次闖禍都被母親用錢擺平，等於一再替這個行為解除代價。發展心理學也指出，衝動控制需要在「承受得起的挫折」中練習養成。"],
+ m:["ESTP","衝動好勝、活在當下、重感官刺激。"]},
+
+{n:"薛寶琴",b:"薛",f:"寶釵的堂妹，薛蝌之妹",lv:"上上",
+ p:["琉璃世界抱紅梅","走遍天涯見識開","眼界寬時心自闊","四方風物入詩來"],
+ i:"寶釵的堂妹，自幼隨父親經商，走遍大江南北，見過外國女子，還作了十首懷古絕句。容貌才情出眾，一到賈府就得賈母喜愛，送她珍貴的鳧靨裘，甚至有意為寶玉說親（她早已許配梅翰林家）。雪中抱著紅梅的身影，被賈母比作仇英的〈艷雪圖〉。",
+ e:"見識是最好的護身符。走得越遠、看得越多，越不容易被一時的得失困住。",
+ psy:["經驗開放性（Openness to Experience）","心理學界最廣泛使用的「五大人格模型」，包含開放性、盡責性、外向性、親和性與情緒穩定性。高開放性的人好奇、富想像力、喜歡新經驗，與創造力高度相關。研究也發現，深入接觸異文化的經驗，能提升創意思考與認知彈性。"],
+ m:["ENFP","好奇開朗、喜新體驗、才思敏捷。"]},
+
+/* ===== 丫鬟 ===== */
+{n:"襲人",ms:"寶玉",b:"婢",jt:"又副冊",f:"寶玉的大丫鬟，本姓花",lv:"中吉",
+ p:["花氣襲人伴怡紅","殷勤周到事事通","溫柔亦要存真我","莫把心機換好風"],
+ j:["枉自溫柔和順","空云似桂如蘭","堪羨優伶有福","誰知公子無緣"],pic:"一簇鮮花，一床破席。",jn:"「花」「席」諧音「花襲人」；「優伶」指琪官蔣玉菡。",
+ i:"本姓花，原是賈母的丫鬟，後來撥給寶玉。寶玉讀到陸游「花氣襲人知晝暖」之句，便替她改名襲人。她溫柔周到，把寶玉照顧得無微不至；曾向王夫人進言，建議讓寶玉搬出大觀園，從此深受王夫人信任，月錢比照姨娘。晴雯被攆後，寶玉曾暗自疑心她。寶玉出家後，她嫁給了蔣玉菡。",
+ e:"體貼別人是美德，但若所有的好都在經營「別人眼中的我」，久了會忘記自己真正想要什麼。周到之外，也留一點空間給真實的自己。",
+ psy:["印象管理與自我監控","社會學家 Goffman 把人際互動比喻為舞台，人會有意識地管理自己在他人眼中的形象。心理學家 Snyder 進一步提出「自我監控」：高自我監控者善於察言觀色、依場合調整言行，人緣往往較好；但若過度，別人會難以判斷他的真實立場，反而降低信任。"],
+ m:["ISFJ","體貼周到、重秩序與安穩、善於照顧人。"]},
+
+{n:"晴雯",ms:"寶玉",b:"婢",jt:"又副冊",f:"寶玉房中丫鬟",lv:"下下",
+ p:["撕扇千金一笑開","補裘病裡費心裁","心高身賤非其罪","霽月光風總會來"],
+ j:["霽月難逢","彩雲易散","心比天高","身為下賤","風流靈巧招人怨","壽夭多因誹謗生","多情公子空牽念"],pic:"既非人物，也無山水，只有水墨渲染的滿紙烏雲濁霧。",jn:"「霽月」藏「晴」，「彩雲」即「雯」。",
+ i:"寶玉房中的丫鬟，原是賴大家買來孝敬賈母的。長得俏麗，心靈手巧，說話卻鋒利不饒人。寶玉任她撕扇子取樂，只為博她一笑；她病中熬夜，替寶玉補好燒破的孔雀毛「雀金裘」。王夫人嫌她長得太標緻、像狐狸精，抄檢大觀園後，把病中的她攆了出去，她不久便死在兄嫂家中。寶玉作〈芙蓉女兒誄〉祭她。",
+ e:"真性情很珍貴，但鋒芒太露，容易讓人只記得你的刺，忘了你的好。直率不必改掉，只要學會挑時機、留餘地。",
+ r:"想反駁之前先數到五；把「你怎麼可以」換成「我希望」。同時記得：被誤解不是你的錯，找個懂你的人說說。",
+ psy:["心理抗拒（Reactance）","Jack Brehm 的研究發現，當人感覺自由受到威脅或限制，會產生強烈的抗拒動機，反而更想做被禁止的事、更堅持原本的立場。晴雯越被人指點管教，越要頂嘴、越不肯收斂——這是人之常情，但也常讓處境更艱難。"],
+ m:["ESTP","直率敢言、手巧能幹、不肯低頭。亦有人認為是 ISTP。"]},
+
+{n:"小紅",ms:"寶玉→鳳姐",b:"婢",f:"本名林紅玉，後隨王熙鳳",lv:"上上",
+ p:["怡紅院外少人知","一句回話展雄姿","機會從來給有備","敢站前頭莫自卑"],
+ i:"本名林紅玉，因名字犯了寶玉、黛玉的「玉」字，改叫小紅。她在怡紅院只做粗活，連近身倒茶的機會都被大丫鬟擋下。一次替王熙鳳傳話，把四五家的事一口氣說得清清楚楚，鳳姐大為賞識，當場把她要到身邊。她與賈芸因一方手帕結緣；據脂批，賈府落難後，她曾到獄神廟探望。",
+ e:"沒人看見你，不代表你不重要；但機會來時，要能說得清楚、做得俐落。平時的準備，就是替自己等待那一句回話。",
+ psy:["主動性人格（Proactive Personality）","Bateman 與 Crant 提出，主動性人格的人不被環境限制，會主動尋找機會、採取行動改變處境。研究發現這項特質與職涯成就、工作表現都有正相關。小紅在不被重用的位置上，仍抓住一次機會讓人看見自己的能力。"],
+ m:["ESTJ","口齒伶俐、辦事俐落、目標明確。"]},
+
+{n:"紫鵑",ms:"黛玉",b:"婢",f:"黛玉的貼身丫鬟",lv:"中吉",
+ p:["瀟湘館裡夜燈明","一片痴心護主情","情辭試玉知深淺","為人謀事總真誠"],
+ i:"原名鸚哥，是賈母的丫鬟，黛玉進府後撥給了她，從此形影不離。她故意騙寶玉說黛玉要回蘇州，試探他的真心，寶玉當場急得發了痴病。她也勸黛玉趁賈母還健在時，早點把終身大事定下來。今本中，黛玉死後，她隨惜春出家。",
+ e:"真正為一個人好，不只是陪著，而是願意替他想到將來。但照顧別人的同時，也要記得照顧自己。",
+ psy:["同理－利他假說與同情疲勞","心理學家 Batson 提出，當我們真正站在他人立場感受其處境（同理關懷），就會產生不求回報的助人動機。但臨床研究也發現，長期照顧他人痛苦的人，容易出現「同情疲勞」：情緒耗竭、麻木。好的照顧者，需要自己的支持與休息。"],
+ m:["INFJ","忠誠體貼、洞察人心、替人設想長遠。"]},
+
+{n:"鶯兒",ms:"寶釵",b:"婢",f:"寶釵的丫鬟，本名黃金鶯",lv:"中吉",
+ p:["柳葉編籃巧手工","絲絲結絡意從容","專心一事忘憂慮","歲月都成錦繡中"],
+ i:"本名黃金鶯，寶釵嫌拗口，改叫鶯兒。第八回中，她最先點出寶玉玉上的字，和寶釵金鎖上的字恰好是一對。她手巧，會打各式絡子，曾替寶玉打梅花絡子來裝通靈寶玉；也曾在柳葉渚邊，隨手折柳條編出精巧的花籃。",
+ e:"一門手藝，是讓心安定下來的好方法。當你專注做好一件小事，焦慮就沒有空隙鑽進來。",
+ psy:["心流（Flow）","心理學家 Csikszentmihalyi 發現，當任務難度與能力相當、目標明確、有即時回饋時，人會全神投入，忘了時間與自我，這種狀態稱為「心流」。手作、樂器、運動、解題都容易帶來心流，而經常經歷心流的人，生活滿意度也較高。"],
+ m:["ESFJ","活潑親切、手巧勤快、善於應對。"]},
+
+{n:"平兒",ms:"鳳姐",b:"婢",f:"王熙鳳的陪嫁丫頭，賈璉之妾",lv:"上吉",
+ p:["夾縫之中兩面難","平心行事度波瀾","寬人一步留恩義","他日方知路自寬"],
+ i:"王熙鳳的陪嫁丫頭，也是賈璉的妾，夾在兩人之間受盡委屈，鳳姐吃醋時還被打。但她心地善良、處事公道：墜兒偷了她的蝦鬚鐲，她悄悄處理，既顧全寶玉的面子，也怕晴雯知道了動氣；玫瑰露失竊一案，她說服寶玉出面承擔，保全了探春的顏面，稱「判冤決獄平兒行權」。今本中，她後來被扶正。",
+ e:"在夾縫中做人最難，但也最能練出智慧。處理事情時同時顧到公道與人情，你留給別人的餘地，將來都會變成自己的路。",
+ psy:["情緒智力（Emotional Intelligence）","Salovey 與 Mayer 提出情緒智力，包括覺察、運用、理解與管理自己和他人情緒的能力，後來由 Goleman 推廣為「EQ」。研究發現它與人際關係、衝突處理有關；但能否預測成就，學界仍有爭論。平兒是紅樓夢中高情緒智力的典範。"],
+ m:["ISFJ","體貼周全、低調穩重、顧全大局。亦有人認為是 ENFJ。"]},
+
+{n:"鴛鴦",ms:"賈母",b:"婢",f:"賈母的首席大丫鬟",lv:"中吉",
+ p:["當眾一言立誓盟","富貴不移志自明","說不之時需勇氣","守得底線好前行"],
+ i:"賈母身邊最得力的大丫鬟，掌管賈母的箱籠財物，行酒令時擔任令官，連鳳姐都要敬她三分。賈赦想納她為妾，她當著賈母與眾人的面鉸下頭髮，發誓終身不嫁。她也曾撞見司棋的私情，卻答應保密。今本中，賈母死後，她隨之殉主。",
+ e:"拒絕權勢需要勇氣，而讓拒絕「收不回來」，是一種智慧。在最多人的場合說清楚你的底線，別人就很難再勉強你。",
+ psy:["公開承諾效應（Public Commitment）","社會心理學研究（如 Deutsch 與 Gerard）發現，公開表態的決定比私下決定更難被動搖，因為人有維持言行一致的動機，反悔也要付出社會成本。鴛鴦選擇在賈母面前發誓，正是用公開承諾替自己築起防線。"],
+ m:["ESTJ","精明幹練、原則分明、有擔當。"]},
+
+{n:"金釧",ms:"王夫人",b:"婢",f:"王夫人的丫鬟，玉釧之姊",lv:"下下",
+ p:["一句玩笑起風波","羞憤難當淚似河","錯處一時非一世","留得身在路還多"],
+ i:"王夫人的丫鬟，玉釧的姊姊。一個午後，王夫人小睡，寶玉來和她說笑，她隨口打趣了一句，王夫人醒來便打了她一巴掌，把她攆出府去。她不堪羞辱，投井而死。寶玉心懷愧疚，在她生日那天獨自到城外祭她；賈環卻藉此事向賈政誣告寶玉，害寶玉挨打。",
+ e:"一時的錯，不等於整個人的錯；一時的羞辱，也不會是一輩子的定論。熬過最難堪的那一刻，路還很長。",
+ r:"被責罰時提醒自己：錯的是那件事，不是你這個人。找一位信任的人說出來。如果你正感到撐不下去，可以撥打 1925 安心專線（24 小時）。",
+ psy:["羞恥與內疚","心理學家 June Tangney 區分兩種感受：「內疚」針對行為（我做錯了一件事），會促使人道歉、補救；「羞恥」針對整個自我（我是個糟糕的人），常讓人想躲藏、甚至自我毀滅。學會把「我很糟」轉成「那件事做得不好」，是保護自己的重要能力。"],
+ m:["ESFP","活潑愛說笑、率性直接。文本描寫不多，此為一說。"]},
+
+{n:"司棋",ms:"迎春",b:"婢",f:"迎春的大丫鬟",lv:"下下",
+ p:["情書一出起風雷","情深不怕世人猜","深情也要謀長遠","莫教衝動誤將來"],
+ i:"迎春的大丫鬟，王善保家的外孫女。性情剛烈，和主子的軟弱正好相反，曾因要一碗燉蛋不得，帶人大鬧廚房。她與表弟潘又安私下相戀，約會時被鴛鴦撞見。抄檢大觀園時，竟從她的箱子裡搜出潘又安的書信與信物，當場被攆出府。今本中，潘又安日後發財回來，她母親仍不肯答應，兩人先後殉情。",
+ e:"真心值得珍惜，但愛情不是只靠勇氣。越在乎一段關係，越需要為它想得長遠，而不是賭上一切。",
+ r:"遇到阻力時，先找信任的長輩或朋友商量，而不是獨自硬碰。情緒最激烈的時候不做重大決定；需要時可撥打 1925 安心專線。",
+ psy:["羅密歐與茱麗葉效應","1972 年 Driscoll 等人的研究發現，父母越反對，情侶的愛情似乎越強烈，被稱為「羅密歐與茱麗葉效應」。但 2014 年 Sinclair 等人的大規模重複研究得到相反的結果：親友越支持，關係的品質與承諾越高。反對或許讓人一時更堅定，卻往往不利於關係長久。"],
+ m:["ESTP","剛烈果決、敢愛敢恨、行動力強。"]},
+
+{n:"侍書",ms:"探春",b:"婢",f:"探春的丫鬟",lv:"上吉",
+ p:["近朱者赤主家風","應對分明氣勢雄","擇友擇師須用心","身邊榜樣最相通"],
+ i:"探春的丫鬟。抄檢大觀園時，王善保家的挨了探春一記耳光，還在窗外嘀咕抱怨，侍書立刻伶牙俐齒地回嘴，句句有理、氣勢十足。鳳姐聽了笑說，真是有其主必有其僕。",
+ e:"你常和誰在一起，就會慢慢長成誰的樣子。選擇身邊的人，其實也是在選擇未來的自己。",
+ psy:["社會學習理論（Social Learning Theory）","Albert Bandura 的「波波玩偶實驗」顯示，孩子會模仿成人的攻擊行為，說明人不必親身經歷獎懲，也能透過「觀察」學會行為。侍書的膽識與口才，明顯帶著探春的影子——身邊的榜樣，是最有力的老師。"],
+ m:["ESTJ","文本描寫不多，此為一說：口齒伶俐、立場分明。"]},
+
+{n:"入畫",ms:"惜春",b:"婢",f:"惜春的丫鬟",lv:"中平",
+ p:["無端一夜起風波","私物分明罪幾何","委屈莫將身自怨","清者自清且放歌"],
+ i:"惜春的丫鬟。抄檢大觀園時，從她的箱中搜出一大包金銀錁子、玉帶板和男人的靴襪。她哭著說明，這是哥哥在寧府當差時賈珍賞的，因怕叔嬸拿去花用，才託人偷偷帶進來保管。查證屬實，但私相傳送仍犯了規矩。尤氏替她求情，惜春卻堅持要尤氏把她帶走。",
+ e:"有時你被牽連，並不是因為你做錯了什麼，而是別人急著保全自己。委屈是真的，但不必因此懷疑自己的價值。",
+ psy:["公正世界信念（Just-World Belief）","心理學家 Melvin Lerner 發現，人傾向相信「世界是公平的，好人有好報、壞事必有原因」。為了維持這個信念，人們有時反而會責怪無辜的受害者。惜春急著與入畫切割，旁觀者也覺得「她一定有錯」，正是這種心理。"],
+ m:["ISFJ","文本描寫不多，此為一說：念舊顧家、安分守己。"]},
+
+{n:"翠縷",ms:"湘雲",b:"婢",f:"史湘雲的丫鬟",lv:"上吉",
+ p:["隨主花陰論陰陽","拾得麒麟映日光","好奇多問何妨事","一問開來天地長"],
+ i:"史湘雲的丫鬟。第三十一回，她跟著湘雲在園中散步，一路追問陰陽的道理：花草、日月、連扇子都要分陰陽，最後自己得出結論說主子是陽、奴才是陰，逗得湘雲大笑。途中，她還拾到寶玉遺落的金麒麟。",
+ e:"會問問題的人，學得最快。別怕問題太天真——每一個「為什麼」，都在替你打開一扇門。",
+ psy:["好奇心的資訊缺口理論","行為經濟學家 George Loewenstein 提出，當人察覺「我知道一點、但還不完整」時，會產生想填補缺口的強烈動機，這就是好奇心。神經科學研究也發現，好奇狀態下學到的東西記得更牢。翠縷一路追問，正是資訊缺口被點燃的樣子。"],
+ m:["ENFP","好奇愛問、天真活潑、聯想跳躍。"]},
+
+{n:"香菱",ms:"薛蟠",b:"婢",jt:"副冊",f:"本名甄英蓮，薛蟠之妾",lv:"中平",
+ p:["生小飄零似斷萍","一心學詩夢裡成","良師搭梯容易上","苦吟終得月華清"],
+ j:["根并荷花一莖香","平生遭際實堪傷","自從兩地生孤木","致使香魂返故鄉"],pic:"一株桂花，下面一池沼，水涸泥乾，蓮枯藕敗。",jn:"「兩地生孤木」合為「桂」，指薛蟠之妻夏金桂。香菱為副冊之首。",
+ i:"甄士隱之女甄英蓮，元宵夜被拐走，長大後被賣，又被薛蟠強買，當時還鬧出人命。進入大觀園後，她拜黛玉為師學詩：黛玉要她先熟讀王維的五律、杜甫的七律、李白的七絕打底。她廢寢忘食地苦吟詠月，連夢裡都在作詩，第三首終於讓眾人稱讚。後來薛蟠娶了夏金桂，她受盡折磨。",
+ e:"起點再低，也能透過學習找到屬於自己的光。找對老師、用對方法，再加上一點傻勁，就能走得比想像中更遠。",
+ psy:["近側發展區與鷹架","Vygotsky 提出「近側發展區」：學習者獨立能做到的，和在他人協助下能做到的，兩者之間的差距，就是最有效的學習區。Wood、Bruner 等人稱這種協助為「鷹架」，會隨能力提升而逐步撤除。黛玉先指定讀本、再讓香菱自己寫、最後逐首點評，正是鷹架式教學。"],
+ m:["ISFP","單純專注、溫柔敏感、沉浸於美的事物。"]}
+];
+
+
+/* 人物檔案：h 園中住所｜c 詩社別號｜a 外貌[文句,出處]｜q 經典對話[文句,出處]｜w 作品[題,[句],出處] */
+const EXTRA={
+"林黛玉":{h:"瀟湘館",c:"瀟湘妃子",a:["兩彎似蹙非蹙罥煙眉，一雙似喜非喜含情目。態生兩靨之愁，嬌襲一身之病。淚光點點，嬌喘微微。閒靜時如姣花照水，行動處似弱柳扶風。","第三回"],q:["我就知道，別人不挑剩下的也不給我。","第七回，周瑞家的送宮花"],w:["葬花吟（節錄）",["花謝花飛花滿天，紅消香斷有誰憐？","一年三百六十日，風刀霜劍嚴相逼。","爾今死去儂收葬，未卜儂身何日喪？","儂今葬花人笑痴，他年葬儂知是誰？"],"第二十七回"]},
+"薛寶釵":{h:"蘅蕪苑",c:"蘅蕪君",a:["唇不點而紅，眉不畫而翠，臉若銀盆，眼如水杏。罕言寡語，人謂藏愚；安分隨時，自云守拙。","第八回"],q:["男人們讀書不明理，尚且不如不讀書的好，何況你我。","第四十二回，勸黛玉"],w:["臨江仙・柳絮",["白玉堂前春解舞，東風捲得均勻。","蜂圍蝶陣亂紛紛。幾曾隨逝水，豈必委芳塵。","萬縷千絲終不改，任他隨聚隨分。","韶華休笑本無根，好風頻借力，送我上青雲。"],"第七十回"]},
+"賈元春":{h:"不住園中；大觀園即為她省親所建",q:["當日既送我到那不得見人的去處，好容易今日回家，娘兒們一會，不說說笑笑，反倒哭起來。","第十八回，省親"],w:["大觀園題詩",["銜山抱水建來精，多少工夫築始成。","天上人間諸景備，芳園應錫大觀名。"],"第十八回"]},
+"賈探春":{h:"秋爽齋",c:"蕉下客",a:["削肩細腰，長挑身材，鴨蛋臉面，俊眼修眉，顧盼神飛，文彩精華，見之忘俗。","第三回"],q:["我但凡是個男人，可以出得去，我必早走了，立一番事業，那時自有我一番道理。偏我是女孩兒家，一句多話也沒有我亂說的。","第五十五回"],w:["詠白海棠（節錄）",["斜陽寒草帶重門，苔翠盈鋪雨後盆。","玉是精神難比潔，雪為肌骨易銷魂。"],"第三十七回"]},
+"史湘雲":{h:"客居，與寶釵同住蘅蕪苑",c:"枕霞舊友",a:["越顯的蜂腰猿背，鶴勢螂形。","第四十九回，穿起小騷達子的裝束時"],q:["是真名士自風流，你們都是假清高，最可厭的。","第四十九回，蘆雪庵烤鹿肉"],w:["醉眠芍藥茵時的酒令",["泉香而酒冽，玉碗盛來琥珀光，","直飲到梅梢月上，醉扶歸，","卻為宜會親友。"],"第六十二回"]},
+"妙玉":{h:"櫳翠庵",q:["一杯為品，二杯即是解渴的蠢物，三杯便是飲牛飲騾了。","第四十一回，櫳翠庵品茶"],w:["中秋夜續聯句（結尾）",["芳情只自遣，雅趣向誰言。","徹旦休云倦，烹茶更細論。"],"第七十六回"]},
+"賈迎春":{h:"紫菱洲綴錦樓",c:"菱洲",a:["肌膚微豐，合中身材，腮凝新荔，鼻膩鵝脂，溫柔沉默，觀之可親。","第三回"],q:["他們的不是，自作自受，我也不能討情，我也不去苛責就是了。","第七十三回，乳母偷金鳳事發"],w:["燈謎（謎底：算盤）",["天運人功理不窮，有功無運也難逢。","因何鎮日紛紛亂，只為陰陽數不同。"],"第二十二回"]},
+"賈惜春":{h:"蓼風軒（暖香塢）",c:"藕榭",a:["身量未足，形容尚小。","第三回"],q:["不作狠心人，難得自了漢。","第七十四回，攆走入畫"],w:["燈謎（謎底：佛前海燈）",["前身色相總無成，不聽菱歌聽佛經。","莫道此生沉黑海，性中自有大光明。"],"第二十二回"]},
+"王熙鳳":{a:["一雙丹鳳三角眼，兩彎柳葉吊梢眉，身量苗條，體格風騷，粉面含春威不露，丹唇未啟笑先聞。","第三回"],q:["我從來不信什麼是陰司地獄報應的，憑是什麼事，我說要行就行！","第十五回，弄權鐵檻寺"],w:["蘆雪庵即景聯句（起句）",["一夜北風緊"],"第五十回。鳳姐自稱不識字，卻以這句粗話起頭，眾人都說好"]},
+"李紈":{h:"稻香村",c:"稻香老農",q:["若論風流別致，自是這首；若論含蓄渾厚，終讓蘅稿。","第三十七回，評海棠詩"],w:["省親題詩（節錄）",["秀水明山抱復回，風流文采勝蓬萊。","綠裁歌扇迷芳草，紅襯湘裙舞落梅。"],"第十八回"]},
+"秦可卿":{a:["生得裊娜纖巧，行事又溫柔和平。","第五回"],q:["常言「月滿則虧，水滿則溢」，又道是「登高必跌重」。","第十三回，託夢鳳姐"],w:["託夢臨別之語",["三春去後諸芳盡，各自須尋各自門。"],"第十三回"]},
+"賈寶玉":{h:"怡紅院",c:"怡紅公子（又稱絳洞花主、富貴閒人）",a:["面若中秋之月，色如春曉之花，鬢若刀裁，眉如墨畫，睛若秋波。雖怒時而若笑，即瞋視而有情。","第三回"],q:["女兒是水作的骨肉，男人是泥作的骨肉。我見了女兒，我便清爽；見了男子，便覺濁臭逼人。","第二回，冷子興轉述"],w:["紅豆詞（節錄）",["滴不盡相思血淚拋紅豆，","開不完春柳春花滿畫樓，","睡不穩紗窗風雨黃昏後，","忘不了新愁與舊愁。"],"第二十八回"]},
+"賈母":{q:["我通共剩了這麼一個可靠的人，他們還要來算計！","第四十六回，賈赦要鴛鴦"],w:["行牙牌令",["頭上有青天。","六橋梅花香徹骨。","一輪紅日出雲霄。","這鬼抱住鍾馗腿。"],"第四十回，鴛鴦做令官"]},
+"賈政":{q:["明日釀到他弒君殺父，你們才不勸不成！","第三十三回，笞打寶玉"],w:["燈謎（謎底：硯台）",["身自端方，體自堅硬。","雖不能言，有言必應。"],"第二十二回"]},
+"賈赦":{q:["咱們的子弟都原該讀些書，不過比別人略明白些，可以做得官時就跑不了一個官的。","第七十五回，稱讚賈環的詩"]},
+"賈珍":{q:["如何料理，不過盡我所有罷了！","第十三回，籌辦秦可卿喪事"]},
+"賈環":{a:["人物委瑣，舉止荒疏。","第二十三回"],q:["我拿什麼比寶玉呢。你們怕他，都和他好，都欺負我不是太太養的。","第二十回，賭錢賴帳"],w:["燈謎（謎底：枕頭、獸頭）",["大哥有角只八個，二哥有角只兩根。","大哥只在床上坐，二哥愛在房上蹲。"],"第二十二回。元妃看了，傳諭說不通"]},
+"賈蘭":{h:"隨母住稻香村",w:["姽嫿詞",["姽嫿將軍林四娘，玉為肌骨鐵為腸。","捐軀自報恆王後，此日青州土亦香。"],"第七十八回"]},
+"趙姨娘":{q:["如今你舅舅死了，你多給了二三十兩銀子，難道太太就不依你？","第五十五回，向探春爭喪葬銀"]},
+"王夫人":{q:["好個美人！真像個病西施了。","第七十四回，召見晴雯"]},
+"薛姨媽":{h:"黛玉病中，曾搬進瀟湘館照看她"},
+"薛蟠":{w:["酒令（節錄）",["女兒愁，繡房攛出個大馬猴。","女兒喜，洞房花燭朝慵起。"],"第二十八回。前一句逗得眾人大笑"]},
+"薛寶琴":{h:"隨賈母同住，未在園中獨居",a:["倒像老太太屋裡掛的仇十洲畫的〈艷雪圖〉。","第五十回，眾人見她雪中抱紅梅"],w:["赤壁懷古",["赤壁沉埋水不流，徒留名姓載空舟。","喧闐一炬悲風冷，無限英魂在內遊。"],"第五十一回"]},
+"襲人":{h:"怡紅院",q:["論理，我們二爺也須得老爺教訓兩頓。","第三十四回，對王夫人進言"]},
+"晴雯":{h:"怡紅院",a:["水蛇腰，削肩膀兒，眉眼又有些像你林妹妹的。","第七十四回，王夫人語"],q:["我雖生的比別人略好些，並沒有私情勾引你，怎麼一口死咬定了我是個狐狸精！我太不服。","第七十七回，寶玉探病"]},
+"小紅":{h:"怡紅院，後隨鳳姐",a:["容長臉面，細巧身材，卻十分俏麗乾淨。","第二十四回"],q:["千里搭長棚，沒有個不散的筵席，誰守誰一輩子呢？","第二十六回"]},
+"紫鵑":{h:"瀟湘館",q:["萬兩黃金容易得，知心一個也難求。","第五十七回，勸黛玉"]},
+"鶯兒":{h:"蘅蕪苑",q:["我聽這兩句話，倒像和姑娘的項圈上的兩句話是一對兒。","第八回，看通靈寶玉"]},
+"平兒":{q:["得放手時須放手，什麼大不了的事，樂得不施恩呢。","第六十一回"]},
+"鴛鴦":{a:["蜂腰削背，鴨蛋臉面，烏油頭髮，高高的鼻子，兩邊腮上微微的幾點雀斑。","第四十六回"],q:["別說大老爺要我做小老婆，就是太太這會子死了，他三媒六聘的娶我去作大老婆，我也不能去。","第四十六回"]},
+"金釧":{q:["金簪子掉在井裡頭，有你的只是有你的。","第三十回，與寶玉說笑"]},
+"司棋":{h:"紫菱洲綴錦樓",a:["高大豐壯身材。","第七十一回"]},
+"侍書":{h:"秋爽齋",q:["你果然回老娘家去，倒是我們的造化了。只怕捨不得去。","第七十四回，回嘴王善保家的"]},
+"入畫":{h:"蓼風軒"},
+"翠縷":{h:"隨湘雲",q:["知道了，姑娘是陽，我就是陰。","第三十一回，論陰陽"]},
+"香菱":{h:"入園後隨寶釵住蘅蕪苑",a:["倒好個模樣兒，竟有些像咱們東府裡蓉大奶奶的品格兒。","第七回，周瑞家的語"],q:["據我看來，詩的好處，有口裡說不出來的意思，想去卻是逼真的。又似乎無理的，想去竟是有理有情的。","第四十八回，向黛玉談詩"],w:["吟月（第三首）",["精華欲掩料應難，影自娟娟魄自寒。","一片砧敲千里白，半輪雞唱五更殘。","綠蓑江上秋聞笛，紅袖樓頭夜倚欄。","博得嫦娥應借問，緣何不使永團圓！"],"第四十九回"]}
+};
+function objHTML(n){
+  const o=typeof OBJ!=="undefined"&&OBJ[n];if(!o)return "";
+  return `<div class="card objc"><div class="oracle-h">關鍵物件</div><div class="obj-n">${o[0]}</div>${o[4]?`<div class="obj-ot">${o[4].map(l=>`<p>${l}</p>`).join("")}</div>`:""}<dl class="facts"><dt>情節</dt><dd>${o[2]}</dd><dt>象徵</dt><dd>${o[3]}</dd></dl>${srcHTML(o[1])}</div>`;
+}
+function extraHTML(n){
+  const x=EXTRA[n]||{};
+  let out="";
+  const rows=[];
+  if(x.h) rows.push(["園中住所",x.h]);
+  if(x.c) rows.push(["詩社別號",x.c]);
+  if(x.a) rows.push(["外貌",`${x.a[0]}${srcHTML(x.a[1])}`]);
+  if(rows.length) out+=`<div class="card"><div class="oracle-h">人物檔案</div><dl class="facts">${rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("")}</dl></div>`;
+  if(x.q) out+=`<div class="card"><div class="oracle-h">經典對話</div><p class="quote">「${x.q[0]}」</p>${srcHTML(x.q[1].replace(/[，。].*$/,""),QSC[n]?QSC[n][0]:"")}</div>`;
+  if(x.w) out+=`<div class="card"><div class="oracle-h">作品節錄</div><div class="work-t">〈${x.w[0]}〉</div><div class="work-l">${x.w[1].map(l=>`<p>${l}</p>`).join("")}</div><div style="text-align:center">${srcHTML(x.w[2])}</div></div>`;
+  out+=objHTML(n);
+  return out;
+}
+
+/* MBTI 判斷理由：每位四項 [字母, 理由]；MXA 為另一種說法的理由 */
+const MXL={E:"外向：能量來自人群與互動",I:"內向：能量來自獨處與內省",S:"實感：重具體事實與經驗",N:"直覺：重聯想、象徵與可能性",T:"思考：以道理、利害做判斷",F:"情感：以感受、價值做判斷",J:"判斷：喜歡計畫、秩序與定案",P:"感知：隨機應變、保持彈性"};
+const MX={
+"林黛玉":[["I","喜獨處，自言「天性喜散不喜聚」，常獨自在瀟湘館垂淚、葬花，不愛熱鬧場合。"],["N","見落花便聯想到自己的命運，〈葬花吟〉以花喻人，思緒充滿象徵與聯想。"],["F","判斷一切以真情為準，最在意寶玉的心意；從不勸寶玉求取功名，看重的是彼此的真心。"],["P","說話想到就說，不經營人際分寸，常無意間得罪人；生活隨心而不按章法。"]],
+"薛寶釵":[["I","「罕言寡語，人謂藏愚」，心事不外露，想法多半藏在心裡。"],["S","重實務與經驗：懂藥方，惜春畫大觀園圖時，她一口氣開出詳細的畫具清單。"],["T","處事以理為先：金釧投井後，她反勸王夫人多賞幾兩銀子便是，冷靜到近乎冷淡。"],["J","「安分隨時，自云守拙」，守禮法、有規劃，勸寶玉讀書立身，一言一行合乎分寸。"]],
+"賈元春":[["I","深居宮中，省親時大多克制情緒，只在私下對父母流淚傾訴。"],["N","能看見繁華背後的隱憂，省親時一再叮囑不可奢華過費；燈謎「爆竹」也暗示好景短暫。"],["F","重親情：省親最動情的時刻，是與祖母、母親執手嗚咽；還特地傳諭讓寶玉和姊妹們住進大觀園。"],["J","嚴守宮廷禮制，行事有分寸，即使回家也按儀制進行。"]],
+"賈探春":[["E","主動發帖邀眾人結海棠詩社；理家時當眾議事、發號施令，毫不怯場。"],["N","看得見大局：抄檢時直言大家族會「從家裡自殺自滅起來」；理家時想出承包園子的新制度。"],["T","公私分明：生母趙姨娘為舅舅爭喪葬銀，她仍堅持照舊例辦理，不因親情破例。"],["J","有規劃、有決斷，推行「興利除弊」，把改革落實成具體章程。"]],
+"史湘雲":[["E","一來就熱鬧，愛說愛笑，常主動張羅詩社與宴席。"],["S","活在當下、重感官享受：雪天烤鹿肉、醉臥芍藥茵、愛穿男裝打扮。"],["F","心直口快、情感真摯，說話常不考慮後果，曾脫口把黛玉比作戲子。"],["P","隨性不拘：睡覺把胳膊甩在被外，想到什麼就做什麼。"]],
+"妙玉":[["I","離群獨居櫳翠庵，極少與人往來，連下帖都自署「檻外人」。"],["N","重精神與象徵，自居世俗之外，偏愛莊子的文章。"],["F","以個人好惡與美感做判斷：嫌棄劉姥姥用過的杯子，對寶玉卻另眼相看，都出於情感而非道理。"],["J","生活自有一套嚴格規矩：茶具、用水、品茶方式一絲不苟。"]],
+"賈迎春":[["I","沉默寡言，被下人叫作「二木頭」。"],["S","關注眼前的小事，下棋、讀《太上感應篇》，不去設想將來。"],["F","心軟怕衝突，寧可自己吃虧，也不願讓人難堪。"],["P","被動、隨遇而安，不規劃也不爭取，事情來了就接受。"]],
+"賈惜春":[["I","獨來獨往，與寧府疏遠，最終遁入空門。"],["N","從三位姐姐的遭遇看穿「三春景不長」，思考的是人生的終局。"],["T","決斷不受人情左右：攆走入畫時，連嫂子尤氏求情都不理會。"],["J","一旦下定決心便堅持到底，無論是切割寧府還是出家。"]],
+"王熙鳳":[["E","「丹唇未啟笑先聞」，人未到聲先到，永遠是場面的中心。"],["S","對細節與實務極敏銳：協理寧國府時，把每個人的職責、時辰、器物都分派得清清楚楚。"],["T","以利益與結果做判斷：放高利貸、弄權鐵檻寺收三千兩銀子，少顧念他人感受。"],["J","講紀律、重掌控：寧府有僕人點卯遲到，她當場下令打板子立威。"]],
+"李紈":[["I","守寡後「如槁木死灰一般」，不爭不搶，少與人爭鋒。"],["S","務實過日子，專心教養賈蘭、陪姑娘們做針線。"],["T","評詩公允客觀：海棠詩社評比時，她依詩論詩，不看交情。"],["J","守禮自持，生活規律，恪守本分。"]],
+"秦可卿":[["E","人緣極好，上下都喜歡她，是賈母眼中重孫媳裡最得意的一個。"],["N","具遠見，託夢時預見家族的衰敗，並提出長遠的對策。"],["F","溫柔和平，關心他人；託夢時心中念著的是鳳姐與家族的未來。"],["J","替家族預作安排：置祭田、辦家塾，未雨綢繆。"]],
+"賈寶玉":[["E","愛熱鬧，喜歡和姊妹們聚在一起，只盼人常聚不散。"],["N","想像力豐富、常發奇想，說自己死後要「化成一股輕煙」。"],["F","以感情衡量一切：憐惜女孩子、厭惡仕途經濟，看重真心勝過道理。"],["P","厭惡規矩束縛：不愛讀八股文章、逃避應酬，行事隨興。"]],
+"賈母":[["E","愛熱鬧，逢年過節必設宴，行酒令、聽戲都要一家人陪著。"],["S","重生活享受與細節：什麼茶配什麼水、窗紗該用什麼顏色的軟煙羅，都講究得清清楚楚。"],["F","重人情和睦，在意兒孫的感受，常出面調停家中紛爭。"],["J","是家族秩序的核心，大事由她拍板定案。"]],
+"賈政":[["I","拘謹寡言；元宵節他一在席上，兒女們便都拘束不敢說笑。"],["S","重實際與經典，要寶玉先把四書講明背熟，不必學詩詞。"],["T","以是非對錯論事：笞打寶玉時，只看行為後果，不問緣由與感受。"],["J","守禮法、講規矩，為人「端方正直」。"]],
+"賈赦":[["E","好排場、好熱鬧，與人交際往來頻繁。"],["S","迷戀具體的物與色：古扇、美妾，看得見摸得著的才是他要的。"],["T","以利益計算人事，甚至拿女兒的婚事抵銷五千兩債務。"],["J","固執己見、要人服從：鴛鴦事件中堅持非要不可。"]],
+"賈璉":[["E","能說會道，負責府外的交際事務。"],["S","追求感官享受，好色貪歡。"],["F","心腸不算壞，對尤二姐有真情，對下人也常存同情。"],["P","隨興行事、不計後果：偷娶尤二姐時，沒想過要如何收場。"]],
+"賈珍":[["E","喜歡聚眾宴飲，以練射為名招人聚賭。"],["S","追求感官刺激與排場，為秦可卿辦喪事極盡奢華。"],["T","不太顧忌人情與倫理，行事以自己的意志為準。"],["P","為所欲為、揮霍無度，不做長遠打算。"]],
+"賈環":[["I","不受重視，也很少與人交心。"],["S","在意眼前的得失，輸了錢、受了冷落就耿耿於懷。"],["T","報復時冷硬不顧情面：推倒蠟燈燙傷寶玉、在父親面前誣告。"],["P","衝動行事，事前不經思考與計畫。"]],
+"賈蘭":[["I","沉穩少言，不像賈環那樣惹是生非。"],["S","踏實苦讀，還在園中練習騎射。"],["T","目標明確，專注在讀書應考上。"],["J","自律規律，按部就班地累積實力。"]],
+"賈瑞":[["I","對鳳姐的心意不敢公開，只在心裡反覆糾結。"],["S","被眼前的美色與鏡中影像吸引，看不見背後的真相。"],["F","被情感牽著走，無法冷靜判斷鳳姐的用意。"],["P","缺乏自制與計畫，明知危險仍一再赴約。"]],
+"趙姨娘":[["E","情緒外放，一有不滿便鬧到眾人皆知。"],["S","在意眼前具體的得失：銀子多寡、薔薇硝被換成茉莉粉。"],["F","以感受判斷事情，覺得被欺負就立刻發作。"],["P","衝動行事，不考慮後果，常讓探春難堪。"]],
+"王夫人":[["I","平日寡言少語，吃齋念佛，把家務交給鳳姐。"],["S","以外貌、舉止等具體印象判斷人，看晴雯長得俏麗便認定她不正經。"],["F","處處以護子之情為出發點，一聽到可能帶壞寶玉便勃然大怒。"],["J","重倫常秩序，處置丫鬟時毫不遲疑。"]],
+"薛姨媽":[["E","善交際，常陪賈母說笑解悶。"],["S","關心日常生活起居，照顧兒女的吃穿用度。"],["F","慈愛心軟：憐惜黛玉，對薛蟠更是一味溺愛。"],["J","重家庭禮節，處事周到有分寸。"]],
+"薛蟠":[["E","愛熱鬧，呼朋引伴，喝酒行令。"],["S","追求感官刺激，看上香菱便非要到手不可。"],["T","不在乎他人感受，打死馮淵後竟像沒事一般。"],["P","衝動、毫無規劃，惹了禍再讓家人收拾。"]],
+"薛寶琴":[["E","開朗大方，一到賈府就和眾人打成一片，深得賈母喜愛。"],["N","好奇心強，對異國文化深感興趣；懷古詩每首都暗藏燈謎，極富巧思。"],["F","性情溫和，重視人際情誼。"],["P","隨父親遊歷四方，喜愛新鮮事物與變化。"]],
+"襲人":[["I","不張揚，多在私下勸說寶玉，或私下向王夫人進言。"],["S","細心照料寶玉的起居飲食，重具體事務。"],["F","一切以對寶玉的情感與忠心為出發點。"],["J","重規矩秩序，常勸寶玉讀書、守禮。"]],
+"晴雯":[["E","口角鋒芒，敢當面頂撞、數落人，毫不掩飾情緒。"],["S","手巧，擅長實作：病中連夜補好雀金裘。"],["T","說話直接不留情面，較少顧及他人感受。"],["P","率性而為：撕扇取樂、不守規矩，想怎樣就怎樣。"]],
+"小紅":[["E","主動爭取機會，說話伶俐，敢在鳳姐面前表現自己。"],["S","傳話時把四五家的事一字不漏交代清楚，重細節與事實。"],["T","理性看待處境，明白「沒有不散的筵席」。"],["J","有目標、有計畫地替自己找出路。"]],
+"紫鵑":[["I","不多話，默默陪伴在黛玉身邊。"],["N","替黛玉設想將來，勸她趁賈母還在時早定終身。"],["F","以情感為重，試探寶玉也是為了黛玉的心。"],["J","主動規劃、推動事情，不是只等待命運安排。"]],
+"鶯兒":[["E","活潑健談，和寶玉閒聊時話匣子一開就停不下來。"],["S","手巧，擅長打絡子、編花籃等實作。"],["F","熱心待人，樂於替他人服務。"],["J","做事周到，守本分。"]],
+"平兒":[["I","行事低調，多在幕後周全，不搶功也不張揚。"],["S","處理具體事務精準：蝦鬚鐲、玫瑰露等失竊案都能妥善了結。"],["F","以人情體諒為先，替人遮掩、保全顏面。"],["J","顧全秩序與大局，處事公道。"]],
+"鴛鴦":[["E","行酒令時擔任令官，場面控制自如。"],["S","掌管賈母的箱籠財物，細節一清二楚。"],["T","判斷分明，拒婚時條理清楚、毫不含糊。"],["J","立場堅定、說到做到，當眾立誓後再不動搖。"]],
+"金釧":[["E","愛說笑，敢和寶玉打趣。"],["S","活在當下，說話不多想。"],["F","情感直接，率真不掩飾。"],["P","隨口玩笑、不顧場合，才惹來大禍。"]],
+"司棋":[["E","直來直往，曾為一碗燉蛋帶人大鬧廚房。"],["S","重眼前的實際需求。"],["T","行事強硬，不輕易妥協。"],["P","敢愛敢恨，不顧後果。"]],
+"侍書":[["E","抄檢時當面回嘴王善保家的，毫不怯場。"],["S","就事論事，回話具體有力。"],["T","立場分明、條理清楚。"],["J","跟隨探春，守規矩、講道理。"]],
+"入畫":[["I","安靜本分，事發時只能哭著辯白。"],["S","替哥哥保管財物，是出於務實的考量。"],["F","顧念手足之情。"],["J","守本分，平時少惹是非。"]],
+"翠縷":[["E","愛說話、愛發問，一路追著湘雲問個不停。"],["N","從花草聯想到陰陽、主僕，思路跳躍。"],["F","天真直率，想到什麼說什麼。"],["P","隨興好奇，走到哪問到哪。"]],
+"香菱":[["I","安靜，常獨自苦思詩句，連做夢都在作詩。"],["S","從具體經驗理解詩：讀王維詩句，便想起自己上京途中見過的渡頭落日景色。"],["F","性情溫柔，不記仇，對人一片真誠。"],["P","一旦投入便沉浸其中，茶飯不思，隨興而為。"]]
+};
+const MXA={
+"薛寶釵":"她也細心體貼，送燕窩給黛玉、替湘雲張羅螃蟹宴，因此也有人判為情感型（F），即 ISFJ。",
+"史湘雲":"她的聯想跳躍、詩思敏捷（如「寒塘渡鶴影」），也有人認為屬直覺型（N），即 ENFP。",
+"妙玉":"若把她的挑剔視為一套冷靜的標準而非情感好惡，則可判為思考型（T），即 INTJ。",
+"賈迎春":"若著重她讀感應篇、逃避現實的內在世界，也有人判為直覺型（N），即 INFP。",
+"王熙鳳":"她臨場應變、敢冒險，常即興出招（如毒設相思局），也有人判為感知型（P），即 ESTP。",
+"賈赦":"他追求即時享樂、做事不顧長遠，也有人判為感知型（P），即 ESTP。",
+"晴雯":"她也有孤傲、不屑交際的一面，有人判為內向型（I），即 ISTP。",
+"平兒":"她善於調停人際、處處顧全他人面子，也有人判為外向、直覺的 ENFJ。"
+};
+const MXN={"賈巧姐":"書中對巧姐的性格描寫極少，判詞與結局只呈現她的命運，無法逐項找到文本證據。這裡的 ISFJ 只是勉強擬之，建議不必當真。","賈環":"書中多寫其行為、少寫內心，以下判斷證據較弱。","賈瑞":"書中多寫其行為、少寫內心，以下判斷證據較弱。","趙姨娘":"書中多寫其行為、少寫內心，以下判斷證據較弱。","金釧":"金釧出場不多，以下判斷證據較弱。","侍書":"侍書出場不多，以下判斷證據較弱。","入畫":"入畫出場不多，以下判斷證據較弱。","司棋":"司棋的內心描寫不多，以下判斷證據較弱。"};
+function mbtiHTML(q){
+  const rows=MX[q.n]||[], n=MXN[q.n], a=MXA[q.n];
+  return `<div class="mbx"><div class="oracle-h">MBTI 人格推測</div><div class="mbx-top"><span class="mbti-code">${q.m[0]}</span><p>${q.m[1]}</p></div>
+  ${n?`<p class="mbx-alt" style="border:0;padding:0">${n}</p>`:""}
+  ${rows.length?`<div class="mbx-rows">${rows.map(([l,r])=>`<div class="mbx-row"><span class="mbx-l">${l}</span><div><b>${MXL[l]}</b><span>${r}</span></div></div>`).join("")}</div>`:""}
+  ${a?`<p class="mbx-alt"><b style="color:var(--lacquer)">另一種說法</b>　${a}</p>`:""}
+  <small>MBTI 為依文本行為所做的趣味推測，說明見頁尾。</small></div>`;
+}
+
+function seeded(seed){return()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff;}}
+/* ===== 新增人物（紅塵人物） ===== */
+PPL.push(
+{n:"甄士隱",b:"他",f:"姑蘇鄉宦，英蓮之父",lv:"中平",
+ p:["葫蘆廟火一宵紅","好了歌中萬事空","看破方知真與假","回頭未必是途窮"],
+ i:"姑蘇城閶門外的鄉宦，稟性恬淡，不以功名為念。夢中見一僧一道攜石頭下凡，醒後抱女兒英蓮上街，遇見僧道說這孩子「有命無運，累及爹娘」。元宵夜英蓮被拐，隔壁葫蘆廟失火，燒毀家產，投靠岳丈又受冷待。一日聽跛足道人唱〈好了歌〉，當下徹悟，作〈好了歌注〉後隨道人飄然而去。「甄士隱」諧音「真事隱」，是全書的開場引路人。",
+ e:"人生難免失去，但失去之後怎麼看待它，決定你能不能再站起來。放下不等於放棄，而是不再被執念綁住。",
+ psy:["創傷後成長（Post-Traumatic Growth）","Tedeschi 與 Calhoun 發現，許多人經歷重大創傷後，會在人生觀、人際關係與靈性上產生正向改變，例如更珍惜生命、重新排序生活的優先順序。成長不代表痛苦消失，而是在與痛苦共處中建構新的意義。甄士隱的出家，可以看作一種極端形式的意義重建。"],
+ m:["INFP","淡泊名利、重內在體悟，一聽〈好了歌〉便心領神會。"]},
+{n:"賈雨村",b:"他",f:"寒門書生，依附賈府步步高升的官員",lv:"下下",
+ p:["寒窗苦讀望青雲","恩怨從來分不清","葫蘆一案違心判","莫將良知換宦名"],
+ i:"原籍湖州，出身沒落的詩書仕宦之家，寄居姑蘇葫蘆廟賣字為生，得甄士隱贈銀上京應考，中了進士。後因貪酷被革職，到林如海家教黛玉讀書，再經林如海引薦投靠賈政，補授應天府知府。上任第一件案子就是薛蟠打死馮淵，他明知被搶的丫頭正是恩人甄士隱之女，卻因門子遞上的「護官符」而徇情枉法、胡亂判案，事後還把門子遠遠充發。此後依附賈府步步高升，又替賈赦奪取石呆子的古扇。「賈雨村」諧音「假語存」。",
+ e:"每一次「這次先妥協就好」，都會讓下一次變得更容易。守住底線最難的時候，往往也是最關鍵的時候。",
+ r:"做決定前問自己：「如果這件事被我最尊敬的人知道，我還做得下去嗎？」遇到灰色地帶，找一位不會附和你的人談談。",
+ psy:["道德推脫（Moral Disengagement）","Albert Bandura 指出，人做出違背自己道德標準的事時，常會啟動一套自我開脫的機制：用崇高的目的合理化、把責任推給形勢、淡化後果的嚴重性。這讓人不必感到內疚，卻也讓人越走越偏。賈雨村判葫蘆案時，嘴上說不可因私廢法，最後卻順水推舟，正是道德推脫的典型過程。"],
+ m:["ENTJ","野心勃勃、善於審時度勢，懂得利用關係往上爬。亦有人認為是 ESTJ。"]},
+{n:"劉姥姥",b:"他",f:"村居老嫗，王狗兒的岳母",lv:"上上",
+ p:["三進榮府閱興亡","逗笑自嘲也無妨","受人點滴湧泉報","荒村救得巧姑娘"],
+ i:"鄉下的老寡婦，女婿王狗兒的祖上曾與王夫人娘家連過宗。因家計艱難，她帶著外孫板兒一進榮國府，得鳳姐接濟二十兩銀子。二進時帶來新鮮瓜菜答謝，賈母留她住下；遊大觀園時她插了滿頭的花，說出「老劉，老劉，食量大似牛」，逗得滿堂大笑，還醉臥在寶玉的怡紅院。今本後四十回中，賈府敗落後，她不忘舊恩，救出被賣的巧姐。",
+ e:"放得下身段的人，反而最有力量。能笑看自己的窘境，又懂得感恩圖報，這樣的智慧比富貴更長久。",
+ psy:["幽默作為因應策略","心理學家 Rod Martin 將幽默分為四種風格：親和型、自我提升型、攻擊型與自我貶損型。一般而言，前兩種與較高的幸福感相關。劉姥姥在大觀園裡扮演逗趣的角色，看似自我貶損，其實是有意識地用幽默化解身分落差、換取善意——她清楚自己在做什麼，所以仍保有尊嚴。"],
+ m:["ESFP","善於察言觀色、臨場應變，說故事、逗人笑都是一流。亦有人認為是 ENFJ。"]},
+{n:"尤二姐",b:"姻",f:"尤氏的繼妹，賈璉偷娶的二房",lv:"下下",
+ p:["花枝巷裡暫藏春","溫柔錯信笑中人","良緣要看真心意","莫把終身託浮雲"],
+ i:"尤氏繼母帶來的女兒，與妹妹尤三姐都生得標緻。賈敬喪事期間來寧府幫忙，與賈珍父子不清不楚。賈璉看上她，在賈蓉慫恿下，瞞著鳳姐在寧榮街後的小花枝巷偷娶為二房。鳳姐得知後親自登門，用甜言蜜語把她接進大觀園，暗中卻唆使她原先的未婚夫張華告狀，又借賈璉的新妾秋桐百般辱罵。二姐懷了身孕，又被庸醫打下胎兒，終於絕望而死。",
+ e:"溫柔是好的，但把自己的命運完全交給別人的承諾，是最危險的依靠。看一個人，要看他在壓力下會不會保護你。",
+ r:"當一段關係讓你越來越孤立、不敢說出自己的感受時，請告訴信任的朋友或大人。找人談永遠不嫌晚；若感到撐不下去，可撥打 1925 安心專線（24 小時）。",
+ psy:["關係攻擊（Relational Aggression）","發展心理學家 Nicki Crick 等人指出，攻擊不只有打罵，還有一種透過破壞人際關係來傷人的方式：散布流言、孤立排擠、表面友善而暗中操弄。鳳姐對尤二姐的手段正是典型：當面親熱、背後借刀，讓對方無法反擊，甚至不知從何反擊。學會辨識這種模式，是保護自己的第一步。"],
+ m:["ISFP","溫柔順從、重眼前情感，缺乏防人之心。"]},
+{n:"尤三姐",b:"姻",f:"尤氏的繼妹，性情剛烈",lv:"下下",
+ p:["一語許君五年春","剛烈芳心不染塵","誤會莫教成死結","好將委屈說分明"],
+ i:"尤二姐的妹妹，貌美而性情剛烈。賈珍、賈璉想輕薄她，她反客為主，當席痛罵，把兩人嚇得不敢造次。她心中早有所屬：五年前在戲台上見過柳湘蓮，便立誓非他不嫁，從此吃齋念佛、閉門不出。柳湘蓮起初以家傳的鴛鴦劍為定禮，後來聽說她是寧府的人，疑她不潔，上門要退婚。尤三姐聽見，以劍明志而死。柳湘蓮悔恨不已，隨道士出家。",
+ e:"剛烈是一種力量，但被誤解時，最需要的是把話說清楚的勇氣，而不是用最決絕的方式證明自己。",
+ r:"被誤會、被看輕的時候，先讓情緒降溫，再找機會把事情說清楚，或請信任的人幫忙轉達。沒有任何誤會值得用生命去證明；感到絕望時，請撥打 1925 安心專線（24 小時）。",
+ psy:["刻板印象與連帶汙名","柳湘蓮因為認定寧國府「除了那兩個石頭獅子乾淨」，就推斷尤三姐也不乾淨——這是以群體印象判斷個人的刻板印象。社會心理學也指出「連帶汙名」（courtesy stigma）：人會因為和某個被貼標籤的群體有關聯，而一併遭到貶低，被貼上標籤的人往往很難自證清白。"],
+ m:["ESTJ","敢言敢當、行動果決，立誓便堅守到底。亦有人認為是 ESFJ。"]},
+{n:"麝月",b:"婢",f:"寶玉房中丫鬟",lv:"上吉",
+ p:["荼蘼開罷送殘春","群芳散後獨留人","不爭不搶常相伴","細水長流見本真"],
+ i:"寶玉房中的大丫鬟，行事作風與襲人相近，穩重本分，不爭不搶。年節時眾丫鬟都出去玩，只有她留下看屋，寶玉覺得她「公然又是一個襲人」，還替她篦頭。群芳開夜宴占花名時，她抽中荼蘼花，詩句是「開到荼蘼花事了」。脂批提到，襲人出嫁前曾囑咐「好歹留著麝月」，她是群芳散盡後，仍留在寶玉身邊的丫鬟。",
+ e:"不是每個人都要當主角。穩穩地陪伴、踏實地做好份內事的人，往往是風雨過後，還留在原地的那一個。",
+ psy:["安全基地（Secure Base）","依附理論指出，穩定可靠的照顧者能成為「安全基地」：讓人有勇氣去探索世界，受傷時也有地方回來。這種人不一定最耀眼，卻是關係中最重要的存在。麝月在群芳散盡後仍留在寶玉身邊，正像這樣的角色。"],
+ m:["ISFJ","穩重本分、細心照料、低調可靠。"]}
+);
+/* ===== 太虛幻境・天機籤 ===== */
+const MYTH=[
+{n:"女媧",b:"神",lv:"天機",f:"煉石補天的上古女神",
+ p:["五色煉石補蒼天","一塊遺留大荒前","補天未用非無用","自有情天待汝填"],
+ jl:"第一回原文",jsrc:"第一回",ot:"原來女媧氏煉石補天之時，於大荒山無稽崖煉成高經十二丈、方經二十四丈頑石三萬六千五百零一塊。媧皇氏只用了三萬六千五百塊，只單單剩了一塊未用，便棄在此山青埂峰下。",
+ i:"中國神話中煉五色石補天的創世女神。《紅樓夢》開篇便從女媧補天寫起：她煉了三萬六千五百零一塊石頭，只用了三萬六千五百塊，剩下的一塊被棄在青埂峰下。這塊石頭後來隨寶玉下凡，成為通靈寶玉，整部小說因此又名《石頭記》。",
+ e:"被留下來的，不一定是被遺棄的。有時候，你之所以不在原本的位置上，是因為還有別的故事等著你去完成。",
+ psy:["原型與母神崇拜","榮格（Carl Jung）認為，人類的集體潛意識中存在一些普遍的「原型」，「大母神」便是其一：孕育、庇護、創造的力量。歐麗娟教授開設的紅樓夢系列課程即以「母神崇拜」為題，探討書中女性長者的創造與庇護形象，女媧正是這條脈絡的源頭。"],
+ sym:"女媧象徵「創造」與「補缺」：她補的是天，書中人物要面對的卻是「情天」。開篇從補天寫起，暗示整部書是一個「無材補天」、轉而入世歷劫的故事。"},
+{n:"石頭",b:"神",lv:"天機",f:"女媧補天遺下的頑石，後化為通靈寶玉",
+ p:["青埂峰下自悲啼","無材補天入塵泥","莫失莫忘隨人去","閱盡繁華記傳奇"],
+ jl:"第一回・石上偈",jsrc:"第一回",j:["無材可去補蒼天","枉入紅塵若許年","此係身前身後事","倩誰記去作奇傳"],
+ jn:"庚辰本系統中，石頭化為通靈寶玉，與寶玉的前身神瑛侍者是兩個角色；程本則將兩者合一，寫成石頭即神瑛侍者。",
+ i:"女媧補天時唯一沒被用上的石頭，經過鍛鍊已通靈性，卻因無材補天而自怨自歎，日夜悲號慚愧。一日遇見一僧一道談論紅塵富貴，便苦求他們帶它下凡。僧人將它縮成扇墜大小的美玉，鐫上字跡，隨寶玉銜在口中降生。多年後，空空道人見石上記載著它在人間的經歷，抄錄下來，便是《石頭記》。",
+ e:"覺得自己「沒用」的時候，別急著否定自己。換一個地方、換一種方式，你也許會發現自己真正的價值。",
+ psy:["社會排斥與歸屬需求","Baumeister 與 Leary 提出「歸屬需求」是人類的基本動機；Kipling Williams 等人的研究也發現，即使只是在網路傳球遊戲中被冷落幾分鐘，人都會感到痛苦、自尊下降。石頭因同伴都去補天、唯獨自己被留下而日夜悲號，正是被排斥的痛苦；它急著下凡，也是渴望被需要、被接納。"],
+ sym:"石頭是整部書的「敘事者」：既是寶玉的隨身之物，也是故事的記錄者。它的「無材補天」常被讀作作者的自況——懷才不遇，只好把一生見聞寫成小說。"},
+{n:"絳珠仙草",b:"神",lv:"天機",f:"靈河岸三生石畔的仙草，林黛玉的前身",
+ p:["靈河岸上絳珠生","甘露滋培受恩深","願將一世眼中淚","還盡當年灌溉人"],
+ jl:"第一回原文",jsrc:"第一回",ot:"他是甘露之惠，我並無此水可還。他既下世為人，我也去下世為人，但把我一生所有的眼淚還他，也償還得過他了。",
+ i:"西方靈河岸上三生石畔的一株仙草，因赤瑕宮神瑛侍者每日以甘露灌溉，得以久延歲月，脫卻草胎木質，修成女體。她心中一直有一段灌溉之德未報，聽說神瑛侍者要下凡，便決定也下凡為人，用一生的眼淚償還。這便是「還淚」之說，也是林黛玉多愁善感、常常流淚的神話根源。",
+ e:"感謝一個人，不一定要用「還」的方式。關係若只剩虧欠與償還，再深的情也會變得沉重。",
+ psy:["虧欠感與感恩","心理學研究區分「感恩」（gratitude）與「虧欠感」（indebtedness）：兩者都來自受人恩惠，但感恩伴隨溫暖與親近，虧欠感則帶來壓力，以及想盡快「扯平」的焦慮（Watkins 等人）。絳珠「還淚」的誓言帶著強烈的虧欠色彩，或許也能解釋黛玉在感情中的不安與眼淚。"],
+ sym:"「絳珠」是紅色的珠子，象徵血淚；她是「草」，對應「木石前盟」中的「木」。她的生命建立在「還」的承諾上：黛玉的眼淚，是愛，也是債。"},
+{n:"神瑛侍者",b:"神",lv:"天機",f:"赤瑕宮的仙者，賈寶玉的前身",
+ p:["赤瑕宮裡意溫柔","甘露日日灌草頭","無心施恩卻種果","人間一段債難休"],
+ jl:"第一回原文",jsrc:"第一回",ot:"只因西方靈河岸上三生石畔，有絳珠草一株，時有赤瑕宮神瑛侍者，日以甘露灌溉，這絳珠草始得久延歲月。",
+ i:"赤瑕宮的仙者，每日以甘露灌溉靈河岸邊的絳珠仙草，使它得以修成女體。後來他凡心偶熾，想下凡造歷幻緣，在警幻仙子案前掛了號，於是投胎為賈寶玉；絳珠仙草也隨之下凡，成為林黛玉。在庚辰本系統中，他與化為通靈寶玉的石頭是兩個不同的角色。",
+ e:"你無心給出的一點溫柔，可能改變別人的一生。善意之所以珍貴，正因為它不求回報。",
+ psy:["利他與助人的快樂","心理學研究發現，把錢或時間花在別人身上，往往比花在自己身上帶來更多快樂（Dunn 等人，2008）。神瑛侍者日日灌溉，不求回報，卻在無意間種下一段深厚的因緣。"],
+ sym:"「瑛」是似玉的美石，與「通靈寶玉」遙相呼應。他的甘露是給予，絳珠的眼淚是償還，「木石前盟」就建立在這一給一還之上。"},
+{n:"一僧一道",b:"神",lv:"天機",f:"茫茫大士與渺渺真人，人間化為癩頭和尚、跛足道人",
+ p:["一僧一道自天來","瘋癲笑罵點塵埃","冷眼看盡紅塵事","醒時方知夢已開"],
+ jl:"第一回・好了歌（首段）",jsrc:"第一回",j:["世人都曉神仙好","惟有功名忘不了","古今將相在何方","荒塚一堆草沒了"],
+ i:"在天上是仙風道骨的茫茫大士、渺渺真人，到了人間卻化為一個癩頭跣足的和尚、一個跛足蓬頭的道人。他們把石頭帶下凡，又在每個關鍵時刻出現：點化甄士隱、給寶釵冷香丸的方子與金鎖上的吉讖、給賈瑞風月寶鑑、在寶玉與鳳姐遭魘魔時持誦通靈寶玉救命，最後度化柳湘蓮與寶玉出家。",
+ e:"當你被情緒困住時，試著退一步，像旁觀者一樣看自己的處境。距離，能讓人看清原本看不見的出口。",
+ psy:["自我抽離（Self-Distancing）","心理學家 Ethan Kross 的研究發現，當人用第三人稱或「旁觀者視角」回想困擾自己的事，情緒反應會降低，也更能理性思考。一僧一道總是站在紅塵之外，以瘋癲的姿態說出最清醒的話，正是「抽離視角」的化身。"],
+ sym:"一僧一道外表醜陋瘋癲，內在卻是最清醒的智者，象徵「真假」「好了」的顛倒：世人以為是瘋話的，恰恰是真理。他們每次出場，都是命運的轉折點。"},
+{n:"警幻仙姑",b:"神",lv:"天機",f:"太虛幻境的主人，掌管人間風情月債",
+ p:["太虛幻境掌情天","薄命司中冊萬千","一曲紅樓先唱盡","勸君及早悟前緣"],
+ jl:"太虛幻境對聯",jsrc:"第五回",j:["假作真時真亦假","無為有處有還無"],
+ i:"太虛幻境的主人，司人間之風情月債，掌塵世之女怨男痴。第五回，她受寧榮二公之靈所託，引寶玉夢遊太虛幻境，讓他在薄命司翻看金陵十二釵的冊籍判詞，又命舞女演唱〈紅樓夢〉十二支曲，希望他看破情關、回歸正途。寶玉卻懵懂未悟。",
+ e:"有人把結局提前告訴你，你未必聽得懂；但總有一天，你會回頭發現，答案一直都在那裡。",
+ psy:["事後聰明偏誤（Hindsight Bias）","心理學家 Baruch Fischhoff 發現，事情發生後，人會覺得「我早就知道會這樣」。判詞在第五回就寫盡眾人的結局，讀者初讀卻看不懂，讀完全書才恍然大悟——這正是讀《紅樓夢》時最有趣的心理體驗，也提醒我們：預言往往要等到事後才顯得明白。"],
+ sym:"「警幻」即警醒幻夢。她是全書判詞與曲子的出處，也就是整部小說的命運總綱。她讓寶玉看見結局，卻無法讓他醒悟，暗示人唯有親身經歷，才能真正了悟。"}
+];
+/* MBTI 理由（新增人物） */
+Object.assign(MX,{
+"甄士隱":[["I","喜歡閒居讀書、觀花修竹，不熱衷交際應酬。"],["N","從〈好了歌〉的幾句話，便看透人生的變幻無常。"],["F","以體悟與感受做決定，說走就走、不計得失。"],["P","隨緣而行，連出家都是當下一念之間。"]],
+"賈雨村":[["E","善於結交權貴，從林如海到賈政、王子騰都能攀上關係。"],["N","看得見長遠布局，懂得用今天的妥協換取明日的前程。"],["T","以利害權衡取代人情與道義，連恩人之女都能犧牲。"],["J","目標明確、步步為營，判案時先盤算好利弊才下決定。"]],
+"劉姥姥":[["E","面對滿堂貴人毫不怯場，逗得眾人前仰後合。"],["S","以莊稼人的生活經驗應對一切，說出的笑話與故事都來自田間。"],["F","重情重義，受了一點恩惠便念念不忘。"],["P","隨機應變，鴛鴦臨時教的笑話她也能即興發揮。"]],
+"尤二姐":[["I","性情溫和柔順，受了委屈只默默忍耐。"],["S","著重眼前的安穩與溫情，看不見鳳姐笑臉背後的算計。"],["F","以情感判斷人，鳳姐幾句好話便信以為真。"],["P","隨遇而安，一步步被人擺布而少有主張。"]],
+"尤三姐":[["E","當席痛罵賈珍、賈璉，反客為主，氣勢壓倒全場。"],["S","面對輕薄當下反擊，以實際行動回應。"],["T","說話直接犀利，毫不給人留情面。"],["J","立誓便堅守到底，閉門吃齋、等待五年不改。"]],
+"麝月":[["I","不愛出風頭，眾丫鬟出去玩時，她留下來看屋。"],["S","專注日常照料，想到的是燈火安全與病中的襲人。"],["F","體貼他人，讓勞累的老媽媽和小丫頭們去歇息。"],["J","本分守規，做事有條理。"]]
+});
+Object.assign(MXA,{
+"賈雨村":"若著重他對體制、規則與地位的看重，也有人判為 ESTJ。",
+"劉姥姥":"她也懂得觀察人心、顧全眾人情緒，有人判為 ENFJ。",
+"尤三姐":"若著重她以真情為一切判準、痴心不改，也有人判為情感型（F），即 ESFJ。"
+});
+/* 人物檔案、經典對話、作品（新增人物） */
+Object.assign(EXTRA,{
+"甄士隱":{q:["你滿口說些什麼？只聽見些『好』『了』『好』『了』。","第一回"],w:["好了歌注（節錄）",["陋室空堂，當年笏滿床；","衰草枯楊，曾為歌舞場。","亂烘烘你方唱罷我登場，","反認他鄉是故鄉。","甚荒唐，到頭來都是為他人作嫁衣裳！"],"第一回"]},
+"賈雨村":{q:["但事關人命，蒙皇上隆恩，起復委用，實是重生再造，正當殫心竭力圖報之時，豈可因私而廢法？","第四回"],w:["中秋對月口占",["玉在匱中求善價，","釵於奩內待時飛。"],"第一回。脂批指出「玉」「釵」暗藏黛玉、寶釵"]},
+"劉姥姥":{q:["老劉，老劉，食量大似牛，吃一個老母豬不抬頭。","第四十回"],w:["牙牌令",["是個莊家人罷。","大火燒了毛毛蟲。","一個蘿蔔一頭蒜。","花兒落了結個大倭瓜。"],"第四十回"]},
+"尤三姐":{q:["姐姐，你一生為人心痴意軟，終吃了這虧。休信那妒婦花言巧語，外作賢良，內藏奸狡。","第六十九回"]},
+"麝月":{h:"怡紅院",q:["都頑去了，這屋裡交給誰呢？那一個又病了。……所以讓他們都去罷，我在這裡看著。","第二十回"]}
+});
+
+const QIAN=(()=>{const a=PPL.slice(),r=seeded(1754);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a.concat(MYTH);})();
+const NMORT=PPL.length;
+function qLabel(i){return i>=NMORT?`天機・${cn(i-NMORT+1)}`:`第${cn(i+1)}籤`;}
+
+function cn(n){
+  const d=["","一","二","三","四","五","六","七","八","九"];
+  if(n<10) return d[n];
+  const t=Math.floor(n/10), o=n%10;
+  return (t===1?"":d[t])+"十"+d[o];
+}
+
+const $ = id => document.getElementById(id);
+const sticks = $("sticks");
+const STICK_N=15;
+function stickSVG(H,label){
+  const red=78;
+  const head='M9 1.2 C12.2 1.2 13.6 3.6 13.6 5.8 C13.6 7.9 12.3 9.4 11 10.3 L11 11.2 C14.8 12.4 16.6 15.2 16.6 18.4 C16.6 21.4 15 23.6 13.8 24.8 L13.8 26 L4.2 26 L4.2 24.8 C3 23.6 1.4 21.4 1.4 18.4 C1.4 15.2 3.2 12.4 7 11.2 L7 10.3 C5.7 9.4 4.4 7.9 4.4 5.8 C4.4 3.6 5.8 1.2 9 1.2 Z';
+  const chars=[...label].map((c,i)=>`<text x="9" y="${red+14+i*11.5}" text-anchor="middle" font-size="9" font-weight="700" fill="#8E1B16">${c}</text>`).join("");
+  return `<svg viewBox="0 0 18 ${H}" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="4.2" y="${red}" width="9.6" height="${H-red}" fill="url(#bamboo)" stroke="rgba(90,60,20,.45)" stroke-width=".5"/>
+    <rect x="4.2" y="25" width="9.6" height="${red-25}" fill="url(#lacq)"/>
+    <path d="${head}" fill="url(#lacq)" stroke="#4A0A08" stroke-width=".5"/>
+    <ellipse cx="7.6" cy="4.6" rx="1.2" ry="1.8" fill="rgba(255,220,200,.35)"/>
+    <ellipse cx="6.4" cy="16.5" rx="1.6" ry="3" fill="rgba(255,220,200,.28)"/>
+    <line x1="4.2" y1="${red}" x2="13.8" y2="${red}" stroke="#4A0A08" stroke-width=".8"/>
+    ${chars}
+  </svg>`;
+}
+for(let k=0;k<STICK_N;k++){
+  const s=document.createElement("i");
+  const t=k/(STICK_N-1);
+  const H=190+((k*37)%30);
+  s.style.left=(10+t*92)+"px";
+  s.style.setProperty("--r",((t-.5)*20).toFixed(1)+"deg");
+  s.style.setProperty("--h",H+"px");
+  if(k%2===0){ s.classList.add("back"); s.style.zIndex=0; } else { s.style.zIndex=1; }
+  s.innerHTML=stickSVG(H,"假作真時");
+  sticks.appendChild(s);
+}
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let busy=false;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+async function draw(){
+  if(busy) return;
+  busy=true;
+  $("draw").disabled=true; $("redraw").disabled=true;
+  $("slip").classList.remove("show");
+  $("again").classList.remove("show");
+  const i=Math.random()<0.08?NMORT+Math.floor(Math.random()*MYTH.length):Math.floor(Math.random()*NMORT);
+  if(reduce){ await wait(100); finish(i); return; }
+  const shaker=$("shaker");
+  shaker.classList.add("stir");
+  await wait(1200);
+  shaker.classList.remove("stir");
+  await wait(150);
+  const mid=[...sticks.children].slice(5,10);
+  const pick=mid[Math.floor(Math.random()*mid.length)];
+  pick.classList.add("picked");
+  const r=pick.style.getPropertyValue("--r");
+  const ease="cubic-bezier(.35,.05,.35,1)";
+  pick.animate([{transform:`rotate(${r}) translateY(0)`},{transform:"rotate(0deg) translateY(-110px)"}],{duration:1100,fill:"forwards",easing:ease});
+  await wait(1150);
+  pick.animate([{transform:"rotate(0deg) translateY(-110px)",opacity:1},{transform:"rotate(0deg) translateY(-135px)",opacity:0}],{duration:400,fill:"forwards"});
+  await wait(420);
+  finish(i);
+  pick.getAnimations().forEach(a=>a.cancel()); pick.classList.remove("picked");
+}
+function finish(i){
+  show(i);
+  busy=false; $("draw").disabled=false; $("redraw").disabled=false;
+}
+const vert=lines=>lines.map(l=>`<div>${[...l].map(c=>`<span>${c}</span>`).join("")}</div>`).join("");
+
+function show(i){
+  const q=QIAN[i];
+  $("no").textContent=qLabel(i);
+  $("slip").classList.toggle("tianji",q.b==="神");
+  $("story").innerHTML=`<span class="cat">${q.b==="神"?"太虛幻境・天機籤":q.jc?"金陵十二釵":q.jt?"金陵十二釵"+q.jt:(q.b==="婢"?"紅樓丫鬟":q.b==="他"?"紅塵人物":"金陵人物")}</span><strong class="pname">${q.n}</strong><span class="fam">${q.f}</span>`;
+  const lv=$("level");
+  lv.textContent=q.lv;
+  lv.className="level"+(q.lv==="下下"?" xiong":(q.lv==="上上"?" shang":(q.lv==="天機"?" tianji":"")));
+  $("poem").innerHTML=vert(q.p);
+  let html=`<b>解曰</b>　${q.e}`;
+  if(q.r) html+=`<div class="remedy"><b>化解之道</b>　${q.r}</div>`;
+  if(q.b==="神") html+=`<div class="judge"><div class="oracle-h">${q.jl}</div>${q.j?`<div class="poem">${vert(q.j)}</div>`:`<p class="ot">${q.ot}</p>`}${q.jn?`<p class="judge-note">${q.jn}</p>`:""}<p class="judge-note">${srcHTML(q.jsrc)}</p></div>`;
+  else if(q.j) html+=`<div class="judge"><div class="oracle-h">${q.jt||"正冊"}判詞</div><div class="poem">${vert(q.j)}</div><p class="judge-pic">冊頁畫意：${q.pic}</p>${q.jn?`<p class="judge-note">${q.jn}</p>`:""}<p class="judge-note">${srcHTML("第五回")}</p></div>`;
+  html+=`<div class="oracle"><div class="oracle-h">人物介紹</div><div class="oracle-t">${q.n}</div><p>${q.i}</p></div>`;
+  html+=extraHTML(q.n);
+  html+=`<div class="psy"><div class="oracle-h">心理學補給</div><div class="psy-t">${q.psy[0]}</div><p>${q.psy[1]}</p></div>`;
+  html+=q.m?mbtiHTML(q):`<div class="symb"><div class="oracle-h">象徵意義</div><p>${q.sym}</p></div>`;
+  $("explain").innerHTML=html;
+  $("slip").classList.add("show");
+  $("again").classList.add("show");
+  $("slip").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+}
+
+// 家族世系表
+const IDX={};QIAN.forEach((q,i)=>IDX[q.n]=i);
+function c(n,label,tag){const t=tag?`<sup class="tg">${tag}</sup>`:"";const i=IDX[n];if(i==null)return `<span class="nm">${label||n}${t}</span>`;const q=QIAN[i];return `<button class="chip${q.jc?" jc":(q.jt?" fc":"")}" data-i="${i}">${label||n}${t}</button>`;}
+const cp=(a,b)=>`<span class="cp">${a}<span class="eq">＝</span>${b}</span>`;
+const E='<span class="eq">＝</span>';
+const U=(fr,html)=>`<div class="fam-u">${fr?`<span class="fr">${fr}</span>`:""}${html}</div>`;
+const GEN=[
+ ["始祖",U("寧國公",c("賈演")),U("榮國公",c("賈源"))],
+ ["代字輩",U("演之子",c("賈代化")),U("源之子",cp(c("賈代善"),c("賈母",null,"史")))+U("旁支",c("賈代儒"))],
+ ["文字輩",U("代化之子",c("賈敬")+'<span class="fr">後出家修道</span>'),
+   U("代善長子",cp(c("賈赦"),c("邢夫人")))+U("代善次子",cp(c("賈政"),c("王夫人",null,"王"))+'<span class="sub">妾 '+c("趙姨娘")+'</span>')+U("代善之女",cp(c("賈敏"),c("林如海")))],
+ ["玉字輩",U("敬之子女",cp(c("賈珍"),c("尤氏"))+" "+c("賈惜春")),
+   U("赦之子女",cp(c("賈璉"),c("王熙鳳",null,"王"))+" "+c("賈迎春"))
+   +U("政之子女",cp(c("賈珠"),c("李紈"))+" "+c("賈元春")+" "+cp(c("賈寶玉"),c("薛寶釵",null,"薛"))+" "+c("賈探春")+" "+c("賈環")+'<span class="fr">探春、賈環為趙姨娘所出；寶玉娶寶釵見今本後四十回</span>')
+   +U("敏之女",c("林黛玉"))+U("代儒之孫",c("賈瑞"))],
+ ["草字輩",U("珍之子",cp(c("賈蓉"),c("秦可卿"))),U("璉之女",c("賈巧姐"))+U("珠之子",c("賈蘭"))]
+];
+const CLAN=[
+ ["史家","賈母的娘家・保齡侯史家",[["嫁入賈府",c("賈母","賈母（史太君）")+'<span class="nm">　嫁賈代善</span>'],["姪孫女",c("史湘雲")+'<span class="nm">　父母早亡，由叔嬸撫養</span>']]],
+ ["王家","都太尉統制縣伯王公之後",[["姊妹",c("王夫人")+'<span class="nm">　嫁賈政</span>　'+c("薛姨媽")+'<span class="nm">　嫁薛家</span>'],["兄長",c("王子騰")],["姪女",c("王熙鳳")+'<span class="nm">　嫁賈璉</span>']]],
+ ["薛家","紫薇舍人薛公之後・皇商",[["上一代",c("薛姨媽")+'<span class="nm">（王家嫁入）</span>'],["子女",c("薛蟠")+'<span class="nm">　妾</span>'+c("香菱")+"　"+c("薛寶釵")],["堂兄妹",c("薛蝌")+"　"+c("薛寶琴")]]],
+ ["尤家","尤氏的娘家・尤老娘帶來的兩個女兒",[["長姊",c("尤氏")+'<span class="nm">　賈珍繼室</span>'],["繼妹",c("尤二姐")+'<span class="nm">　賈璉偷娶的二房</span>　'+c("尤三姐")+'<span class="nm">　許嫁柳湘蓮</span>']]],
+ ["四大家族之外","",[["甄家",c("甄士隱")+'<span class="nm">　英蓮之父</span>　'+c("香菱","香菱（甄英蓮）")+'<span class="nm">　幼時被拐，後為薛蟠之妾</span>'],["仕途",c("賈雨村")+'<span class="nm">　與賈府連宗，靠賈府提拔</span>'],["鄉野",c("劉姥姥")+'<span class="nm">　與王家連過宗的遠親</span>'],["櫳翠庵",c("妙玉")+'<span class="nm">　帶髮修行</span>']]]
+];
+const MAIDS=[["賈母",["鴛鴦"]],["王夫人",["金釧"]],["賈寶玉",["襲人","晴雯","麝月","小紅"]],["林黛玉",["紫鵑"]],["薛寶釵",["鶯兒"]],["王熙鳳",["平兒","小紅"]],["賈迎春",["司棋"]],["賈探春",["侍書"]],["賈惜春",["入畫"]],["史湘雲",["翠縷"]]];
+$("idx").innerHTML=`<div class="tree">
+<section class="clan myth"><h3>太虛幻境<span class="nm" style="letter-spacing:0;margin-left:.5rem;font-weight:400">神話層・天機籤</span></h3><div>
+<span class="ln"><b>起源</b>${c("女媧")}<span class="nm">　煉石補天，遺下一石 →</span> ${c("石頭")}<span class="nm">　化為通靈寶玉，隨寶玉下凡</span></span>
+<span class="ln"><b>前盟</b>${c("神瑛侍者")}<span class="nm">　甘露灌溉 →</span> ${c("絳珠仙草")}<span class="nm">　立誓還淚</span></span>
+<span class="ln"><b>下凡</b><span class="nm">神瑛侍者 → </span>${c("賈寶玉")}<span class="nm">　絳珠仙草 → </span>${c("林黛玉")}</span>
+<span class="ln"><b>引渡</b>${c("一僧一道")}<span class="nm">　攜石下凡、點化眾人</span>　${c("警幻仙姑")}<span class="nm">　掌薄命司冊籍</span></span>
+</div></section>
+<p class="tree-note">以下為人間：賈府以「代、文、玉、草」字輩排行，同一列即同一輩。</p>
+<table class="gen"><colgroup><col class="c1"><col class="c2"><col></colgroup><thead><tr><th><span class="vt">輩<br>分</span></th><th>寧國府</th><th>榮國府</th></tr></thead><tbody>
+${GEN.map(([g,n,r])=>`<tr><th><span class="vt">${[...g].join("<br>")}</span></th><td>${n}</td><td>${r}</td></tr>`).join("")}
+</tbody></table>
+${CLAN.map(([t,sub,rows])=>`<section class="clan"><h3>${t}${sub?`<span class="nm" style="letter-spacing:0;margin-left:.5rem;font-weight:400">${sub}</span>`:""}</h3><div>${rows.map(([k,v])=>`<span class="ln"><b>${k}</b>${v}</span>`).join("")}</div></section>`).join("")}
+<section class="clan"><h3>各房丫鬟</h3><div class="maids">${MAIDS.map(([m,ms])=>`<b>${m}</b><span>${ms.map(n=>c(n)).join(" ")}</span>`).join("")}</div></section>
+</div>`;
+$("idx").addEventListener("click",e=>{const b=e.target.closest(".chip"); if(b&&!busy) show(+b.dataset.i);});
+
+$("draw").addEventListener("click",draw);
+$("tube").addEventListener("click",draw);
+$("redraw").addEventListener("click",()=>{ window.scrollTo({top:0,behavior:reduce?"auto":"smooth"}); draw(); });const DIMS=[["E","外向","內斂"],["T","理性","感性"],["S","守禮","率性"],["D","主導","隨和"],["N","敏感","豁達"],["A","才情","務實"]];
+const QP={
+"林黛玉":[-1,-2,-1,0,2,2],"薛寶釵":[0,2,2,0,-1,2],"賈元春":[0,0,2,1,1,0],"賈探春":[1,2,1,2,0,1],
+"史湘雲":[2,-1,-2,0,-2,1],"妙玉":[-2,0,1,0,1,2],"賈迎春":[-1,0,1,-2,0,-1],"賈惜春":[-2,1,0,0,-1,1],
+"王熙鳳":[2,2,-1,2,-1,-2],"李紈":[0,1,2,-1,-1,0],"秦可卿":[1,1,1,0,1,0],"賈寶玉":[1,-2,-2,-1,2,2],
+"賈母":[2,0,1,1,-1,0],"賈政":[-1,1,2,1,0,0],"賈蘭":[-1,1,2,0,-1,0],"王夫人":[-1,-1,2,1,1,-1],
+"薛姨媽":[1,-1,1,-1,0,-1],"薛寶琴":[2,0,0,0,-1,2],"襲人":[0,1,2,0,0,-2],"晴雯":[1,-1,-2,1,1,0],
+"小紅":[1,1,0,2,-1,-1],"紫鵑":[0,-1,0,1,1,-1],"鶯兒":[1,0,0,-1,-1,1],"平兒":[1,0,1,0,0,-1],
+"鴛鴦":[1,1,2,1,-1,-1],"侍書":[1,1,1,2,-1,-1],"入畫":[-1,-1,1,-2,1,-1],"翠縷":[2,-1,-1,-1,-2,0],"香菱":[0,-2,0,-1,0,2]
+};
+const QZ=[
+["班上要辦活動，你通常是？",[["站上台主持、炒熱氣氛",{E:2,D:1}],["在幕後把流程排得清清楚楚",{T:1,S:1,D:1}],["負責美編海報、想標語文案",{A:2,E:-1}],["大家需要什麼，我就幫什麼",{D:-1,S:1}]]],
+["朋友只回你一個字：「喔。」你會？",[["反覆看好幾遍，猜他是不是生氣了",{N:2,T:-1}],["直接問：「怎麼了？」",{E:1,T:1,N:-1}],["不以為意，繼續做自己的事",{N:-2}],["等見面時觀察他的表情再說",{N:1,T:1}]]],
+["最理想的週末是？",[["一個人窩著讀書、寫字、聽音樂",{E:-2,A:2}],["呼朋引伴，吃吃喝喝",{E:2,N:-1}],["把下週的計畫排好、讀完進度",{S:2,T:1}],["去一個沒去過的地方探險",{E:1,S:-1,A:1}]]],
+["學校有一條規定你覺得不合理，你會？",[["照做，規矩總有它的道理",{S:2,D:-1}],["私下找老師說清楚，提出替代方案",{T:2,D:1}],["當場直接說出來",{S:-1,D:1,E:1}],["表面照做，心裡不以為然",{E:-1,S:-1,N:1}]]],
+["朋友最常怎麼形容你？",[["「好有才華」",{A:2}],["「很可靠、很周到」",{S:2}],["「好好笑、好有趣」",{E:2,N:-1}],["「很有主見、很會帶人」",{D:2,T:1}]]],
+["看到滿地落花，你第一個念頭是？",[["美好的事物，總是留不住",{N:2,A:1,T:-1}],["等一下又要掃地了",{T:1,S:1,A:-1}],["撿幾片起來夾進書裡",{A:1,N:-1}],["咦，有花嗎？沒注意到",{A:-2,N:-1}]]],
+["分組報告，組員吵起來了，你會？",[["站出來分配工作，誰不做我就盯誰",{D:2,T:1}],["兩邊私下安撫，讓大家各退一步",{E:1,S:1,D:-1}],["不想吵，自己默默做完比較快",{E:-1,D:-1,T:1}],["覺得好累，乾脆抽離，不想管",{E:-2,N:-1}]]],
+["被別人誤會時，你會？",[["據理力爭，一定要當面說清楚",{D:1,E:1,S:-1}],["難過很久，但不一定說出口",{N:2,E:-1}],["算了，清者自清",{N:-1,D:-1}],["用行動證明自己",{T:1,S:1}]]],
+["選擇未來的方向時，你最看重？",[["能發揮創意與美感",{A:2,S:-1}],["穩定有保障，讓家人放心",{S:2,T:1}],["有影響力，能改變制度",{D:2,T:1}],["能陪伴人、幫助人",{T:-1,E:1}]]],
+["你怎麼看「規矩」？",[["規矩讓生活有秩序，我喜歡照表操課",{S:2}],["規矩是參考，真心比較重要",{S:-2,T:-1}],["規矩要合理，不合理就該改",{T:1,D:1}],["無所謂，跟著大家走就好",{D:-2}]]],
+["心情不好的時候，你會？",[["寫日記、寫詩，把心情寫下來",{A:2,N:1}],["找一群朋友出去玩",{E:2,N:-1}],["整理房間，找點事做",{S:1,T:1}],["一個人靜靜待著，不想被打擾",{E:-2}]]],
+["如果能擁有一種超能力，你想要？",[["過目不忘、出口成章的才氣",{A:2}],["一眼看穿人心的洞察力",{T:1,N:1}],["讓大家都願意聽我的影響力",{D:2,E:1}],["無論發生什麼都能笑著面對的樂觀",{N:-2,E:1}]]]
+];
+function stats(){const st={};DIMS.forEach(([k])=>{let m=0,v=0;QZ.forEach(q=>{const xs=q[1].map(o=>o[1][k]||0);const mu=xs.reduce((a,b)=>a+b,0)/xs.length;m+=mu;v+=xs.reduce((a,b)=>a+(b-mu)**2,0)/xs.length;});st[k]=[m,Math.sqrt(v)||1];});return st;}
+const QR=stats();
+function score(ans){const s={};DIMS.forEach(([k])=>s[k]=0);ans.forEach((a,i)=>{const o=QZ[i][1][a][1];for(const k in o)s[k]+=o[k];});
+ return DIMS.map(([k])=>{const[m,sd]=QR[k];return Math.max(-2,Math.min(2,(s[k]-m)/sd));});}
+function cos(a,b){let d=0,x=0,y=0;a.forEach((v,i)=>{d+=v*b[i];x+=v*v;y+=b[i]*b[i];});return d/(Math.sqrt(x*y)||1);}
+function match(v){return Object.entries(QP).map(([n,p])=>[n,cos(v,p)]).sort((a,b)=>b[1]-a[1]);}
+
+const LETTER=["甲","乙","丙","丁"];
+let qi=0, answers=[];
+function renderQ(){
+  const [text,opts]=QZ[qi];
+  $("quiz").innerHTML=`<div class="q-prog"><span>第${cn(qi+1)}題</span><span>${qi+1} / ${QZ.length}</span></div>
+  <div class="q-bar"><i style="width:${qi/QZ.length*100}%"></i></div>
+  <p class="q-text">${text}</p>
+  <div class="q-opts">${opts.map((o,j)=>`<button class="q-opt" data-j="${j}"><b>${LETTER[j]}</b>${o[0]}</button>`).join("")}</div>
+  ${qi>0?'<button class="q-back" id="qback">回上一題</button>':""}`;
+}
+function renderResult(){
+  const v=score(answers), m=match(v);
+  const [name,c]=m[0], [name2]=m[1];
+  const idx=QIAN.findIndex(x=>x.n===name), ch=QIAN[idx], idx2=QIAN.findIndex(x=>x.n===name2);
+  const pv=QP[name], pct=Math.round((c+1)/2*100);
+  const pos=x=>((x+2)/4*100).toFixed(1)+"%";
+  const same=DIMS.map((d,i)=>(Math.abs(v[i])>=.7&&Math.sign(v[i])===Math.sign(pv[i]))?(v[i]>0?d[1]:d[2]):null).filter(Boolean);
+  $("quiz").innerHTML=`<div class="r-head"><span class="cat">你最像</span><strong class="pname">${name}</strong><span class="fam">${ch.f}</span><span class="r-pct">相似度 ${pct}%</span></div>
+  ${same.length?`<p style="margin:1rem 0 0"><b style="color:var(--lacquer)">你們都</b>　${same.join("、")}。</p>`:""}
+  <p style="margin:.6rem 0 0">${ch.e}</p>
+  <div class="r-bars">${DIMS.map((d,i)=>`<div class="r-row"><span>${d[2]}</span><div class="r-track"><i class="r-ch" style="left:${pos(pv[i])}"></i><i class="r-me" style="left:${pos(v[i])}"></i></div><span>${d[1]}</span></div>`).join("")}</div>
+  <div class="r-legend"><span><i style="background:var(--lacquer);border-radius:50%"></i>你</span><span><i style="background:var(--gold);transform:rotate(45deg)"></i>${name}</span></div>
+  <p style="margin:1rem 0 0">你也有幾分像<b style="color:var(--lacquer)">${name2}</b>。</p>
+  <div class="r-actions"><button class="btn share" id="shareQuiz">下載結果圖分享</button><button class="btn" id="goQian">看${name}的完整靈籤</button><button class="btn ghost" id="goQian2">看${name2}</button><button class="btn ghost" id="redo">重新測驗</button></div>
+  <p class="r-note">這是依書中人物形象設計的趣味測驗，不是正式的心理衡鑑。人是多面的，你可能今天像湘雲、明天像黛玉——這也很正常。</p>`;
+  $("goQian").onclick=()=>{setTab("qian");show(idx);};
+  $("goQian2").onclick=()=>{setTab("qian");show(idx2);};
+  $("redo").onclick=()=>{qi=0;answers=[];renderQ();};
+  $("shareQuiz").onclick=()=>shareCard({kind:"quiz",q:ch,pct,same,v,pv,name2});
+}
+$("quiz").addEventListener("click",e=>{
+  const o=e.target.closest(".q-opt");
+  if(o){answers[qi]=+o.dataset.j; qi++; if(qi<QZ.length) renderQ(); else renderResult(); $("quiz").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"}); return;}
+  if(e.target.id==="qback"){qi--; answers.length=qi; renderQ();}
+});
+function setTab(t){
+  ["qian","quiz","mbti","hua"].forEach(k=>{$("page-"+k).hidden=k!==t;$("tab-"+k).setAttribute("aria-selected",k===t);});
+  if(typeof updatePick==="function")updatePick();
+}
+$("tab-mbti").onclick=()=>setTab("mbti");
+$("tab-hua").onclick=()=>setTab("hua");
+$("tab-qian").onclick=()=>setTab("qian");
+$("tab-quiz").onclick=()=>setTab("quiz");
+renderQ();
+
+/* ===== 分享圖 ===== */
+const COPY="Copyright © 2026 LEE HUI-YUN";
+let curQian=null;
+const _show=show;
+show=function(i){curQian=i;_show(i);};
+const NOHEAD="，。、」』！？：；）〉》…—．,.!?:;)";
+function wrapText(ctx,text,maxW){const out=[];let line="";for(const c of text){if(ctx.measureText(line+c).width>maxW&&line){if(NOHEAD.includes(c)){if(line.length>1&&!NOHEAD.includes(line.slice(-1))){out.push(line.slice(0,-1));line=line.slice(-1)+c;}else line+=c;}else{out.push(line);line=c;}}else line+=c;}if(line)out.push(line);return out;}
+async function drawCard(o){
+  const W=1080,H=o.bars?1680:1440,cv=document.createElement("canvas");cv.width=W;cv.height=H;
+  const x=cv.getContext("2d"),F='"Noto Serif TC","Songti TC","PMingLiU",serif';
+  const all=JSON.stringify(o)+COPY+"紅樓靈籤我最像相似度第籤解曰你們都內斂外向感性理性率性守禮隨和主導豁達敏感務實才情";
+  try{await Promise.all(["400","700","900"].map(w=>document.fonts.load(`${w} 40px "Noto Serif TC"`,all)));}catch(e){}
+  const RED="#A3201C",INK="#2B1A10",MUT="#5A4330",GOLD="#B8871F";
+  x.fillStyle="#FBF1D2";x.fillRect(0,0,W,H);
+  x.strokeStyle=RED;x.lineWidth=10;x.strokeRect(34,34,W-68,H-68);x.lineWidth=3;x.strokeRect(56,56,W-112,H-112);
+  x.textAlign="center";x.textBaseline="alphabetic";
+  x.fillStyle=RED;x.font=`900 46px ${F}`;x.fillText(o.brand||"紅　樓　靈　籤",W/2,140);
+  let y=210;
+  x.fillStyle=INK;x.font=`700 36px ${F}`;x.fillText(o.top,W/2,y);
+  y+=150;x.fillStyle=RED;x.font=`900 140px ${F}`;x.fillText(o.name,W/2,y);
+  y+=66;x.fillStyle=INK;x.font=`700 34px ${F}`;x.fillText(o.f,W/2,y);
+  if(o.badge){y+=40;x.font=`700 34px ${F}`;const bw=x.measureText(o.badge).width+48;x.fillStyle=o.badgeColor||GOLD;x.fillRect(W/2-bw/2,y,bw,56);x.fillStyle=o.badgeInk||"#3A1A0A";x.fillText(o.badge,W/2,y+42);y+=56;}
+  // 籤詩直排
+  y+=56;const cols=o.poem,colW=80,top=y,cs=48;
+  x.font=`700 ${cs}px ${F}`;x.fillStyle=INK;
+  cols.forEach((l,ci)=>{const cx=W/2+((cols.length-1)/2-ci)*colW;[...l].forEach((c,k)=>x.fillText(c,cx,top+cs+k*(cs+6)));});
+  y=top+7*(cs+6)+36;
+  x.strokeStyle=RED;x.lineWidth=2;x.beginPath();x.moveTo(140,y);x.lineTo(W-140,y);x.stroke();
+  y+=56;
+  if(o.bars){
+    x.font=`700 30px ${F}`;
+    o.bars.forEach(([l,r,me,ch])=>{
+      x.fillStyle=MUT;x.textAlign="right";x.fillText(l,250,y+10);x.textAlign="left";x.fillText(r,W-250,y+10);
+      const L=280,R=W-280,pos=v=>L+(v+2)/4*(R-L);
+      x.fillStyle="rgba(90,67,48,.18)";x.fillRect(L,y-6,R-L,14);
+      x.save();x.translate(pos(ch),y+1);x.rotate(Math.PI/4);x.fillStyle=GOLD;x.fillRect(-11,-11,22,22);x.restore();
+      x.fillStyle=RED;x.beginPath();x.arc(pos(me),y+1,14,0,Math.PI*2);x.fill();
+      y+=44;
+    });
+    x.textAlign="center";x.font=`700 26px ${F}`;x.fillStyle=MUT;x.fillText(`● 我　　◆ ${o.name}`,W/2,y+6);y+=50;
+  }
+  if(o.text){x.textAlign="left";x.font=`400 32px ${F}`;x.fillStyle=INK;
+    const lines=wrapText(x,o.text,W-260).slice(0,o.bars?3:5);lines.forEach(l=>{x.fillText(l,130,y);y+=50;});x.textAlign="center";}
+  x.font=`700 26px ${F}`;x.fillStyle=MUT;x.fillText(COPY,W/2,H-92);
+  return new Promise(r=>cv.toBlob(r,"image/png"));
+}
+async function shareCard(a){
+  const msg=$("shareMsg");msg.textContent="正在產生圖片……";
+  let o;
+  if(a.kind==="quiz"){
+    o={brand:"紅　樓　夢",top:"我是紅樓裡的——",name:a.q.n,f:a.q.f,badge:`相似度 ${a.pct}%`,poem:a.q.p,
+       bars:DIMS.map((d,i)=>[d[2],d[1],a.v[i],a.pv[i]]),
+       text:(a.same.length?`我們都${a.same.join("、")}。`:"")+a.q.e};
+  }else{
+    const q=QIAN[curQian];
+    o={top:qLabel(curQian),name:q.n,f:q.f,badge:q.lv,badgeColor:q.lv==="下下"?"#3C4A57":"#A3201C",badgeInk:"#FFF4DC",poem:q.p,text:"解曰　"+q.e};
+  }
+  const blob=await drawCard(o), fn=`${o.brand?"紅樓夢_我是紅樓裡的誰":"紅樓靈籤"}_${o.name}.png`;
+  let dl=null;try{dl=await claude.use("downloads");}catch(e){}
+  if(dl){
+    try{await dl.save({filename:fn,data:blob});msg.textContent="已送出下載。";return;}
+    catch(e){ if(e&&e.code==="declined"){msg.textContent="已取消下載。";return;}
+      if(e&&e.code==="rate_limited"){msg.textContent="下載視窗已開啟，請稍候再試。";return;} }
+  }
+  msg.textContent="";
+  $("pvImg").src=URL.createObjectURL(blob);$("pv").hidden=false;
+}
+$("shareQian").addEventListener("click",()=>{if(curQian!=null)shareCard({kind:"qian"});});
+$("pvClose").addEventListener("click",()=>{$("pv").hidden=true;});
+/* ===== 1:1 教學頁下載 ===== */
+const SEC_NAME={obj:"關鍵物件",sym:"象徵意義",qian:"籤詩",judge:"判詞",intro:"人物介紹",file:"人物檔案",quote:"經典對話",work:"作品節錄",psy:"心理學補給",mbti:"MBTI 人格推測"};
+function tagBlocks(){
+  const ex=$("explain");
+  const add=(el,sec)=>{if(!el||el.querySelector(":scope > .pick"))return;const l=document.createElement("label");l.className="pick";l.innerHTML=`<input type="checkbox" data-sec="${sec}">選取`;l.title="選取「"+SEC_NAME[sec]+"」";el.prepend(l);};
+  add(ex.querySelector(".judge"),"judge");
+  add(ex.querySelector(".oracle"),"intro");
+  ex.querySelectorAll(".card").forEach(c=>{const h=c.querySelector(".oracle-h").textContent;add(c,h==="人物檔案"?"file":h==="經典對話"?"quote":h==="關鍵物件"?"obj":"work");});
+  add(ex.querySelector(".symb"),"sym");
+  add(ex.querySelector(".psy"),"psy");
+  add(ex.querySelector(".mbx"),"mbti");
+  document.querySelectorAll('#slip .pick input').forEach(i=>{i.checked=false;});
+  document.querySelectorAll('#slip .picked').forEach(e=>e.classList.remove("picked"));
+  updatePick();
+}
+const __show=show;
+show=function(i){__show(i);tagBlocks();};
+
+/* ===== 回目（依馮其庸等校注《紅樓夢校注》，里仁書局，庚辰本為底本） ===== */
+const HUI={"二":"賈夫人仙逝揚州城　冷子興演說榮國府","三":"賈雨村夤緣復舊職　林黛玉拋父進京都","五":"遊幻境指迷十二釵　飲仙醪曲演紅樓夢","七":"送宮花賈璉戲熙鳳　宴寧府寶玉會秦鍾","八":"比通靈金鶯微露意　探寶釵黛玉半含酸","十三":"秦可卿死封龍禁尉　王熙鳳協理寧國府","十五":"王鳳姐弄權鐵檻寺　秦鯨卿得趣饅頭庵","十八":"皇恩重元妃省父母　天倫樂寶玉呈才藻","二十":"王熙鳳正言彈妒意　林黛玉俏語謔嬌音","二十二":"聽曲文寶玉悟禪機　製燈謎賈政悲讖語","二十三":"西廂記妙詞通戲語　牡丹亭豔曲警芳心","二十四":"醉金剛輕財尚義俠　痴女兒遺帕惹相思","二十六":"蜂腰橋設言傳心事　瀟湘館春困發幽情","二十七":"滴翠亭楊妃戲彩蝶　埋香塚飛燕泣殘紅","二十八":"蔣玉菡情贈茜香羅　薛寶釵羞籠紅麝串","三十":"寶釵借扇機帶雙敲　齡官劃薔痴及局外","三十一":"撕扇子作千金一笑　因麒麟伏白首雙星","三十三":"手足眈眈小動唇舌　不肖種種大承笞撻","三十四":"情中情因情感妹妹　錯裡錯以錯勸哥哥","三十七":"秋爽齋偶結海棠社　蘅蕪苑夜擬菊花題","四十":"史太君兩宴大觀園　金鴛鴦三宣牙牌令","四十一":"櫳翠庵茶品梅花雪　怡紅院劫遇母蝗蟲","四十二":"蘅蕪君蘭言解疑癖　瀟湘子雅謔補餘香","四十六":"尷尬人難免尷尬事　鴛鴦女誓絕鴛鴦偶","四十八":"濫情人情誤思遊藝　慕雅女雅集苦吟詩","四十九":"琉璃世界白雪紅梅　脂粉香娃割腥啖羶","五十":"蘆雪庵爭聯即景詩　暖香塢雅製春燈謎","五十一":"薛小妹新編懷古詩　胡庸醫亂用虎狼藥","五十五":"辱親女愚妾爭閒氣　欺幼主刁奴蓄險心","五十七":"慧紫鵑情辭試忙玉　慈姨媽愛語慰痴顰","六十一":"投鼠忌器寶玉瞞贓　判冤決獄平兒行權","六十二":"憨湘雲醉眠芍藥裀　呆香菱情解石榴裙","七十":"林黛玉重建桃花社　史湘雲偶填柳絮詞","七十一":"嫌隙人有心生嫌隙　鴛鴦女無意遇鴛鴦","七十三":"痴丫頭誤拾繡春囊　懦小姐不問累金鳳","七十四":"惑奸讒抄檢大觀園　矢孤介杜絕寧國府","七十五":"開夜宴異兆發悲音　賞中秋新詞得佳讖","七十六":"凸碧堂品笛感淒清　凹晶館聯詩悲寂寞","七十七":"俏丫鬟抱屈夭風流　美優伶斬情歸水月","七十八":"老學士閒徵姽嫿詞　痴公子杜撰芙蓉誄"};
+function huiOf(src){const m=/第([一二三四五六七八九十]+)回/.exec(src||"");return m&&HUI[m[1]]?`第${m[1]}回　${HUI[m[1]]}`:"";}
+function huiSplit(src){const m=/第([一二三四五六七八九十]+)回/.exec(src||"");if(!m||!HUI[m[1]])return [src,"",""];const rest=src.replace(/^第[一二三四五六七八九十]+回[，。、]?/,"");return [`第${m[1]}回`,HUI[m[1]],rest];}
+function srcItems(src,o={}){const [n,t,rest]=huiSplit(src);const al=o.align||"right",c="#5A4330";const out=[{t:"p",text:"——"+n,fs:o.fs||26,w:700,align:al,c,mt:o.mt||0,fit:true}];if(t)out.push({t:"p",text:t,fs:o.fs||26,w:400,align:al,c,fit:true});if(rest)out.push({t:"p",text:rest,fs:(o.fs||26)-2,align:al,c});return out;}
+function srcHTML(src,extra){const [n,t,rest]=huiSplit(src);return `<span class="src"><b>${n}</b>${t?`<br><span style="white-space:nowrap">${t}</span>`:""}${rest?`<br>${rest}`:""}${extra?`<br>${extra}`:""}</span>`;}
+function huiFull(src){const h=huiOf(src);if(!h)return src;const rest=src.replace(/^第[一二三四五六七八九十]+回[，。、]?/,"");return rest?h+"｜"+rest:h;}
+/* 經典對話：[主頁簡述, 當時情境, 暗喻與潛台詞] */
+const QSC={"林黛玉": ["黛玉對著最後才把宮花送來的周瑞家的說的。", "薛姨媽託周瑞家的把宮裡做的堆紗花分送給府中姑娘們。周瑞家的一路順道送去，最後才到黛玉這裡。黛玉只就著寶玉手中看了一看，便問是單送她一人，還是別的姑娘都有；知道別人都有了，便冷笑說出此言，周瑞家的聽了一聲也不敢言語。", "表面是嫌花是挑剩的，底下是寄人籬下的不安：她格外在意自己在賈府的位置，任何「最後才輪到我」的細節，都會被她解讀成輕視。這句話也見出黛玉言語的鋒利，為她「小性兒」、容易得罪人的形象埋下伏筆。"], "薛寶釵": ["寶釵私下勸黛玉別讀雜書時說的。", "前一回行酒令，黛玉情急之下說出《牡丹亭》「良辰美景奈何天」、《西廂記》「紗窗也沒有紅娘報」。寶釵事後把她叫到蘅蕪苑，先笑著審問，再坦承自己小時候也偷看過這些書，被大人發現打罵才丟開；接著勸她女孩兒家還是以針黹紡績為本分。", "寶釵沒有當眾點破，而是私下規勸，既保全黛玉的顏面，又以過來人的姿態說理，展現她的周到。但這番話也透露她對正統禮教的內化：讀書須「明理」、為世所用，否則不如不讀——與黛玉、寶玉重性情的態度形成對照。此後黛玉對寶釵心服，兩人關係轉為親近。"], "賈元春": ["元春省親時，對著哭成一團的祖母與母親說的。", "元宵夜元妃回府省親，在賈母正室行家禮，與賈母、王夫人三人滿心的話都說不出，只是嗚咽對泣。元春忍悲強笑，安慰二人，說出此言。", "「不得見人的去處」指的是皇宮。表面是貴妃榮歸，實則是被隔絕的深宮生活；她用「好容易」「反倒」強作歡笑，更顯悲涼。這句話揭穿富貴的代價，也為她早逝、賈府失去靠山埋下伏筆。"], "賈探春": ["探春理家時，被生母趙姨娘當眾哭鬧後說的。", "趙姨娘的兄弟趙國基死了，探春依舊例只撥二十兩喪銀。趙姨娘到議事廳哭鬧，怪探春不拉扯自己人。探春氣得落淚，反問「誰是我舅舅」，只認王子騰為舅，並說出身為女子不能出去立一番事業的遺憾。", "表面是發洩，深層是探春的抱負與困境：她有治家的才幹與志向，卻被性別與庶出身分綁住；「一句多話也沒有我亂說的」，可見她理家時的謹慎與壓力。這句話正呼應判詞「才自精明志自高，生於末世運偏消」。"], "史湘雲": ["湘雲在蘆雪庵大口吃烤鹿肉，被黛玉取笑時回的話。", "下雪天，湘雲和寶玉把生鹿肉拿到蘆雪庵自己烤來吃，寶琴等人也加入。黛玉笑說哪裡找來這一群花子，今日蘆雪庵遭劫，被雲丫頭作踐了。湘雲冷笑反駁，說出此言，又說他們此刻腥膻大吃大嚼，回頭卻是錦心繡口。", "「真名士自風流」出自魏晉名士的風度：真正的名士不拘小節，吃肉喝酒不妨礙寫出好詩；湘雲以此自許，反諷只講究清雅外表的人是「假清高」。果然隨後聯句，她搶得最多。這段展現湘雲豪爽不拘、不在意旁人眼光的個性。"], "妙玉": ["妙玉取笑寶玉喝茶不懂品味時說的。", "賈母帶劉姥姥遊櫳翠庵，妙玉奉茶後，悄悄拉寶釵、黛玉到耳房喝體己茶，寶玉也跟了進來。妙玉拿自己常日吃茶的綠玉斗給寶玉，寶玉笑說要用大杯，妙玉便取出一只竹根雕的大盞，說出這番品茶之道。", "把飲茶分出雅俗高下，正是妙玉孤高自許、講究品味的寫照。她把自己常用的綠玉斗給寶玉，卻嫌劉姥姥用過的成窯杯髒而不要，一冷一熱之間，透露她對寶玉的特別情意，也應了判詞「云空未必空」的矛盾。"], "賈迎春": ["乳母偷她首飾一事鬧開後，迎春對眾人表明的態度。", "迎春的乳母偷了她的攢珠累絲金鳳去作賭本。事發後，乳母的兒媳來求迎春向賈母說情，反倒強詞奪理。丫鬟繡橘氣不過，探春、平兒也來過問，眾人問迎春要如何處置，她只這樣回答，仍低頭看她的《太上感應篇》。", "「不能討情，也不去苛責」看似中立寬厚，其實是逃避：她放棄了主子的責任，也放棄保護自己的財物與丫鬟，回目因此稱她「懦小姐」。這種一味退讓，正是她日後被嫁給「中山狼」孫紹祖、任人欺凌的性格根源。"], "賈惜春": ["惜春執意攆走入畫，被嫂子尤氏說心狠時回的話。", "抄檢大觀園時，入畫的箱中搜出哥哥寄放的財物。次日尤氏來，惜春要尤氏把入畫帶走，不肯留她；尤氏替入畫求情，說惜春心冷口冷，惜春便這樣回答，並表明從此不願再與寧國府往來。", "「自了漢」是佛家語，指只求自身解脫的人。惜春認為要保全自己的清白、看破紅塵，就得狠下心斬斷人情，這正是回目「矢孤介杜絕寧國府」的意思——「矢」是立誓，「孤介」是孤高耿介、不與人同流。這句話也預示她最終「緇衣頓改昔年妝」、出家為尼的結局。"], "王熙鳳": ["鳳姐在饅頭庵被老尼淨虛激將時說的。", "為秦可卿送殯時，鳳姐住在饅頭庵。老尼淨虛求她出面，讓長安節度使雲光寫信，逼守備家退掉與張金哥的婚約，並許以三千兩謝銀。鳳姐起初推說不管，老尼便暗諷府裡連這點手段也沒有，鳳姐被激，說出此言。", "這句話是鳳姐性格的宣言：不信因果報應，只信權力與手段。她為三千兩弄權，結果張金哥自縊、守備之子投河，斷送兩條人命；鳳姐卻從此膽識愈壯，越發恣意作為。紅樓夢曲〈聰明累〉「機關算盡太聰明，反算了卿卿性命」，正是對這份自信的反諷。"], "李紈": ["李紈以詩社社長身分，評定詠白海棠詩的名次時說的。", "海棠詩社第一次社課，以白海棠為題。黛玉最後交卷，眾人都說她的好；李紈評定：論風流別致，是黛玉那首；論含蓄渾厚，則寶釵的稿子較勝，最後定寶釵第一、黛玉第二。", "「風流別致」與「含蓄渾厚」點出黛玉、寶釵兩種詩風，也正是兩人的性格：黛玉才情外露、靈巧別致；寶釵收斂穩重、有大家風範。李紈選擇「含蓄渾厚」，反映她自己守禮自持的價值觀，也合乎當時的主流審美。"], "秦可卿": ["秦可卿臨終託夢給王熙鳳時說的。", "秦可卿病逝那夜，鳳姐夢見她來道別。她說賈府赫赫揚揚已將百載，一旦樂極生悲，便是樹倒猢猻散；要鳳姐趁現在富貴時，在祖墳附近多置田莊房舍，作為祭祀與家塾之用，即使將來獲罪抄家，這些也不會入官。", "「月滿則虧，水滿則溢」「登高必跌重」都是盛極必衰的道理。秦可卿身為寧府的媳婦，卻最早看清家族的危機，並提出具體對策。可惜鳳姐醒來便聽到她的死訊，忙著辦喪事，從未落實——這正是全書「盛衰無常」主題的預告。"], "賈寶玉": ["冷子興向賈雨村轉述寶玉七八歲時說過的話。", "賈雨村在揚州郊外的酒館遇見古董商冷子興，冷子興「演說榮國府」，談到寶玉出生時口銜寶玉，週歲抓周只抓脂粉釵環，被賈政認定將來是酒色之徒；七八歲時又說出這番話。", "以「水」與「泥」比喻女兒與男子，寶玉厭棄的其實是追逐功名利祿的男性世界（他稱之為「祿蠹」），珍惜的是未被世俗汙染的純真。旁人把它看成好色，賈雨村卻認為他是「正邪兩賦」之人。這句話確立了寶玉的核心價值，也預示他與家族期望的衝突。"], "賈母": ["賈母得知賈赦要強納鴛鴦，氣得渾身發抖時說的。", "賈赦看上賈母的大丫鬟鴛鴦，要納為妾。鴛鴦不肯，又被兄嫂逼迫，便拉著嫂子到賈母面前跪下哭訴，並鉸下一把頭髮立誓不嫁。賈母聽了氣得渾身亂戰，說出此言，還遷怒在場的王夫人。", "鴛鴦掌管賈母的私房財物與日常起居，是賈母最信任的人。賈母看穿賈赦此舉不只是好色，更可能覬覦她的財物，因此怒斥子孫表面孝敬、暗地盤算。這句話顯示賈母並非昏聵老人，對家中人心看得一清二楚，也點出賈府子孫各懷鬼胎。"], "賈政": ["賈政笞打寶玉，門客上前勸阻時喝斥的話。", "忠順親王府派人來要戲子琪官，說寶玉與他交好；接著賈環又誣告寶玉對金釧無禮，逼得她投井。賈政氣得面如金紙，命小廝把寶玉按在凳上重打，嫌打得輕，又奪過板子親自狠打。門客上前奪勸，賈政便這樣喝斥。", "從結交戲子一路推到「弒君殺父」，是極度的誇大，卻反映賈政的憂懼：在他眼中，不守規矩就是敗家亡身的開端。這種以恐懼驅動的專制管教，只換來寶玉的疏離；賈母隨即趕來痛罵賈政，母子衝突也浮上檯面。"], "賈赦": ["中秋家宴上，賈赦稱讚賈環的詩時說的。", "中秋夜賈母帶全家賞月，擊鼓傳花、說笑作詩。賈環作了一首詩，賈政看了不甚喜歡，賈赦卻大加讚賞，說這詩有骨氣，咱們這樣人家不必寒窗苦讀、蟾宮折桂，讀書只要略明白些，自然有官可做；還賞了賈環許多東西，說將來世襲的前程定是他的。", "賈赦把讀書看成做官的工具，而做官又靠門第世襲，道出貴族子弟不思進取的心態。他刻意抬舉受冷落的賈環，也隱含與重視讀書、偏愛寶玉的賈政別苗頭的意味。這段話也預伏賈府子孫不肖、家業難繼。"], "賈珍": ["賈珍與族人商議秦可卿喪事時說的。", "兒媳秦可卿病逝，賈珍哭得淚人一般，說長房內絕滅無人了。眾人商議如何料理，賈珍便說出此言，要傾盡所有辦理喪事。後來他買下薛家店裡原為義忠親王預備的檣木棺材，又替賈蓉捐了五品龍禁尉，讓喪禮更加體面。", "公公為兒媳傷痛逾恆、揮霍無度，不合常情，歷來被視為暗示賈珍與秦可卿之間的不倫關係（脂批提及原稿「淫喪天香樓」）。這句話也顯示寧府的奢靡，呼應秦可卿判詞「造釁開端實在寧」。"], "賈環": ["賈環擲骰子輸錢耍賴，被鶯兒抱怨後哭著說的。", "正月裡賈環到寶釵房中，和寶釵、香菱、鶯兒擲骰子。賈環輸了卻硬說是贏了，把錢搶去。鶯兒抱怨一個做爺的還賴她們這幾個錢，連寶二爺也不像他這樣。寶釵喝止鶯兒，賈環卻哭著說出此言。", "賈環把一切不如意都歸因於身分：「不是太太養的」。庶出確實讓他受冷落，但他用自卑與怨懟回應，反而讓自己更不討喜。這與同是庶出的探春形成鮮明對比：探春用能力證明自己，賈環卻用抱怨與報復。"], "趙姨娘": ["趙姨娘到議事廳向女兒探春爭喪葬銀時說的。", "趙姨娘的兄弟趙國基死了，探春依府中舊例只給二十兩。趙姨娘不服，跑到議事廳當眾哭鬧，怪探春不給她臉面，並說出此言，要探春多撥銀子給自己娘家。", "趙姨娘想用母女關係換取特權，卻正好撞上探春最在意的「公」字，探春因此反問「誰是我舅舅」。這場衝突暴露嫡庶制度下趙姨娘的尷尬處境，也顯示她目光短淺、以私害公，讓女兒在眾人面前難堪。"], "王夫人": ["王夫人對著當時身體不適、未加妝飾而顯得怯弱慵懶的晴雯說的。", "王夫人因大觀園出現繡春囊一事大怒，又聽信王善保家的等人的讒言，把晴雯傳來訊問。她見晴雯「釵嚲鬢鬆，衫垂帶褪，有春睡捧心之遺風」，誤以為晴雯平日作風輕狂、勾引寶玉，因而出口冷笑並加以斥責。", "書中描寫晴雯的面貌「恰是上月的那人」，即王夫人先前在園中見過、正在罵小丫頭的那個丫鬟。王夫人這句「病西施」除了當面指責晴雯妖媚輕狂外，紅學觀點也認為其言辭、心態隱約投射出王夫人平日對林黛玉（常被比作病西施）的戒備與不滿。"], "襲人": ["寶玉挨打後，襲人向王夫人進言時說的。", "寶玉被賈政打傷，王夫人叫一個丫頭過去問話，襲人親自前往。王夫人問起挨打的緣故，襲人先說出此言，接著委婉建議：寶玉大了，和姑娘們同住園中多有不便，應想個法子讓他搬出園外。王夫人大為感動，把寶玉託付給她。", "襲人先順著王夫人的立場說話，再提出自己的建議，言詞得體、分寸拿捏精準。她的建議表面是為寶玉的名聲著想，也反映她對寶玉與姑娘們過於親近的憂慮。此後王夫人從自己的月例撥銀給她，待遇比照姨娘；她也因此常被讀者懷疑是晴雯等人被攆的告密者。"], "晴雯": ["晴雯被攆後病危，對偷偷來探望的寶玉說的。", "晴雯被王夫人攆出大觀園，病臥在姑舅哥哥家的蘆蓆土炕上。寶玉偷偷來看她，她拉著寶玉的手哭訴，說自己橫豎不過挨一刻是一刻，只是不服被冤枉，早知如此，當日也另有個道理。臨別她咬下兩根指甲，又與寶玉互換貼身的襖兒。", "晴雯一生心高氣傲，卻因容貌出眾被誣為「狐狸精」。「我太不服」四字，是她對不公命運最後的抗議，也呼應又副冊判詞「心比天高，身為下賤」「壽夭多因誹謗生」。清白卻擔了虛名，更顯悲哀。"], "小紅": ["小紅在怡紅院與小丫頭佳蕙閒聊時說的。", "小紅在怡紅院只做粗活，前幾日想替寶玉倒茶，還被秋紋、碧痕搶白。佳蕙來找她，抱怨寶玉賞東西時按等級分配，自己吃了虧；小紅便說出此言，勸她不必生氣，再過三年五載，各人幹各人的去了，誰還管誰。", "小紅看得很清楚：大觀園裡的繁華與人際排序終會散去，與其計較一時得失，不如替自己打算。這份清醒務實，使她日後主動把握機會投向鳳姐。這句話也暗合全書「盛筵必散」的主題。"], "紫鵑": ["紫鵑在夜裡勸黛玉早定終身時說的。", "紫鵑假說黛玉要回蘇州試探寶玉，寶玉急得發了痴病，證明了他的真心。當晚紫鵑勸黛玉：趁老太太還明白硬朗的時候，把終身大事定下來；又說公子王孫雖多，哪一個不是三房五妾，接著說出此言。黛玉嘴上罵她，心裡卻傷感了一夜。", "紫鵑看見黛玉無父無母、寄人籬下的處境，明白寶玉這份真心可貴，勸她不要只顧矜持而錯失。這番話超越主僕，更像知心姐妹。她的遠見與行動力，對照黛玉的被動；可惜黛玉的婚事終究不由自己作主。"], "鶯兒": ["鶯兒看了寶玉的通靈寶玉後，笑著插話說的。", "寶玉到梨香院探望生病的寶釵，寶釵要看通靈寶玉，念出玉上的「莫失莫忘，仙壽恆昌」。一旁的鶯兒嘻嘻笑說出此言，寶玉便要看寶釵的金鎖，上面鏨著「不離不棄，芳齡永繼」。", "兩句話恰好成對，是「金玉良緣」在書中首次正式揭示。鶯兒這句看似隨口，卻被寶釵喝她「不去倒茶」，可見寶釵刻意迴避；也暗示金鎖之說早有安排（據說是和尚所給，要揀有玉的才可配）。回目「比通靈金鶯微露意」的「金鶯」即鶯兒（本名黃金鶯），「微露意」正指這句話。黛玉隨後到來，話中帶刺，即下句「探寶釵黛玉半含酸」。"], "平兒": ["平兒勸王熙鳳不要追究到底時說的。", "王夫人房中的玫瑰露失竊，平兒查出是彩雲偷來給賈環的，若揭發會讓探春難堪，於是由寶玉出面應承下來。鳳姐卻仍要嚴查，想把丫頭們叫來跪在瓷瓦子上審問。平兒便說出此言勸她，又提醒她身子不好，何必結下小人的仇恨。", "「得放手時須放手」展現平兒處事的分寸：凡事不必查到底，保全人情與主子的顏面，比嚴懲一兩個人更重要。這與鳳姐凡事要追到底的狠辣作風相互對照，回目稱之為「判冤決獄平兒行權」。"], "鴛鴦": ["鴛鴦在園中對來勸她的平兒、襲人說的。", "賈赦要納鴛鴦為妾，邢夫人親自來說，鴛鴦不答應，躲進園中。平兒、襲人找到她，半開玩笑地勸，鴛鴦便說出這番話，表明寧死不從。", "對一個丫鬟而言，做大老爺的妾是「飛上枝頭」的機會，鴛鴦卻斷然拒絕，甚至說就算做正室也不去，可見她看清賈赦的為人，也看重自己的人格尊嚴。這份決絕，後來在賈母面前鉸髮立誓時化為行動。"], "金釧": ["金釧與寶玉說笑時，隨口說的一句玩笑。", "夏日午後，王夫人在涼榻上睡著，金釧在旁捶腿，也乜斜著眼打盹。寶玉進來，拿香雪潤津丹逗她，說要向太太討她來。金釧睜眼推他，說出此言，意思是「是你的終究是你的，急什麼」，還叫他去東小院拿環哥兒和彩雲。王夫人翻身起來，打了她一巴掌。", "這是一句俗語，意指該是你的跑不掉。金釧本是戲言，卻牽涉主子隱私，在王夫人眼中更是帶壞寶玉，因此招來重罰。「井」字竟一語成讖，成了她日後投井的預兆。王夫人真正在乎的是兒子的名聲，犧牲的卻是丫鬟的性命。"], "侍書": ["侍書在抄檢大觀園時，回嘴王善保家的說的。", "抄檢到秋爽齋，王善保家的仗勢去掀探春的衣襟，被探春打了一記耳光。她在窗外嘀咕說要回老娘家去，侍書立刻反唇相譏，說出此言。鳳姐笑說：好丫頭，真是有其主必有其僕。", "侍書的話明嘲暗諷：你真走了是我們的福氣，只怕你捨不得這份差事。她與探春同聲同氣，面對來抄家的奴才毫不示弱，反映秋爽齋主僕的剛烈與尊嚴，也與其他院落的忍氣吞聲形成對比。"], "翠縷": ["翠縷跟湘雲討論陰陽時，自己得出的結論。", "湘雲帶著翠縷到大觀園散步，翠縷看著園中花草問起緣故，湘雲講起萬物都有陰陽。翠縷一路追問，扇子、蟲鳥都要分陰陽，最後說出此言，湘雲拿手帕握著嘴，笑個不住。", "翠縷把陰陽套用在主僕身上，天真可笑，卻說中了封建社會的尊卑秩序。這段對話看似閒筆，接著翠縷就拾到寶玉遺落的金麒麟，引出回目「因麒麟伏白首雙星」，暗示湘雲的婚姻命運。"], "香菱": ["香菱向黛玉談讀王維詩的心得時說的。", "香菱搬進大觀園，拜黛玉為師學詩。黛玉先借她王維的五言律詩，要她讀熟再讀杜甫、李白。香菱讀完來還書，說出這番體會，並舉「大漠孤煙直，長河落日圓」為例，說「直」「圓」兩字似無理，卻再找不出兩個字換得。", "香菱沒讀過多少書，卻憑直覺說中詩的妙處：言有盡而意無窮，看似無理而合乎情理，正合古典詩論的要旨。她讀到「渡頭餘落日，墟里上孤煙」時，想起自己上京途中見過的景象，可見真正的詩心來自生活體驗。"]}
+;
+
+function sqItems(sec,q){
+  const X=EXTRA[q.n]||{}, I=[];
+  const P=(text,o={})=>I.push(Object.assign({t:"p",text,fs:36,w:400},o));
+  if(sec==="qian"){
+    I.push({t:"v",lines:q.p,fs:54});
+    P("解曰　"+q.e,{fs:34,mt:20});
+    if(q.r) P("化解之道　"+q.r,{fs:30,c:"#3C4A57",mt:10});
+  }else if(sec==="judge"&&q.b==="神"){
+    if(q.j)I.push({t:"v",lines:q.j,fs:54,c:"#A3201C"});else P(q.ot,{fs:38,lh:1.8});
+    if(q.jn)P(q.jn,{fs:28,align:"left",c:"#5A4330",mt:16});
+    I.push(...srcItems(q.jsrc,{mt:10}));
+  }else if(sec==="obj"){
+    const o=OBJ[q.n];
+    P(o[0],{fs:46,w:900,align:"center",c:"#A3201C",mb:12});
+    if(o[4])o[4].forEach(l=>P(l,{fs:32,align:"center",lh:1.6}));
+    I.push({t:"row",badge:"情",label:"情節",text:o[2],fs:32,mt:o[4]?16:0});
+    I.push({t:"row",badge:"象",label:"象徵",text:o[3],fs:32});
+    I.push(...srcItems(o[1]));
+  }else if(sec==="sym"){
+    P(q.sym,{fs:40,lh:1.8});
+  }else if(sec==="judge"){
+    I.push({t:"v",lines:q.j,fs:q.j.length>4?44:54,c:"#A3201C"});
+    P("冊頁畫意："+q.pic,{fs:32,align:"left",mt:24,c:"#5A4330"});
+    if(q.jn) P(q.jn,{fs:28,align:"left",c:"#5A4330",mt:8});
+    I.push(...srcItems("第五回",{mt:10}));
+  }else if(sec==="intro"){
+    P(q.i,{fs:38});
+  }else if(sec==="file"){
+    if(X.h) I.push({t:"row",badge:"住",label:"園中住所",text:X.h});
+    if(X.c) I.push({t:"row",badge:"號",label:"詩社別號",text:X.c});
+    if(X.a){I.push({t:"row",badge:"貌",label:"外貌",text:X.a[0]});I.push(...srcItems(X.a[1]));}
+  }else if(sec==="quote"){
+    const sc=QSC[q.n];
+    if(sc)I.push({t:"row",badge:"境",label:"當時情境",text:sc[1],fs:30});
+    I.push({t:"q",text:"「"+X.q[0]+"」",fs:42,mt:4});
+    if(sc)I.push({t:"row",badge:"喻",label:"暗喻與潛台詞",text:sc[2],fs:30,mt:22});
+    I.push(...srcItems(X.q[1].replace(/[，。].*$/,""),{mt:sc?0:16}));
+  }else if(sec==="work"){
+    P("〈"+X.w[0]+"〉",{fs:40,w:900,align:"center",mb:10});
+    X.w[1].forEach(l=>P(l,{fs:40,align:"center",lh:1.75}));
+    I.push(...srcItems(X.w[2],{align:"center",mt:16,fs:25}));
+  }else if(sec==="psy"){
+    P(q.psy[0],{fs:44,w:900,align:"center",c:"#3C4A57",mb:14});
+    P(q.psy[1],{fs:36});
+  }else if(sec==="mbti"){
+    I.push({t:"code",code:q.m[0],text:q.m[1]});
+    if(MXN[q.n]) P(MXN[q.n],{fs:28,c:"#5A4330",mt:8});
+    (MX[q.n]||[]).forEach(([l,r])=>I.push({t:"row",badge:l,label:MXL[l].split("：")[0],text:r,fs:34,latin:true}));
+    if(MXA[q.n]) P("另一種說法　"+MXA[q.n],{fs:27,c:"#5A4330",mt:10});
+  }
+  return I;
+}
+function layout(x,I,s,y,draw,F){
+  const L=110,R=970,W=R-L,INK="#2B1A10",RED="#A3201C",GOLD="#B8871F";
+  for(const it of I){
+    const fs=Math.round((it.fs||36)*s);
+    y+=(it.mt||0)*s;
+    if(it.t==="p"){
+      let pfs=fs;x.font=`${it.w||400} ${pfs}px ${F}`;
+      if(it.fit){while(pfs>12&&x.measureText(it.text).width>W){pfs--;x.font=`${it.w||400} ${pfs}px ${F}`;}}
+      const lh=pfs*(it.lh||1.65);const ls=it.fit?[it.text]:wrapText(x,it.text,W);
+      if(draw){x.fillStyle=it.c||INK;x.textAlign=it.align||"left";const ax=it.align==="center"?(L+R)/2:it.align==="right"?R:L;ls.forEach((l,k)=>x.fillText(l,ax,y+pfs+k*lh));}
+      y+=ls.length*lh+(it.mb||0)*s;
+    }else if(it.t==="v"){
+      const cw=fs*1.6,n=it.lines.length,mx=Math.max(...it.lines.map(l=>[...l].length)),st=fs*1.12;
+      if(draw){x.font=`700 ${fs}px ${F}`;x.fillStyle=it.c||INK;x.textAlign="center";
+        it.lines.forEach((l,ci)=>{const cx=(L+R)/2+((n-1)/2-ci)*cw;[...l].forEach((c,k)=>x.fillText(c,cx,y+fs+k*st));});}
+      y+=mx*st+fs*.2;
+    }else if(it.t==="q"){
+      x.font=`700 ${fs}px ${F}`;const lh=fs*1.7;const ls=wrapText(x,it.text,W-40*s);
+      if(draw){x.fillStyle=RED;x.fillRect(L,y+fs*.25,8*s,ls.length*lh);x.fillStyle=INK;x.textAlign="left";ls.forEach((l,k)=>x.fillText(l,L+36*s,y+fs+k*lh));}
+      y+=ls.length*lh;
+    }else if(it.t==="row"){
+      const bs=Math.round(fs*1.5),tx=L+bs+22*s,tw=R-tx;
+      x.font=`700 ${Math.round(fs*.85)}px ${F}`;const lab=wrapText(x,it.label,tw);
+      x.font=`400 ${fs}px ${F}`;const ls=wrapText(x,it.text,tw);const lh=fs*1.6;
+      if(draw){
+        x.strokeStyle=RED;x.lineWidth=3*s;x.strokeRect(L,y+4*s,bs,bs);x.fillStyle=RED;x.textAlign="center";
+        x.font=`700 ${Math.round(bs*.62)}px ${it.latin?'Georgia,"Times New Roman",serif':F}`;x.fillText(it.badge,L+bs/2,y+4*s+bs*.72);
+        x.textAlign="left";x.font=`700 ${Math.round(fs*.85)}px ${F}`;lab.forEach((l,k)=>x.fillText(l,tx,y+fs*.95+k*fs*1.2));
+        x.font=`400 ${fs}px ${F}`;x.fillStyle=INK;ls.forEach((l,k)=>x.fillText(l,tx,y+lab.length*fs*1.2+fs*.95+k*lh));
+      }
+      y+=Math.max(bs+8*s,lab.length*fs*1.2+ls.length*lh)+18*s;
+    }else if(it.t==="h"){
+      const hf=Math.round(30*s);x.font=`900 ${hf}px ${F}`;
+      if(draw){x.textAlign="center";x.fillStyle=RED;const tw=x.measureText(it.text).width;x.fillText(it.text,(L+R)/2,y+hf);
+        x.strokeStyle=RED;x.lineWidth=2;const my=y+hf*.66;x.beginPath();x.moveTo(L,my);x.lineTo((L+R)/2-tw/2-18*s,my);x.moveTo((L+R)/2+tw/2+18*s,my);x.lineTo(R,my);x.stroke();}
+      y+=hf*1.5+10*s;
+    }else if(it.t==="code"){
+      const cf=Math.round(64*s);x.font=`700 ${cf}px Georgia,"Times New Roman",serif`;const cw=x.measureText(it.code).width+40*s;
+      x.font=`700 ${Math.round(34*s)}px ${F}`;const ls=wrapText(x,it.text,W-cw-28*s);const lh=34*s*1.55;
+      if(draw){x.fillStyle=GOLD;x.fillRect(L,y,cw,cf*1.35);x.fillStyle="#FFF4DC";x.textAlign="left";x.font=`700 ${cf}px Georgia,"Times New Roman",serif`;x.fillText(it.code,L+20*s,y+cf*1.05);
+        x.fillStyle=INK;x.font=`700 ${Math.round(34*s)}px ${F}`;ls.forEach((l,k)=>x.fillText(l,L+cw+28*s,y+34*s*1.1+k*lh));}
+      y+=Math.max(cf*1.35,ls.length*lh)+22*s;
+    }
+  }
+  return y;
+}
+const SEC_ORDER=["qian","judge","intro","file","quote","work","obj","psy","mbti","sym"];
+const F_SQ='"Noto Serif TC","Songti TC","PMingLiU",serif';
+function secItems(sec,q,multi){
+  const it=sqItems(sec,q);
+  if(multi) it.forEach(i=>{if(i.t==="v")i.fs=Math.round(i.fs*0.8);});
+  if(!multi) return it;
+  const title=sec==="qian"?`${qLabel(curQian)}・${q.lv}`:SEC_NAME[sec];
+  return [{t:"h",text:title}].concat(it);
+}
+function grpItems(grp,q){const m=grp.length>1;return grp.map(sec=>({sec,items:secItems(sec,q,m)}));}
+function grpH(x,grp,q,sc){return grpItems(grp,q).reduce((t,g,k)=>t+layout(x,g.items,sc,0,false,F_SQ)+(k?34*sc:0),0);}
+function packPages(x,secs,q){
+  const avail=968-258, S1=0.68, SP=0.74;
+  const need=g=>g.length===1?0:grpH(x,g,q,SP)/avail;
+  if(secs.length===1||grpH(x,secs,q,S1)<=avail) return [secs];
+  // 先用貪婪法求最少張數
+  let n=0,cur=[];for(const sec of secs){const t=cur.concat([sec]);if(cur.length&&need(t)>1){n++;cur=[sec];}else cur=t;}n++;
+  // 再在同樣張數下找最平均的分法
+  let best=null,bestScore=1e9;
+  const rec=(start,left,acc)=>{
+    if(left===1){const g=secs.slice(start);if(!g.length)return;const all=acc.concat([g]);const sc=Math.max(...all.map(need));if(sc<=1&&sc<bestScore){bestScore=sc;best=all;}return;}
+    for(let e=start+1;e<=secs.length-left+1;e++)rec(e,left-1,acc.concat([secs.slice(start,e)]));
+  };
+  rec(0,n,[]);
+  if(best) return best;
+  const pages=[];cur=[];for(const sec of secs){const t=cur.concat([sec]);if(cur.length&&need(t)>1){pages.push(cur);cur=[sec];}else cur=t;}
+  if(cur.length)pages.push(cur);return pages;
+}
+async function drawPage(secs,q,pi,pn){
+  const grp=grpItems(secs,q);
+  const S=1080,cv=document.createElement("canvas");cv.width=S;cv.height=S;
+  const x=cv.getContext("2d"),F=F_SQ,RED="#A3201C",MUT="#5A4330",gap=34;
+  const single=grp.length===1?grp[0].sec:null;
+  const head=grp.length>1?(secs.includes("qian")?"紅樓靈籤":"紅樓夢"):(single==="qian"?`紅樓靈籤｜${qLabel(curQian)}・${q.lv}`:`紅樓夢｜${single==="judge"&&q.b==="神"?q.jl:SEC_NAME[single]}`);
+  try{await Promise.all(["400","700","900"].map(w=>document.fonts.load(`${w} 40px "Noto Serif TC"`,JSON.stringify(grp)+head+q.n+q.f+COPY)));}catch(e){}
+  x.fillStyle="#FBF1D2";x.fillRect(0,0,S,S);
+  x.strokeStyle=RED;x.lineWidth=10;x.strokeRect(30,30,S-60,S-60);x.lineWidth=3;x.strokeRect(50,50,S-100,S-100);
+  const compact=grp.length>1;
+  x.textAlign="center";x.fillStyle=RED;
+  if(compact){x.font=`900 28px ${F}`;x.fillText(head,S/2,104);x.font=`900 60px ${F}`;x.fillText(q.n,S/2,172);
+    x.fillStyle="#2B1A10";x.font=`700 24px ${F}`;x.fillText(q.f,S/2,210);x.strokeStyle=RED;x.lineWidth=2;x.beginPath();x.moveTo(110,232);x.lineTo(970,232);x.stroke();}
+  else{x.font=`900 32px ${F}`;x.fillText(head,S/2,118);x.font=`900 84px ${F}`;x.fillText(q.n,S/2,215);
+    x.fillStyle="#2B1A10";x.font=`700 28px ${F}`;x.fillText(q.f,S/2,262);x.strokeStyle=RED;x.lineWidth=2;x.beginPath();x.moveTo(110,292);x.lineTo(970,292);x.stroke();}
+  const top=compact?258:322,bottom=968;
+  const hAt=sc=>grp.reduce((t,g,k)=>t+layout(x,g.items,sc,0,false,F)+(k?gap*sc:0),0);
+  const big=grp.length===1&&(single==="qian"||single==="judge");
+  let sc=big?1.1:1.4;for(;sc>0.4;sc-=0.03){if(hAt(sc)<=bottom-top)break;}
+  const h=hAt(sc);
+  const center=grp.length===1&&["qian","judge","work","quote"].includes(single);
+  let y=top+Math.max(0,(bottom-top-h)/2*(center?1:0.35));
+  grp.forEach((g,k)=>{if(k)y+=gap*sc;y=layout(x,g.items,sc,y,true,F);});
+  x.textAlign="center";x.fillStyle=MUT;x.font=`700 24px ${F}`;x.fillText(COPY,S/2,1010);
+  if(pn>1){x.textAlign="right";x.font=`700 24px ${F}`;x.fillText(`${pi}/${pn}`,1000,1010);}
+  return new Promise(r=>cv.toBlob(r,"image/png"));
+}
+async function saveBlob(blob,fn){
+  const msg=$("shareMsg");
+  let dl=null;try{dl=await claude.use("downloads");}catch(e){}
+  if(!dl){msg.textContent="這個瀏覽環境無法直接下載，請長按或右鍵圖片儲存。";return false;}
+  try{await dl.save({filename:fn,data:blob});msg.textContent="已送出下載。";return true;}
+  catch(e){msg.textContent=e&&e.code==="declined"?"已取消下載。":e&&e.code==="rate_limited"?"下載視窗已開啟，請稍候再試。":"下載失敗，請長按或右鍵圖片儲存。";return false;}
+}
+function selected(){return SEC_ORDER.filter(sec=>{const i=document.querySelector(`#slip .pick input[data-sec="${sec}"]`);return i&&i.checked;});}
+function updatePick(){
+  const n=selected().length, shown=IS_OWNER&&$("slip").classList.contains("show")&&!$("page-qian").hidden;
+  $("pickbar").hidden=!shown;
+  $("pickCount").textContent=`已選 ${n} 個區塊`;
+  $("pickGo").disabled=!n;
+}
+$("slip").addEventListener("change",e=>{
+  const i=e.target.closest('.pick input');if(!i)return;
+  const blk=i.dataset.sec==="qian"?$("poem"):i.closest(".judge,.oracle,.card,.psy,.mbx");
+  if(blk)blk.classList.toggle("picked",i.checked);
+  updatePick();
+});
+$("pickAll").onclick=()=>{document.querySelectorAll('#slip .pick input').forEach(i=>{i.checked=true;i.dispatchEvent(new Event("change",{bubbles:true}));});};
+$("pickNone").onclick=()=>{document.querySelectorAll('#slip .pick input').forEach(i=>{i.checked=false;i.dispatchEvent(new Event("change",{bubbles:true}));});};
+let PV=[];
+$("pickGo").onclick=async()=>{
+  const secs=selected();if(!secs.length||curQian==null)return;
+  const q=QIAN[curQian],b=$("pickGo");b.disabled=true;b.textContent="產生中…";
+  try{
+    const x=document.createElement("canvas").getContext("2d");
+    try{await document.fonts.load('400 40px "Noto Serif TC"',JSON.stringify(q));}catch(e){}
+    const pages=packPages(x,secs,q);
+    PV.forEach(p=>URL.revokeObjectURL(p.url));PV=[];
+    for(let k=0;k<pages.length;k++){
+      const blob=await drawPage(pages[k],q,k+1,pages.length);
+      const names=pages[k].map(sec=>SEC_NAME[sec].replace(/\s/g,"")).join("＋");
+      PV.push({blob,url:URL.createObjectURL(blob),fn:`${pages[k].includes("qian")?"紅樓靈籤":"紅樓夢"}_${q.n}_${names}${pages.length>1?`_${k+1}`:""}.png`,label:names});
+    }
+    $("pvsTitle").textContent=pages.length>1?`內容較多，已自動分成 ${pages.length} 張`:"1:1 教學圖";
+    $("pvsList").innerHTML=PV.map((p,k)=>`<figure><img src="${p.url}" alt="${q.n}：${p.label}"><figcaption><span>${pages.length>1?`${k+1}/${pages.length}　`:""}${p.label}</span><button data-k="${k}">下載</button></figcaption></figure>`).join("");
+    $("pvsAll").hidden=PV.length<2;
+    $("pvs").hidden=false;$("pvs").scrollTop=0;
+  }finally{b.textContent="生成 1:1 圖";updatePick();}
+};
+$("pvsList").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b){const p=PV[+b.dataset.k];saveBlob(p.blob,p.fn);}});
+$("pvsAll").onclick=async()=>{for(const p of PV){const ok=await saveBlob(p.blob,p.fn);if(!ok)break;}};
+$("pvsClose").onclick=()=>{$("pvs").hidden=true;};
+["tab-qian","tab-quiz"].forEach(id=>$(id).addEventListener("click",updatePick));
+
+/* ===== 只有擁有者看得到下載工具 ===== */
+let IS_OWNER=false;
+(async()=>{
+  let u=null;try{u=await claude.use("user");}catch(e){}
+  try{IS_OWNER=u?await u.isOwner():false;}catch(e){IS_OWNER=false;}
+  document.body.classList.toggle("is-owner",IS_OWNER);
+  updatePick();
+})();
+/* ===== 猜猜我是誰 ===== */
+async function drawGuess(q){
+  const S=1080,cv=document.createElement("canvas");cv.width=S;cv.height=S;
+  const x=cv.getContext("2d"),F=F_SQ,RED="#A3201C",MUT="#5A4330",INK="#2B1A10";
+  const hint=q.b==="神"?"提示：太虛幻境的神話角色":q.b==="他"?"提示：四大家族之外的紅塵人物":q.jc?"提示：金陵十二釵正冊":q.jt?`提示：金陵十二釵${q.jt}`:q.b==="婢"?"提示：大觀園裡的丫鬟":"提示：四大家族中的人物";
+  const head=`紅樓靈籤｜${qLabel(curQian)}・${q.lv}`;
+  try{await Promise.all(["400","700","900"].map(w=>document.fonts.load(`${w} 40px "Noto Serif TC"`,q.p.join("")+head+hint+"猜猜我是誰？讀籤詩，猜一位紅樓夢人物"+COPY)));}catch(e){}
+  x.fillStyle="#FBF1D2";x.fillRect(0,0,S,S);
+  x.strokeStyle=RED;x.lineWidth=10;x.strokeRect(30,30,S-60,S-60);x.lineWidth=3;x.strokeRect(50,50,S-100,S-100);
+  x.textAlign="center";x.fillStyle=RED;x.font=`900 32px ${F}`;x.fillText(head,S/2,118);
+  x.font=`900 84px ${F}`;x.fillText("猜猜我是誰？",S/2,215);
+  x.fillStyle=INK;x.font=`700 28px ${F}`;x.fillText("讀籤詩，猜一位紅樓夢人物",S/2,262);
+  x.strokeStyle=RED;x.lineWidth=2;x.beginPath();x.moveTo(110,292);x.lineTo(970,292);x.stroke();
+  const fs=56,cw=fs*1.7,st=fs*1.12,n=q.p.length,top=335;
+  x.font=`700 ${fs}px ${F}`;x.fillStyle=INK;
+  q.p.forEach((l,ci)=>{const cx=S/2+((n-1)/2-ci)*cw;[...l].forEach((c,k)=>x.fillText(c,cx,top+fs+k*st));});
+  const hy=top+7*st+62;
+  x.font=`700 30px ${F}`;const hw=x.measureText(hint).width+48;
+  x.strokeStyle=RED;x.lineWidth=2;x.setLineDash([8,6]);x.strokeRect(S/2-hw/2,hy-40,hw,58);x.setLineDash([]);
+  x.fillStyle=RED;x.fillText(hint,S/2,hy);
+  x.fillStyle=MUT;x.font=`700 24px ${F}`;x.fillText("答案在下一張",S/2,hy+56);
+  x.font=`700 24px ${F}`;x.fillText(COPY,S/2,1010);
+  return new Promise(r=>cv.toBlob(r,"image/png"));
+}
+$("guessBtn").addEventListener("click",async()=>{
+  if(curQian==null)return;
+  const q=QIAN[curQian],b=$("guessBtn"),t=b.textContent;b.disabled=true;b.textContent="產生中…";
+  try{
+    const qb=await drawGuess(q), ab=await drawPage(["qian"],q,1,1);
+    PV.forEach(p=>URL.revokeObjectURL(p.url));
+    PV=[{blob:qb,url:URL.createObjectURL(qb),fn:`紅樓靈籤_猜猜我是誰_${qLabel(curQian)}_1題目.png`,label:"題目：猜猜我是誰"},
+        {blob:ab,url:URL.createObjectURL(ab),fn:`紅樓靈籤_猜猜我是誰_${qLabel(curQian)}_2謎底.png`,label:"謎底："+q.n}];
+    $("pvsTitle").textContent="猜猜我是誰：題目＋謎底";
+    $("pvsList").innerHTML=PV.map((p,k)=>`<figure><img src="${p.url}" alt="${p.label}"><figcaption><span>${k+1}/2　${p.label}</span><button data-k="${k}">下載</button></figcaption></figure>`).join("");
+    $("pvsAll").hidden=false;$("pvs").hidden=false;$("pvs").scrollTop=0;
+  }finally{b.disabled=false;b.textContent=t;}
+});
+
+/* ===== MBTI 分類頁 ===== */
+const MBT={
+ NT:["理性型（NT）","重邏輯與策略，追求能力與遠見",[["INTJ","冷靜謀略者","看得遠、想得深，決定了就不回頭。"],["INTP","好奇思辨者","愛追問道理，活在自己的思想世界。"],["ENTJ","開創統帥","有大局觀，喜歡規劃、帶領、改革。"],["ENTP","機智辯才","點子多、愛辯論，喜歡挑戰成規。"]]],
+ NF:["理想型（NF）","重意義與真情，追求理想與認同",[["INFJ","深思洞察者","安靜而有遠見，默默替人設想未來。"],["INFP","理想詩人","內心豐富敏感，重真情、厭虛偽。"],["ENFJ","溫暖引領者","善解人意、人緣好，能凝聚眾人。"],["ENFP","靈感火花","熱情好奇、想像力豐富，厭惡束縛。"]]],
+ SJ:["守護型（SJ）","重責任與秩序，追求穩定與歸屬",[["ISTJ","守規務實者","踏實守禮、說到做到，重經驗與規矩。"],["ISFJ","溫厚照顧者","細心體貼，默默照顧身邊的人。"],["ESTJ","果斷管理者","講效率、重紀律，擅長掌控局面。"],["ESFJ","熱心凝聚者","重人情和諧，樂於照顧、張羅眾人。"]]],
+ SP:["技藝型（SP）","重當下與行動，追求自由與體驗",[["ISTP","冷靜實作者","少說多做，行事冷硬直接。"],["ISFP","溫柔感受者","安靜敏感，順著心意與美感生活。"],["ESTP","衝勁行動者","敢衝敢做、追求刺激，不太想後果。"],["ESFP","熱情享樂者","活在當下、愛熱鬧，情感外放。"]]]
+};
+function altTypeOf(q){const t=(MXA[q.n]||"")+" "+q.m[1];const m=/([EI][SN][TF][JP])/.exec(t.replace(q.m[0],""));return m?m[1]:null;}
+const MB_BY={};QIAN.forEach((q,i)=>{if(!q.m)return;(MB_BY[q.m[0]]=MB_BY[q.m[0]]||[]).push({i,alt:false});const a=altTypeOf(q);if(a&&a!==q.m[0])(MB_BY[a]=MB_BY[a]||[]).push({i,alt:true});});
+const MBF={EI:null,SN:null,TF:null,JP:null};
+$("mbLegend").innerHTML=[["E","外向"],["I","內向"],["S","實感"],["N","直覺"],["T","思考"],["F","情感"],["J","判斷"],["P","感知"]].map(([k,v])=>`<span><b>${k}</b>${MXL[k].split("：")[0]}：${MXL[k].split("：")[1]}</span>`).join("");
+$("mbFilter").innerHTML=["EI","SN","TF","JP"].map(d=>`<div class="mb-seg" data-d="${d}"><button data-v="" aria-pressed="true">全</button><button data-v="${d[0]}" aria-pressed="false">${d[0]}</button><button data-v="${d[1]}" aria-pressed="false">${d[1]}</button></div>`).join("");
+function renderMB(){
+  const ok=code=>["EI","SN","TF","JP"].every((d,k)=>!MBF[d]||code[k]===MBF[d]);
+  let types=0,people=new Set();
+  $("mbGroups").innerHTML=Object.values(MBT).map(([t,sub,list])=>{
+    const cards=list.filter(([c])=>ok(c)).map(([c,nick,desc])=>{
+      const ps=(MB_BY[c]||[]).slice().sort((a,b)=>a.alt-b.alt);
+      types++;ps.filter(p=>!p.alt).forEach(p=>people.add(p.i));
+      const main=ps.filter(p=>!p.alt).length;
+      return `<article class="mb-card${ps.length?"":" empty"}"><header><span class="code">${c}</span><span class="nick">${nick}</span><span class="n">${main} 人${ps.length>main?`＋另說 ${ps.length-main}`:""}</span></header><p>${desc}</p><div class="chips">${ps.length?ps.map(p=>{const q=QIAN[p.i];return `<button class="chip${q.jc?" jc":(q.jt?" fc":"")}${p.alt?" alt":""}" data-i="${p.i}">${q.n}${p.alt?"<small>另說</small>":""}</button>`;}).join(""):'<span class="nm">書中暫無明顯對應的人物，可請學生討論</span>'}</div></article>`;
+    }).join("");
+    return cards?`<section class="mb-grp"><h3>${t}<span>${sub}</span></h3><div class="mb-cards">${cards}</div></section>`:"";
+  }).join("");
+  $("mbCount").textContent=`顯示 ${types} 種類型、${people.size} 位人物`;
+}
+$("mbFilter").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const seg=b.parentElement;MBF[seg.dataset.d]=b.dataset.v||null;seg.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderMB();});
+$("mbGroups").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b||busy)return;setTab("qian");show(+b.dataset.i);});
+renderMB();
+/* ===== 新增：回目、經典對話說明 ===== */
+Object.assign(HUI,{"一":"甄士隱夢幻識通靈　賈雨村風塵懷閨秀","四":"薄命女偏逢薄命郎　葫蘆僧亂判葫蘆案","十二":"王熙鳳毒設相思局　賈天祥正照風月鑑","二十五":"魘魔法姊弟逢五鬼　紅樓夢通靈遇雙真","三十五":"白玉釧親嘗蓮葉羹　黃金鶯巧結梅花絡","五十二":"俏平兒情掩蝦鬚鐲　勇晴雯病補雀金裘","六十三":"壽怡紅群芳開夜宴　死金丹獨豔理親喪","六十四":"幽淑女悲題五美吟　浪蕩子情遺九龍珮","六十六":"情小妹恥情歸地府　冷二郎一冷入空門","六十七":"見土儀顰卿思故里　聞祕事鳳姐訊家童","六十九":"弄小巧用借劍殺人　覺大限吞生金自逝"});
+Object.assign(QSC,{
+"甄士隱":["甄士隱聽完跛足道人的〈好了歌〉後問的話。","家道敗落、投靠岳丈又受冷待的甄士隱，一日拄著拐杖到街上散心，遇見一個瘋癲落拓的跛足道人，口中唸著「世人都曉神仙好」的〈好了歌〉，便上前問他。","士隱只聽出「好」「了」二字，道人便解說：「好便是了，了便是好；若不了，便不好，若要好，須是了。」士隱本有宿慧，一聞此言，心中早已徹悟，於是作〈好了歌注〉。這段是全書主旨的第一次揭示：功名、金銀、妻妾、兒孫，到頭來都是一場空。"],
+"賈雨村":["賈雨村聽門子勸他順水推舟時，故作正經的回答。","雨村上任應天府知府，接手薛蟠打死馮淵一案，正要發籤拿人，門子使眼色攔下，拿出「護官符」說明四大家族的厲害，並建議他做個人情了結此案。雨村先說出這番冠冕堂皇的話。","話說得義正辭嚴，行動卻完全相反：他隨即徇情枉法、胡亂判了此案，還急忙寫信向賈政、王子騰邀功。事後又怕門子洩漏自己的貧賤舊事，找個錯處把門子遠遠充發。這段言行落差，是道德推脫最鮮明的示範，也是回目「葫蘆僧亂判葫蘆案」的反諷所在。"],
+"劉姥姥":["劉姥姥在賈母宴席上，照鴛鴦事先教的說出的笑話。","賈母帶劉姥姥遊大觀園，在秋爽齋擺宴。鳳姐和鴛鴦商議拿她取樂，事先教她說話，又給她一雙沉甸甸的象牙鑲金筷子。開席時，劉姥姥站起身，高聲說出這句，說完卻鼓著腮不語，眾人先是一愣，隨即笑得前仰後合。","劉姥姥明知自己被拿來取樂，仍配合演出，事後還對鴛鴦說，不過是哄著老太太開個心，大家取個笑兒。她的「自我貶損」其實是一種生存智慧：用笑聲換取好感，為家人爭取實際的幫助。在滿園富貴的映襯下，這一幕也暗含階級落差的辛酸。"],
+"尤三姐":["尤三姐死後託夢給姐姐尤二姐時說的。","尤二姐被鳳姐接進大觀園後，受盡秋桐辱罵、鳳姐暗算，病中夢見妹妹尤三姐手捧鴛鴦劍前來，勸她拿劍斬了那妒婦，一同回警幻案下聽候發落，說出此言。二姐卻說自己一生品行既虧，今日之報原是應當，不願再生殺戮。","三姐一語道破鳳姐「外作賢良，內藏奸狡」的真面目，也點出二姐的致命傷：心痴意軟。姊妹二人正是兩種性格，一剛一柔，卻同樣被捲入他人的誤解與算計之中。"],
+"麝月":["麝月獨自看屋，寶玉問她為何不去玩時的回答。","年節時，襲人病了，晴雯等丫鬟都出去玩牌取樂，只有麝月一人在外間燈下抹骨牌。寶玉問她怎麼不同他們玩去，她先推說沒有錢，再說出這番話。寶玉聽了，覺得她「公然又是一個襲人」，便替她篦頭。","麝月想到的不是自己，而是屋裡的燈火安全、生病的襲人、勞累了一天的老媽媽和小丫頭——這份周全與體貼，讓寶玉覺得她又是一個襲人。她不爭不搶的本分，也預示她將是群芳散盡後，仍陪在寶玉身邊的人。"]
+});
+/* ===== 關鍵物件：[物名, 出處, 情節, 象徵, 原文(可省)] ===== */
+const OBJ={
+"林黛玉":["舊手帕（題帕三絕）","第三十四回","寶玉挨打後，派晴雯送兩條半新不舊的家常手帕給黛玉。黛玉體會出其中深意，又喜又悲，便在帕上題了三首絕句，首句是「眼空蓄淚淚空垂」。","舊帕是貼身之物，送舊不送新，代表的是「心」而不是「禮」。黛玉把眼淚寫進定情之物，呼應「還淚」的前緣；臨終焚稿斷痴情時，她燒掉的也有這方詩帕。"],
+"薛寶釵":["冷香丸","第七回","寶釵從胎裡帶來一股熱毒，一個禿頭和尚給了「海上方」：春天的白牡丹、夏天的白荷花、秋天的白芙蓉、冬天的白梅花花蕊各十二兩，再用雨水、白露、霜降、小雪四個節氣的雨、露、霜、雪調和，發病時吃一丸。","「熱毒」可解讀為天生的情感與慾望，「冷香」則是理性與禮教的節制。四季白花與四時之水，象徵她一年四季都在壓抑、調和自己，外冷而內熱。"],
+"賈元春":["端午節禮","第二十八回","元春從宮中賞下端午節禮，寶玉和寶釵的一樣，都有上等宮扇、紅麝香珠等物；黛玉則和迎春、探春、惜春相同，只有扇子和數珠兒。","節禮的差別透露元春的心意：她屬意寶釵作為寶玉的配偶。寶釵因此羞籠紅麝串，黛玉也心生酸意，「金玉良緣」從此有了宮中的背書。"],
+"賈探春":["風箏","第七十回","眾人放風箏，探春放的是一隻鳳凰，恰巧又飄來一隻鳳凰和一個門扇大的「喜」字，三者絞在一起，線都斷了，一齊飄走。她在第二十二回的燈謎也是風箏：「游絲一斷渾無力，莫向東風怨別離」。","斷線的風箏象徵遠嫁：飛得高、飛得遠，卻再也回不了家。判詞的畫面「兩人放風箏」，正是同一個意象。"],
+"史湘雲":["金麒麟","第三十一回","寶玉在清虛觀得了一個金麒麟，因聽說湘雲也有一個，便藏起來要給她；後來遺落在大觀園，被湘雲的丫鬟翠縷拾到。湘雲原本佩著的較小，兩個一大一小，恰成一對。","回目「因麒麟伏白首雙星」暗示湘雲的姻緣與金麒麟有關，引發紅學家許多推測，也讓黛玉對「金」字格外敏感。"],
+"妙玉":["綠玉斗","第四十一回","妙玉請寶釵、黛玉喝體己茶，給兩人用的都是珍奇古玩；給寶玉的，卻是她自己日常吃茶用的綠玉斗。劉姥姥用過的成窯杯，她嫌髒不要了。","以自己的茶具待寶玉，是極親密的舉動，透露她對寶玉的特殊情意；與嫌棄劉姥姥的態度對照，更顯出她「欲潔何曾潔」的矛盾。"],
+"賈迎春":["攢珠累絲金鳳","第七十三回","迎春的乳母偷了她的攢珠累絲金鳳去作賭本，迎春不追究，只讀她的《太上感應篇》。","鳳是尊貴的象徵，連自己的「鳳」都守不住，暗示她也守不住自己的命運。回目稱她「懦小姐不問累金鳳」。"],
+"賈惜春":["大觀園圖","第四十二回","賈母要惜春把大觀園畫下來，寶釵替她開出長長的畫具清單，詩社也讓她告假專心作畫。","畫是想把繁華留住的努力，但這幅圖畫了很久仍未完成。當大觀園走向抄檢與離散，惜春最終放下畫筆，遁入空門。"],
+"王熙鳳":["對牌","第十三回","賈珍請鳳姐協理寧國府，把寧府的對牌交給她：領取銀錢物品都要憑對牌。鳳姐從此每日點卯、分派職責，把喪事辦得井井有條。","對牌是權力的憑證。鳳姐接過對牌，也接過了她最得意、也最危險的角色：掌權者。"],
+"賈巧姐":["柚子","第四十一回","巧姐（當時稱大姐兒）抱著柚子玩，看見板兒手中的佛手便要，丫鬟哄她，拿柚子與板兒換了佛手。","脂批認為「柚子」即香團之屬，諧音「有緣」；「佛手」則指引迷津。兩個孩子交換的小物，預示劉姥姥日後救巧姐脫離苦海。"],
+"李紈":["老梅花名籤","第六十三回","占花名時，李紈抽中一枝老梅，題著「霜曉寒姿」，詩句是「竹籬茅舍自甘心」。她笑說：「真有趣，你們擲去罷。我只自吃一杯，不問你們的廢與興。」","老梅耐寒，在清冷中自開自落，正像守寡的李紈：甘於平淡，不問世事興廢。"],
+"賈寶玉":["通靈寶玉","第三回","寶玉銜玉而生。黛玉初進賈府，寶玉聽說她沒有玉，便狠命摔玉，說：「什麼罕物，連人之高低不擇，還說『通靈』不『通靈』呢！」","摔玉是寶玉對世俗貴重與「金玉」之說的反抗；但玉是他的命根子，玉失則人迷，說明他終究擺脫不了這塊玉的牽絆。"],
+"賈母":["軟煙羅","第四十回","賈母見瀟湘館的窗紗舊了，說起庫裡有一種「軟煙羅」，有雨過天晴、秋香色、松綠、銀紅四種顏色，糊在窗上遠看像煙霧一般，吩咐拿銀紅的替黛玉糊窗。","賈母對器物的講究，展現她見多識廣的品味，也是賈府昔日富貴的縮影；親自替黛玉挑選窗紗，更流露對外孫女的疼愛。"],
+"賈政":["板子","第三十三回","賈政得知寶玉結交琪官、又聽賈環誣告，命小廝拿大棍、板子來，嫌小廝打得輕，便奪過板子，咬著牙狠命打了三四十下。","板子是父權與家法的具象。賈政想用疼痛「矯正」兒子，卻讓寶玉更加疏遠仕途經濟，也讓祖孫三代的矛盾浮上檯面。"],
+"賈赦":["石呆子的古扇","第四十八回","賈赦看上石呆子收藏的二十把古扇，石呆子寧死不賣。賈雨村便誣他拖欠官銀，抄沒了扇子送給賈赦。賈璉說了一句為這點小事弄得人坑家敗業，也不算什麼能為，竟被賈赦打了一頓。","扇子只是玩物，卻以一個人的家破人亡為代價，象徵權貴的貪婪與官官相護。"],
+"賈璉":["九龍珮","第六十四回","賈璉解下隨身的漢玉九龍珮，私下贈給尤二姐，作為定情之物。","貼身玉珮隨手送出，象徵他情感的輕率：他給得起信物，卻給不起承諾與保護。"],
+"賈珍":["檣木棺材","第十三回","賈珍為秦可卿辦喪事，看了幾副杉木板都不中意。薛蟠說他店裡有一副檣木，原是給義忠親王老千歲預備的，後來親王壞了事沒用上。賈珍便買下，連賈政都勸說此物恐非常人可享。","用親王規格的棺木葬兒媳，既是奢華僭越，也透露他對秦可卿不合常理的深情；「義忠親王壞了事」更暗示政治風險，預伏賈府日後之禍。"],
+"賈環":["蠟燈","第二十五回","賈環在王夫人房中抄經，看見寶玉與彩霞說笑，心中嫉恨，故意裝作失手，把一盞油汪汪的蠟燈推向寶玉的臉，燙起一溜燎泡。","燈本是用來照明的，在他手中卻成了傷人的工具，象徵嫉妒如何把心中的光變成火。"],
+"賈蘭":["小弓","第二十六回","寶玉在園中散步，忽見賈蘭拿著一張小弓追著兩隻小鹿跑，說是閒著沒事，演習演習騎射。","文武兼修的勤勉。在一群不長進的子弟中，他是少數為將來做準備的人。"],
+"賈瑞":["風月寶鑑","第十二回","跛足道人給病中的賈瑞一面兩面皆可照人的鏡子，囑咐只照背面。背面是一個骷髏，正面卻是鳳姐招手，賈瑞偏照正面，終於喪命。","正面是慾望，背面是真相。這面鏡子也是全書的隱喻：第一回提到本書曾題名《風月寶鑑》。"],
+"趙姨娘":["魘魔紙人","第二十五回","趙姨娘拿出私房銀子和欠契，買通馬道婆，剪了兩個紙人，寫上寶玉和鳳姐的年庚八字，施行魘魔法。寶玉和鳳姐隨即發瘋，幾乎喪命。","紙人象徵她長年積壓的怨恨：無力正面對抗，只能暗中詛咒，也顯示她在府中處境之卑微與扭曲。"],
+"王夫人":["繡春囊","第七十四回","傻大姐在園中山石背後撿到一個繡著春宮的香囊，被邢夫人拿到，封好轉交王夫人。王夫人又驚又怒，在王善保家的慫恿下，下令連夜抄檢大觀園。","一個小小香囊，引發大觀園的崩解：晴雯、司棋、入畫等人相繼被逐。它象徵大觀園這座「女兒國」的純淨神話被打破，外面世界的汙濁已經滲入。"],
+"薛姨媽":["宮花","第七回","薛姨媽拿出宮裡做的新鮮樣法堆紗花十二枝，託周瑞家的分送給賈府的姑娘們和鳳姐。","宮花本是薛家的人情往來，卻因送花的先後觸動黛玉的敏感。一盒小小的花，照見人情世故的細膩與寄人籬下的心酸。"],
+"薛蟠":["虎丘泥人","第六十七回","薛蟠從江南回來，帶了兩箱土儀給母親和妹妹，其中有在虎丘山上泥捏的薛蟠小像，與他本人毫無差別。寶釵分送給園中姐妹，黛玉看了家鄉之物，反而觸景傷情。","這是呆霸王難得溫柔的一面：他記得替妹妹帶東西。泥人小像逗得寶釵一笑，也說明他並非全無可取之處。"],
+"薛寶琴":["鳧靨裘","第四十九回","賈母一見寶琴就喜歡，把一件用野鴨子頭上的毛做成的斗篷「鳧靨裘」送給她。","這是賈母偏愛的標記。寶琴披著它立在雪中、身後丫鬟抱著紅梅，成了眾人眼中比畫還好看的一幕。"],
+"襲人":["茜香羅汗巾","第二十八回","蔣玉菡（琪官）把北靜王所贈、茜香國女國王進貢的大紅汗巾子送給寶玉，寶玉把自己繫的松花綠汗巾換給他——那條原是襲人的。當夜寶玉又把大紅汗巾繫在熟睡的襲人腰上。","汗巾是貼身之物，一來一往，暗示襲人最後將嫁給蔣玉菡，應了判詞「堪羨優伶有福」。"],
+"晴雯":["指甲","第七十七回","寶玉探望病危的晴雯，晴雯用牙咬下左手兩根蔥管一般的指甲交給寶玉，又把貼身穿著的舊紅綾襖脫下，與寶玉互換。","指甲是身體的一部分，送給寶玉，是她用最決絕的方式留下自己；也是對「狐狸精」誣名的無聲反抗：既然擔了虛名，不如真心相贈。"],
+"小紅":["手帕","第二十四回","小紅在園中遺失一方手帕，被賈芸拾到。後來賈芸藉機把自己的手帕換過去，透過小丫頭墜兒傳遞，兩人因此結下情緣。","回目「痴女兒遺帕惹相思」：一方小手帕成了兩個身分不高的年輕人互通心意的橋樑，也是小紅主動爭取自己人生的開始。"],
+"紫鵑":["鸚哥","第三十五回","瀟湘館廊上的鸚哥見黛玉回來，便長嘆一聲，學黛玉的口氣念出「儂今葬花人笑痴，他年葬儂知是誰」。紫鵑的原名也叫「鸚哥」。","鸚哥學舌，把黛玉心底的悲音說了出來。紫鵑原名鸚哥，也像牠一樣最懂黛玉的心事，替主子說出說不出口的話。"],
+"鶯兒":["梅花絡","第三十五回","寶玉請鶯兒打絡子，寶釵建議用金線配黑珠線，打個絡子把通靈寶玉絡上。回目稱「黃金鶯巧結梅花絡」。","鶯兒親手把「玉」絡起來，彷彿替寶釵把「金」與「玉」結在一起，是「金玉良緣」又一次溫柔的暗示。"],
+"平兒":["蝦鬚鐲","第五十二回","平兒的一隻蝦鬚鐲丟了，查出是怡紅院的小丫頭墜兒偷的。平兒悄悄告訴麝月，要她們私下處理，別讓寶玉沒臉，也別讓正病著的晴雯知道了生氣。結果晴雯還是知道了，氣得把墜兒攆了出去。","平兒在意的不是一隻鐲子，而是人的顏面與情緒；回目稱「俏平兒情掩蝦鬚鐲」，一個「掩」字寫盡她的體貼周全。"],
+"鴛鴦":["鉸下的頭髮","第四十六回","鴛鴦在賈母面前發誓終身不嫁，一面說，一面從袖中拿出剪子，打開頭髮就鉸，眾人連忙拉住，已鉸下半綹來了。","古代女子以斷髮明志，頭髮代表身體與未來。鴛鴦以此表明寧可出家也不做妾，是丫鬟對權勢最激烈的抵抗。"],
+"金釧":["金簪子","第三十回","金釧與寶玉說笑時說「金簪子掉在井裡頭，有你的只是有你的」。","一句俗語竟一語成讖：不久之後她便投井。簪子落井的意象，彷彿預告了她的結局。"],
+"司棋":["同心如意","第七十四回","抄檢大觀園時，從司棋的箱中搜出一雙男子的錦帶襪、一雙緞鞋，還有一個小包袱，裡面是一個同心如意和一個字帖兒，是表弟潘又安所送。","同心如意是情人互許終身的信物，卻在抄檢中成了定罪的證據，象徵大觀園不容私情的冷酷。"],
+"入畫":["金銀錁子","第七十四回","抄檢時從入畫的箱中搜出一大包金銀錁子，還有一副玉帶板子和一包男人的靴襪等物，是她哥哥得的賞賜，託人私下帶進來保管。","財物本身並不髒，但「私相傳遞」犯了規矩。這包錁子讓惜春決心與寧府切割，入畫成了無辜的犧牲品。"],
+"香菱":["石榴裙","第六十二回","香菱與小丫頭們鬥草，跌進水窪，弄髒了寶琴送的石榴紅綾新裙。寶玉讓襲人拿一條一模一樣的來給她換，香菱紅著臉叮囑寶玉別告訴她哥哥（薛蟠）。回目稱「呆香菱情解石榴裙」。","石榴多子，象徵婚姻與生育；裙子被汙、又被寶玉細心替換，暗示香菱純真卻易受摧折的命運，也流露寶玉對女兒們的體貼。"],
+"麝月":["荼蘼花名籤","第六十三回","寶玉生日夜宴行占花名，麝月抽中荼蘼花，題著「韶華勝極」，詩句「開到荼蘼花事了」，注云在席各飲三杯送春。寶玉看了，皺著眉把籤藏起來，說咱們且喝酒。","荼蘼是春天最後開的花，開過便是春盡。題字說「韶華勝極」，詩句卻是「花事了」：最盛之時正是將盡之時，暗示麝月會陪寶玉走到群芳散盡的最後。"],
+"甄士隱":["跛足道人的褡褳","第一回","士隱聽完〈好了歌〉、自作〈好了歌注〉後，把道人肩上的褡褳搶過來背上，竟不回家，同著瘋道人飄飄而去。","褡褳是行腳者的行囊。搶來背上，象徵他當下拋開塵世的身分，決定走上修行之路。"],
+"賈雨村":["護官符","第四回","門子從順袋中取出一張抄寫的「護官符」，上面是本省最有權有勢的四大家族的俗諺口碑。雨村看了，便知薛家惹不得，決定徇情了結馮淵一案。","護官符象徵官場的潛規則：為官者不先保百姓，而先保自己不得罪權貴。它也是全書第一次完整介紹四大家族彼此連絡有親、一損皆損、一榮皆榮的關係。",["賈不假，白玉為堂金作馬。","阿房宮，三百里，住不下金陵一個史。","東海缺少白玉床，龍王來請金陵王。","豐年好大雪，珍珠如土金如鐵。"]],
+"劉姥姥":["佛手","第四十一回","巧姐（大姐兒）抱著一個大柚子玩，看見板兒手中的佛手便要。丫鬟哄她，拿柚子換了板兒的佛手；板兒見柚子又香又圓，也就不要佛手了。","脂批點出這裡的伏線：柚子諧音「有緣」，佛手指引迷津。兩個孩子交換的小物，預示劉姥姥日後與巧姐的緣分，以及她將引領巧姐走出困境。"],
+"尤二姐":["九龍珮","第六十四回","賈璉對尤二姐有意，趁旁人不在，把自己身上的漢玉九龍珮解下，拴在手絹上扔給她。二姐不拿也不理，只裝沒看見；賈璉回頭一看，珮已不見，知道她收下了。","九龍珮是貴重的貼身之物，也是私下定情的信物。一個不聲張的收下，讓二姐從此踏上沒有名分的婚姻；它象徵的不是承諾，而是一段見不得光的關係。"],
+"尤三姐":["鴛鴦劍","第六十六回","柳湘蓮以家傳的鴛鴦劍作為與尤三姐的定禮。劍鞘裡是兩把合體的劍，一把鏨「鴛」字，一把鏨「鴦」字，冷颼颼、明亮亮，如兩痕秋水。後來柳湘蓮反悔退婚，三姐還劍時以劍明志。","劍是信物，也是剛烈的象徵。定情之物最後成了斷情之器，雙劍分離，一如兩人的姻緣。"],
+"女媧":["五色石","第一回","女媧在大荒山無稽崖煉成三萬六千五百零一塊五色石用以補天，唯獨一塊未用，棄在青埂峰下。","脂批指出「青埂」諧音「情根」：被棄之石落在情根之下，暗示這塊石頭與「情」的不解之緣。"],
+"石頭":["通靈寶玉","第八回","玉大如雀卵，燦若明霞，瑩潤如酥，正面鐫「通靈寶玉」與「莫失莫忘，仙壽恆昌」，背面鐫「一除邪祟，二療冤疾，三知禍福」。","玉是寶玉的命根子，也與寶釵金鎖上的「不離不棄，芳齡永繼」成對，牽動「金玉良緣」與「木石前盟」的衝突。"],
+"絳珠仙草":["眼淚","第一回","絳珠仙草立誓以一生的眼淚償還神瑛侍者的甘露之恩。下凡為林黛玉後，她果然常常流淚。","眼淚是她與寶玉之間最深的聯繫，也是「還淚」神話的具體化：淚還盡了，緣分也就盡了。"],
+"神瑛侍者":["甘露","第一回","神瑛侍者每日以甘露灌溉絳珠仙草，使它久延歲月、修成女體。","甘露是天上的恩澤，象徵不求回報的愛與照顧。它與絳珠的眼淚形成對照：一是水的給予，一是水的償還。"],
+"一僧一道":["風月寶鑑","第十二回","跛足道人把一面正反皆可照人的鏡子交給賈瑞，鏡把上鏨著「風月寶鑑」四字，囑咐他只能照背面，千萬不可照正面。","正面是美色，背面是骷髏，象徵慾望的虛幻與真相。第一回也提到本書曾題名《風月寶鑑》，作者正希望讀者「照背面」，看見繁華背後的空幻。"],
+"警幻仙姑":["金陵十二釵冊籍","第五回","警幻引寶玉到太虛幻境薄命司，櫥中有「金陵十二釵正冊」「副冊」「又副冊」，每頁一幅畫、幾句詩，寫盡眾女子的命運。寶玉看了不解，警幻恐洩天機，便掩了冊子。","冊籍象徵命運早已寫定。本站每位金釵的判詞都出自這裡——它是整部《紅樓夢》的預告，也是解讀人物的鑰匙。"]
+};
+/* ===== 占花名（第六十三回） ===== */
+const HUA=[
+{f:"牡丹",c:"#C2185B",t:"艷冠群芳",v:"任是無情也動人",src:"唐・羅隱〈牡丹花〉",full:"若教解語應傾國，任是無情也動人。",rule:"在席共賀一杯，此為群芳之冠，隨意命人，不拘詩詞雅謔，或新曲一支為賀。",who:"薛寶釵",mean:"牡丹是花中之王，呼應寶釵的端莊雍容。「無情」二字道出她理性克制、喜怒不形於色的性格，也有人讀作她日後與寶玉的婚姻徒具形式。"},
+{f:"杏花",c:"#E57373",t:"瑤池仙品",v:"日邊紅杏倚雲栽",src:"唐・高蟾〈下第後上永崇高侍郎〉",full:"天上碧桃和露種，日邊紅杏倚雲栽。",rule:"得此籤者，必得貴婿，大家恭賀一杯，共同飲一杯。",who:"賈探春",mean:"「日邊」指帝王身邊。眾人笑說：我們家已有了個王妃，難道你也是王妃不成？暗示探春將遠嫁為王妃。探春紅了臉，把籤扔下不肯喝。"},
+{f:"老梅",c:"#6D4C41",t:"霜曉寒姿",v:"竹籬茅舍自甘心",src:"宋・王淇〈梅〉",full:"不受塵埃半點侵，竹籬茅舍自甘心。",rule:"自飲一杯，下家擲骰。",who:"李紈",mean:"老梅耐寒，在清冷中自開自落，正是守寡的李紈：甘於平淡、不問世事。她笑說：「我只自吃一杯，不問你們的廢與興。」"},
+{f:"海棠",c:"#F06292",t:"香夢沉酣",v:"只恐夜深花睡去",src:"宋・蘇軾〈海棠〉",full:"只恐夜深花睡去，故燒高燭照紅妝。",rule:"既云「香夢沉酣」，掣此籤者不便飲酒，只令上下二家各飲一杯。",who:"史湘雲",mean:"黛玉笑說把「夜深」二字改成「石涼」，取笑湘雲白天醉眠在芍藥叢中的石凳上。「花睡去」寫她的嬌憨，也暗示好景易逝。"},
+{f:"荼蘼",c:"#9E9D24",t:"韶華勝極",v:"開到荼蘼花事了",src:"宋・王淇〈春暮遊小園〉",full:"開到荼蘼花事了，絲絲天棘出莓牆。",rule:"在席各飲三杯送春。",who:"麝月",mean:"荼蘼是春天最後開的花，開過便是春盡。寶玉看了皺眉，把籤藏起來。最盛之時正是將盡之時，暗示麝月會陪寶玉走到群芳散盡的最後。"},
+{f:"並蒂花",c:"#EC407A",t:"聯春繞瑞",v:"連理枝頭花正開",src:"宋・朱淑真〈落花〉",full:"連理枝頭花正開，妒花風雨便相催。",rule:"共賀掣者三杯，大家陪飲一杯。",who:"香菱",mean:"詩的下一句是「妒花風雨便相催」：香菱正值好年華，卻將遭夏金桂的妒忌摧殘。籤面的吉祥，與原詩的悲涼形成反差。"},
+{f:"芙蓉",c:"#D81B60",t:"風露清愁",v:"莫怨東風當自嗟",src:"宋・歐陽修〈明妃曲・再和王介甫〉",full:"紅顏勝人多薄命，莫怨東風當自嗟。",rule:"自飲一杯，牡丹陪飲一杯。",who:"林黛玉",mean:"原詩詠王昭君，「紅顏勝人多薄命」正是黛玉的寫照。眾人笑說：除了她，別人不配作芙蓉。黛玉也自笑了。"},
+{f:"桃花",c:"#FF7043",t:"武陵別景",v:"桃紅又是一年春",src:"宋・謝枋得〈慶全庵桃花〉",full:"尋得桃源好避秦，桃紅又是一年春。",rule:"杏花陪一盞，坐中同庚者陪一盞，同辰者陪一盞，同姓者陪一盞。",who:"襲人",mean:"「又是一年春」暗示襲人在寶玉出家後另有歸宿，改嫁蔣玉菡。桃花也與她的姓「花」相應。"}
+];
+Object.assign(QP,{"劉姥姥":[2,0,0,0,-2,-1],"麝月":[0,0,1,0,-1,-1],"甄士隱":[-1,-1,0,-1,0,2]});
+
+/* ===== 占花名頁 ===== */
+function huaHTML(h){const i=IDX[h.who];return `<div class="hua-flower">${h.f}</div><div class="hua-t">${h.t}</div><div class="hua-v">「${h.v}」</div><p class="hua-src">${h.src}</p><dl><dt>酒令</dt><dd>${h.rule}</dd><dt>原詩</dt><dd>${h.full}</dd><dt>抽中者</dt><dd>${i!=null?c(h.who):h.who}</dd><dt>寓意</dt><dd>${h.mean}</dd></dl>${srcHTML("第六十三回")}`;}
+function showHua(k){const h=HUA[k],el=$("huaCard");el.style.setProperty("--hc",h.c);el.innerHTML=huaHTML(h);el.hidden=false;el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});}
+$("huaList").innerHTML=HUA.map((h,k)=>`<button class="hua-item" style="--hc:${h.c}" data-k="${k}"><b>${h.f}・${h.t}</b><span>${h.who}</span></button>`).join("");
+$("huaList").addEventListener("click",e=>{const b=e.target.closest(".hua-item");if(b)showHua(+b.dataset.k);});
+let lastHua=-1;
+$("huaDraw").onclick=()=>{let k;do{k=Math.floor(Math.random()*HUA.length);}while(k===lastHua&&HUA.length>1);lastHua=k;showHua(k);};
+$("huaCard").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){setTab("qian");show(+b.dataset.i);}});
+
+
+
+
+function kitWrapE(){const ex=$("explain");if(ex.querySelector(":scope > .kit-e"))return;const p=document.createElement("p");p.className="kit-e";
+  while(ex.firstChild&&!(ex.firstChild.nodeType===1&&ex.firstChild.tagName==="DIV"))p.appendChild(ex.firstChild);ex.prepend(p);}
+(function(){const pw=document.createElement("div");pw.className="kit-poemwrap";$("poem").before(pw);pw.appendChild($("poem"));})();
+
+function kitBlocks(oracleName){const ex=$("explain"),B=[{el:document.querySelector(".kit-poemwrap"),name:"籤詩"},{el:ex.querySelector(":scope > .kit-e"),name:"解曰"},{el:ex.querySelector(":scope > .remedy"),name:"化解之道"},{el:ex.querySelector(":scope > .oracle"),name:oracleName},{el:ex.querySelector(":scope > .quote"),name:"原典名句"}];
+  ex.querySelectorAll(".modern").forEach(m=>B.push({el:m,name:((m.querySelector(".modern-h")||{}).textContent||"補充").trim()}));
+  ex.querySelectorAll(".essay-k").forEach(m=>B.push({el:m,name:((m.querySelector(".tag")||{}).textContent||"作文錦囊").trim()}));
+  return B.filter(b=>b.el);}
+const kH3=el=>{const h=el.querySelector("h3");if(!h)return "";const c=h.cloneNode(true);c.querySelectorAll(".who,small").forEach(n=>n.remove());return c.textContent.trim();};
+
+/* ===== 新分頁：回目情節、相關知識 ===== */
+document.querySelector(".tabs").insertAdjacentHTML("beforeend",'<button role="tab" id="tab-hui" aria-selected="false" aria-controls="page-hui">回目情節</button><button role="tab" id="tab-know" aria-selected="false" aria-controls="page-know">相關知識</button>');
+document.querySelector(".note").insertAdjacentHTML("beforebegin",'<div id="page-hui" role="tabpanel" hidden><div class="kpage" id="huiPage"></div></div><div id="page-know" role="tabpanel" hidden><div class="kpage" id="knowPage"></div></div>');
+const KXTRA=["hui","know"];
+{const _st=setTab;setTab=function(t){KXTRA.forEach(k=>{$("page-"+k).hidden=k!==t;$("tab-"+k).setAttribute("aria-selected",String(k===t));});
+  if(KXTRA.includes(t)){["qian","quiz","mbti","hua"].forEach(k=>{$("page-"+k).hidden=true;$("tab-"+k).setAttribute("aria-selected","false");});if(typeof updatePick==="function")updatePick();}
+  else _st(t);
+  if(window.KIT&&KIT.navRender)KIT.navRender();};}
+$("tab-hui").onclick=()=>setTab("hui");$("tab-know").onclick=()=>setTab("know");
+const kOpen=i=>{setTab("qian");show(i);};
+
+/* ===== 護眼、換籤、閱讀頁、截圖設定 ===== */
+window.KIT={
+  nav:{slip:"slip",count:()=>QIAN.length,cur:()=>curQian,show:i=>show(i),busy:()=>busy,visible:()=>!$("page-qian").hidden,
+    label:(i,n)=>`${qLabel(i)}・${QIAN[i].n}<br>${i+1} ／ ${n}`},
+  reading:{slip:"slip",again:"again",hide:["#page-qian > .sub","#stage","#draw"],triggers:"#draw,#tube,#redraw",backText:"‹ 回到籤筒"},
+  shot:{slip:"slip",brand:"紅樓靈籤",copy:COPY,
+    slipBlocks:()=>{const ex=$("explain"),B=[{el:document.querySelector(".kit-poemwrap"),name:"籤詩"},{el:ex.querySelector(":scope > .kit-e"),name:"解曰"}];
+      [...ex.children].forEach(c=>{if(c.matches(".kit-e,.kshot"))return;const h=c.querySelector(".oracle-h");B.push({el:c,name:c.matches(".remedy")?"化解之道":(h?h.textContent.trim():"補充")});});return B.filter(b=>b.el);},
+    slipMeta:()=>{const q=QIAN[curQian];return {brandSub:`${qLabel(curQian)}・${q.lv}`,title:q.n,sub:q.f,file:`紅樓靈籤_${q.n}`};},
+    pages:[
+      {sel:"#quiz",name:el=>el.querySelector(".pname")?"測驗結果":"測驗題目",meta:el=>{const p=el.querySelector(".pname");return {title:p?p.textContent.trim():"我是紅樓裡的誰",sub:"我是紅樓裡的誰",file:"紅樓靈籤_我是紅樓裡的誰"};}},
+      {sel:"#huaCard",name:"占花名",meta:el=>{const f=el.querySelector(".hua-flower");return {title:f?f.textContent.trim():"占花名",sub:"第六十三回・占花名",file:"紅樓靈籤_占花名"};}},
+      {sel:".mb-card",name:el=>el.querySelector("header").textContent.replace(/\s+/g," ").trim(),meta:el=>({title:el.querySelector(".code").textContent+" "+el.querySelector(".nick").textContent,sub:"MBTI 分類",file:"紅樓靈籤_MBTI"})},
+      {sel:".kcard",name:el=>kH3(el),meta:el=>({title:kH3(el),sub:el.closest("#page-hui")?"回目情節":"相關知識",file:"紅樓靈籤_"+kH3(el)})}
+    ]}
+};
+
+/* ===== 截圖（只有擁有者看得到）：區塊直接勾選，或一鍵單獨截圖 =====
+   一般模式：1:1 正方形（單一區塊一行至多 18 字，組合一行至多 24 字）
+   護眼模式：16:9 橫式教學投影片（一行至多 22 字） */
+(function(){
+  const K=window.KIT||(window.KIT={}), S=K.shot; if(!S) return;
+  const byId=id=>document.getElementById(id), root=document.documentElement;
+  const FONT='"Noto Serif TC","Songti TC","PMingLiU",serif';
+  const C={bg:"#FBF1D2",red:"#A3201C",ink:"#2B1A10",mut:"#5A4330",gold:"#B8871F"};
+
+  document.body.insertAdjacentHTML("beforeend",
+    '<div id="kpickbar" hidden role="region" aria-label="截圖選取"><span id="kpickCount">已選 0 個區塊</span><button type="button" class="go" id="kpickGo">生成圖片</button><button type="button" id="kpickEnd">✕ 取消</button></div>'+
+    '<div id="kpvs" hidden role="dialog" aria-modal="true" aria-label="截圖預覽"><div class="kpvs-top"><h3 id="kpvsTitle">截圖</h3><button type="button" class="kpvs-x" id="kpvsX">✕ 關閉</button></div>'+
+    '<p class="tip" id="kpvsTip"></p><div id="kpvsList"></div><p class="pv-msg" id="kpvMsg" aria-live="polite"></p>'+
+    '<div class="kpvs-act"><button type="button" id="kpvsAll">全部存到手機</button><button type="button" class="ghost" id="kpvsClose">✕ 關閉，回到閱讀</button></div></div>');
+
+  /* --- 替區塊加上「選取」與「📷 截圖」 --- */
+  function tagOne(el,name,kind,idx){
+    if(!el||el.closest("#kpvs,#pvs")) return;
+    el.dataset.kname=name; el.dataset.kkind=kind; if(idx!=null) el.dataset.kpage=idx;
+    if(el.querySelector(":scope > .kshot")) return;
+    el.classList.add("kblk");
+    const bar=document.createElement("div"); bar.className="kshot";
+    bar.innerHTML='<label title="勾選多個區塊，可合成一組圖片"><input type="checkbox">選取</label><button type="button" class="kcam" title="只截這一個區塊">📷 截圖</button>';
+    el.prepend(bar);
+  }
+  function retag(){
+    const slip=byId(S.slip);
+    if(slip&&slip.classList.contains("show")&&S.slipBlocks) S.slipBlocks().forEach(b=>b.el&&tagOne(b.el,b.name,"slip"));
+    (S.pages||[]).forEach((p,i)=>document.querySelectorAll(p.sel).forEach(el=>{
+      const nm=typeof p.name==="function"?p.name(el):p.name; tagOne(el,(nm||"").trim()||"內容","page",i);}));
+  }
+  let tmr=0; const later=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{retag();update();},120);};
+  new MutationObserver(later).observe(document.body,{childList:true,subtree:true});
+  S.retag=()=>{retag();update();};
+
+  const picked=()=>[...document.querySelectorAll(".kshot input:checked")].map(i=>i.closest(".kblk")).filter(Boolean);
+  function update(){
+    const n=picked().length;
+    byId("kpickbar").hidden=!(K.owner&&n);
+    byId("kpickCount").textContent=`已選 ${n} 個區塊`;
+    document.querySelectorAll(".kblk").forEach(b=>{const i=b.querySelector(":scope > .kshot input");b.classList.toggle("kpicked",!!(i&&i.checked));});
+  }
+  S.update=update;
+  S.reset=()=>{document.querySelectorAll(".kshot input:checked").forEach(i=>i.checked=false);update();};
+  document.addEventListener("change",e=>{if(e.target.closest(".kshot"))update();});
+  document.addEventListener("click",e=>{const b=e.target.closest(".kcam");if(b){e.preventDefault();make([b.closest(".kblk")]);}});
+  byId("kpickEnd").onclick=()=>S.reset();
+  byId("kpickGo").onclick=()=>{const p=picked();if(p.length)make(p);};
+
+  /* --- 區塊內容轉成可排版的項目 --- */
+  const SKIP=".kshot,.pick,.tips,details,script,style,.oracle-h,.modern-h,.box-h,.prophecy-h,.copy-note,.media-note,.r-actions,.r-bars,.r-legend,.qact,.qhead,.guess,.dl-poem,.mbx small,.essay-k > .tag,.qnav2,.kref-note";
+  const TITLE=".oracle-t,.pname,.r-name,.obj-n,.hua-flower,.psy-t,.work-t,.mbti-t,.cls-ans";
+  const SMALL=".oracle-src,.quote-src,.src,.judge-note,.judge-pic,.hua-src,.fam,.cat,.r-kicker,.r-match,.r-note,.mbx-alt,.ktag,.who,.n,.news-tie,.kmeta";
+  const CENTER=".hua-t,.hua-v,.r-pct,.r-house,.level";
+  const clean=el=>{const c=el.cloneNode(true);c.querySelectorAll(SKIP).forEach(n=>n.remove());return c.textContent.replace(/\s+/g," ").trim();};
+  function extract(el){
+    const out=[];
+    const push=(text,o)=>{text=(text||"").replace(/\s+/g," ").trim();if(text)out.push(Object.assign({t:"p",text},o||{}));};
+    const vert=node=>{const ls=[...node.children].filter(d=>!d.matches(SKIP)).map(d=>d.textContent.replace(/\s+/g,"")).filter(Boolean);if(ls.length)out.push({t:"v",lines:ls});};
+    // 段落開頭的標籤（如「台灣｜陳樹菊」「解曰」）獨立成一行小標，內文另起
+    const lead=(p,o)=>{const c=p.cloneNode(true);c.querySelectorAll(SKIP).forEach(n=>n.remove());const parts=[];
+      while(c.firstChild){const n=c.firstChild;
+        if(n.nodeType===3&&!n.textContent.trim()){n.remove();continue;}
+        if(n.nodeType===1&&n.matches(".mtag,b,strong")&&parts.length<2){parts.push(n.textContent.trim());n.remove();continue;}break;}
+      const body=c.textContent.replace(/\s+/g," ").trim();
+      if(!parts.length||!body){push(clean(p),o);return;}
+      const lt=parts.join("｜");
+      if(lt!==el.dataset.kname)push(lt,Object.assign({w:700,c:"acc",m:.92,lead:1},o&&o.c?{c:"acc"}:{}));
+      push(body,o);};
+    const walk=node=>{
+      for(const ch of node.childNodes){
+        if(ch.nodeType===3){push(ch.textContent);continue;}
+        if(ch.nodeType!==1||ch.matches(SKIP))continue;
+        if(ch.matches(".poem,.cls-poem")){vert(ch);continue;}
+        if(ch.matches(".prophecy")){[...ch.querySelectorAll("p")].forEach(p=>push(p.textContent,{align:"center",w:700}));continue;}
+        if(ch.matches(".traits")){push([...ch.querySelectorAll("span")].map(s=>s.textContent.trim()).join("・"),{align:"center",w:700});continue;}
+        if(ch.matches(TITLE)){push(clean(ch),{align:"center",w:900,m:1.12,c:"acc"});continue;}
+        if(ch.matches(SMALL)){push(clean(ch),{m:.8,c:C.mut,align:ch.matches(".oracle-src,.quote-src,.hua-src,.fam,.cat,.r-kicker,.r-match")?"center":"left"});continue;}
+        if(ch.matches(".essay-t")){push(clean(ch),{align:"center",w:700,m:.85,c:C.mut});continue;}
+        if(ch.matches(CENTER)){push(clean(ch),{align:"center",w:700});continue;}
+        if(ch.matches(".work-l")){[...ch.querySelectorAll("p")].forEach(p=>push(p.textContent,{align:"center"}));continue;}
+        if(ch.matches("blockquote,p.quote")){out.push({t:"q",text:clean(ch)});continue;}
+        if(ch.matches("dl")){let lab="";[...ch.children].forEach(d=>{if(d.matches("dt"))lab=d.textContent.trim();else if(d.matches("dd")){const c=d.cloneNode(true);const srcs=[...c.querySelectorAll(".src")].map(s=>s.textContent.replace(/\s+/g," ").trim());c.querySelectorAll(".src,"+SKIP).forEach(n=>n.remove());push(lab,{w:700,c:"acc",m:.92,lead:1});push(c.textContent,{});srcs.forEach(s=>push(s,{m:.8,c:C.mut,align:"right"}));}});continue;}
+        if(ch.matches(".mbx-row")){const l=ch.querySelector(".mbx-l"),b=ch.querySelector("b"),s=ch.querySelector("span:not(.mbx-l)");push(`${l?l.textContent:""}　${b?b.textContent:""}`,{w:700,c:"acc",m:.9});push(s?s.textContent:"");continue;}
+        if(ch.matches(".r-head,.slip-head,.cls-head,.mbx-top,header,.dir-head")){[...ch.children].forEach(c=>{if(!c.matches(SKIP))push(clean(c),{align:ch.matches(".mbx-top")?"left":"center",w:700,c:c.matches(".pname,.r-name,.nick,.code,.mbx-code,.mbti-code")?"acc":undefined,m:c.matches(".pname,.r-name")?1.15:1});});continue;}
+        if(ch.matches(".chips,.dir-grid,.krefs")){push([...ch.querySelectorAll("button")].map(b=>clean(b)).join("、"),{m:.85,c:C.mut});continue;}
+        if(ch.matches(".qopts")){[...ch.querySelectorAll("button")].forEach(b=>push(clean(b)));continue;}
+        if(ch.matches(".row-h")){const tg=ch.querySelector(".mtag"),bb=ch.querySelector("b");let t=bb?bb.textContent.trim():clean(ch);
+          if(tg&&bb&&tg.textContent.trim()!==el.dataset.kname)t=tg.textContent.trim()+"｜"+t;if(t&&t!==el.dataset.kname)push(t,{w:700,c:"acc",lead:1});continue;}
+        if(ch.matches("h2,h3,h4")){push(clean(ch),{w:900,c:"acc",align:"center",m:1.05});continue;}
+        if(ch.matches("p,li,.qpassage,.qprompt,.qfb")){lead(ch,ch.matches(".news-tie,.mbx-alt")?{m:.82,c:C.mut}:{});continue;}
+        const blockKids=[...ch.children].some(k=>/^(DIV|P|BLOCKQUOTE|UL|OL|DL|SECTION|ARTICLE|HEADER|H2|H3|H4)$/.test(k.tagName));
+        if(blockKids)walk(ch);else push(clean(ch),ch.matches("b,strong")?{w:700,c:"acc"}:{});
+      }
+    };
+    if(el.matches(".poem,.cls-poem"))vert(el);else if(el.matches(".prophecy,.traits"))walk({childNodes:[el]});else walk(el);
+    return out;
+  }
+
+  /* --- 排版與分頁 --- */
+  const NOHEAD="，。、」』！？：；）〉》…—．,.!?:;)";
+  function wrapText(x,text,maxW){const out=[];let line="";for(const c of text){if(x.measureText(line+c).width>maxW&&line){if(NOHEAD.includes(c)&&line.length>1&&!NOHEAD.includes(line.slice(-1))){out.push(line.slice(0,-1));line=line.slice(-1)+c;}else if(NOHEAD.includes(c)){line+=c;}else{out.push(line);line=c;}}else line+=c;}if(line)out.push(line);return out;}
+  function geo(slide,single){
+    if(slide) return {Wc:1920,Hc:1080,L:140,W:1640,top:250,bot:950,N:22};
+    return {Wc:1080,Hc:1080,L:110,W:860,top:single?300:285,bot:968,N:single?18:24};
+  }
+  const HEADM=.9;
+  function lines(x,sec,g,f,head,acc){
+    const out=[];
+    if(head)out.push({k:"head",text:head,fs:Math.round(f*HEADM),h:Math.round(f*HEADM*2.1)});
+    let prev=null;
+    sec.items.forEach(it=>{
+      if(it.t==="v"){const mx=Math.max(...it.lines.map(l=>[...l].length)),avail=g.bot-g.top-f*2.2;const fs=Math.round(Math.min(f*(head?1.05:1.3),avail/(mx*1.12)));out.push({k:"v",lines:it.lines,fs,h:Math.round(mx*fs*1.12+fs*.5)});prev=it;return;}
+      // 段落之間留白：小標之前、兩段內文之間
+      const body=p=>p&&p.t!=="v"&&!p.lead&&p.align!=="center"&&!p.w;
+      if(prev&&(it.lead||(body(prev)&&(body(it)||it.m))||(prev.t==="v")))out.push({k:"sp",h:Math.round(f*(it.lead?.5:.35))});
+      prev=it;
+      const m=it.m||1,fs=Math.round(f*m),w=it.w||400;x.font=`${w} ${fs}px ${FONT}`;
+      const ind=it.t==="q"?Math.round(f*.7):0;
+      wrapText(x,it.text,g.W-ind).forEach(t=>out.push({k:it.t==="q"?"q":"p",text:t,fs,w,c:it.c==="acc"?acc:(it.c||C.ink),align:it.align||"left",ind,h:Math.round(fs*1.6)}));
+    });
+    return out;
+  }
+  function paginate(x,secs,g,f,acc){
+    const multi=secs.length>1,av=g.bot-g.top,pages=[];let cur=[],used=0;
+    const gap=Math.round(f*.9);
+    const flush=()=>{if(cur.length)pages.push(cur);cur=[];used=0;};let guard=0;
+    secs.forEach(sec=>{
+      let ls=lines(x,sec,g,f,multi?sec.name:null,acc);
+      while(ls.length){
+        const gg=cur.length?gap:0;let take=0,hh=0;
+        while(take<ls.length&&hh+ls[take].h<=av-used-gg){hh+=ls[take].h;take++;}
+        if(take<=1&&cur.length&&ls.length>1){flush();continue;}
+        if(take===0)take=1;
+        if(take<ls.length&&ls[take-1].k==="head")take++;
+        if(++guard>400)break;
+        cur.push({sec,lines:ls.slice(0,take)});used+=gg+hh;ls=ls.slice(take);
+        if(ls.length){flush();ls.unshift({k:"head",text:sec.name+"（續）",fs:Math.round(f*HEADM),h:Math.round(f*HEADM*2.1)});}
+      }
+    });
+    flush();return pages;
+  }
+  async function drawPage(parts,meta,g,f,slide,pi,pn,single){
+    const cv=document.createElement("canvas");cv.width=g.Wc;cv.height=g.Hc;const x=cv.getContext("2d"),acc=meta.accent||C.red;
+    x.fillStyle=C.bg;x.fillRect(0,0,g.Wc,g.Hc);
+    x.strokeStyle=acc;x.lineWidth=10;x.strokeRect(30,30,g.Wc-60,g.Hc-60);x.lineWidth=3;x.strokeRect(50,50,g.Wc-100,g.Hc-100);
+    // 頁首：上方一行小字是索引（網站｜第幾籤｜人名），大標是區塊名稱，有適用主題就加一行
+    const fit=(t,w,size,maxW,min)=>{let z=size;x.font=`${w} ${z}px ${FONT}`;while(z>min&&x.measureText(t).width>maxW){z-=2;x.font=`${w} ${z}px ${FONT}`;}return z;};
+    if(slide){
+      x.textAlign="left";x.fillStyle=C.mut;if(meta.index){fit(meta.index,700,32,g.W,20);x.fillText(meta.index,g.L,112,g.W);}
+      x.fillStyle=acc;const tz=fit(meta.big,900,68,meta.theme?g.W*.62:g.W,36);x.fillText(meta.big,g.L,194,g.W);
+      if(meta.theme){const tw=x.measureText(meta.big).width;x.fillStyle=C.ink;fit(meta.theme,700,32,g.W-tw-40,20);x.fillText(meta.theme,g.L+tw+40,190,g.W-tw-40);}
+      x.strokeStyle=acc;x.lineWidth=3;x.beginPath();x.moveTo(g.L,222);x.lineTo(g.L+g.W,222);x.stroke();
+    }else{
+      x.textAlign="center";x.fillStyle=C.mut;if(meta.index){fit(meta.index,700,28,860,18);x.fillText(meta.index,540,110,860);}
+      x.fillStyle=acc;fit(meta.big,900,single?76:64,860,34);x.fillText(meta.big,540,single?196:188,860);
+      let ly=single?236:226;
+      if(meta.theme){x.fillStyle=C.ink;fit(meta.theme,700,30,860,18);x.fillText(meta.theme,540,single?244:234,860);ly+=26;}
+      x.strokeStyle=acc;x.lineWidth=2;x.beginPath();x.moveTo(110,ly);x.lineTo(970,ly);x.stroke();
+    }
+    const gap=Math.round(f*.9);
+    const total=parts.reduce((t,p,k)=>t+(k?gap:0)+p.lines.reduce((a,l)=>a+l.h,0),0);
+    const center=parts.length===1&&parts[0].lines.every(l=>l.k==="v"||l.k==="head"||l.align==="center");
+    let y=g.top+Math.max(0,(g.bot-g.top-total)*(center?.5:.25));
+    parts.forEach((p,k)=>{if(k)y+=gap;
+      p.lines.forEach(l=>{
+        if(l.k==="sp"){}
+        else if(l.k==="head"){x.textAlign="left";x.fillStyle=acc;x.font=`900 ${l.fs}px ${FONT}`;x.fillText("◆ "+l.text,g.L,y+l.fs*1.15);
+          const hw=x.measureText("◆ "+l.text).width;x.globalAlpha=.35;x.strokeStyle=acc;x.lineWidth=2;x.beginPath();x.moveTo(g.L+hw+l.fs*.5,y+l.fs*.78);x.lineTo(g.L+g.W,y+l.fs*.78);x.stroke();x.globalAlpha=1;}
+        else if(l.k==="v"){x.textAlign="center";x.fillStyle=C.ink;x.font=`700 ${l.fs}px ${FONT}`;const n=l.lines.length,cw=l.fs*1.6,cx0=g.L+g.W/2;
+          l.lines.forEach((ln,ci)=>{const cx=cx0+((n-1)/2-ci)*cw;[...ln].forEach((c,j)=>x.fillText(c,cx,y+l.fs+j*l.fs*1.12));});}
+        else if(l.k==="q"){x.fillStyle=acc;x.fillRect(g.L,y+l.fs*.2,8,l.h*.9);x.textAlign="left";x.fillStyle=C.ink;x.font=`${l.w} ${l.fs}px ${FONT}`;x.fillText(l.text,g.L+l.ind,y+l.fs*1.1);}
+        else{x.fillStyle=l.c;x.font=`${l.w} ${l.fs}px ${FONT}`;x.textAlign=l.align;const ax=l.align==="center"?g.L+g.W/2:l.align==="right"?g.L+g.W:g.L;x.fillText(l.text,ax,y+l.fs*1.1);}
+        y+=l.h;});
+    });
+    x.fillStyle=C.mut;x.font=`700 ${slide?26:24}px ${FONT}`;x.textAlign="center";
+    if(slide){x.fillText(meta.copy||"",g.Wc/2,1008,g.Wc-300);if(pn>1){x.textAlign="right";x.fillText(`${pi} / ${pn}`,g.L+g.W,1008);}}
+    else{x.fillText(meta.copy||"",540,1010,860);if(pn>1){x.textAlign="right";x.fillText(`${pi}/${pn}`,1000,1010);}}
+    return new Promise(r=>cv.toBlob(r,"image/png"));
+  }
+
+  /* --- 產生與儲存 --- */
+  let PV=[];
+  const coarse=()=>matchMedia("(pointer:coarse)").matches;
+  // 區塊所在的大框（如作文錦囊）與適用主題
+  const boxOf=b=>{const box=b.closest(".essay,.box");if(!box)return {};
+    const h=box.querySelector(":scope > .oracle-h,:scope > .box-h"),t=[...box.querySelectorAll(".essay-t,.sub-t")].find(e=>/適用主題/.test(e.textContent));
+    const ht=h?h.textContent.replace(/\s+/g,"").trim():"";
+    return {box:box!==b&&ht&&ht!==(b.dataset.kname||"").replace(/\s+/g,"")?ht:"",theme:t?t.textContent.replace(/適用主題/,"").trim():""};};
+  async function make(blks){
+    blks=blks.filter(Boolean);if(!blks.length)return;
+    const slide=root.classList.contains("eye");
+    const b0=blks[0],pg=b0.dataset.kkind==="page"?(S.pages||[])[+b0.dataset.kpage]:null,slipK=b0.dataset.kkind==="slip";
+    const base=Object.assign({copy:"Copyright © 2026 LEE HUI-YUN"},slipK&&S.slipMeta?S.slipMeta():{},pg&&pg.meta?pg.meta(b0):{});
+    let secs=blks.map(b=>Object.assign({name:b.dataset.kname||"內容",items:extract(b)},boxOf(b))).filter(s=>s.items.length);
+    if(!secs.length)return;
+    if(!base.title)base.title=secs[0].name;
+    // 去掉與區塊名稱、人名重複的字
+    secs.forEach(sc=>{sc.items=sc.items.filter((it,k)=>!(it.t==="p"&&(it.text===sc.name||(slipK&&it.text===base.title&&k<2))));});
+    try{await Promise.all(["400","700","900"].map(w=>document.fonts.load(`${w} 40px "Noto Serif TC"`,JSON.stringify(secs)+JSON.stringify(base)+"（續）◆／｜0123456789")));}catch(e){}
+    const x=document.createElement("canvas").getContext("2d"),acc=base.accent||C.red;
+    // 每張 1～3 個區塊：在「還讀得清楚」的字級下放得進去，才合併到同一張
+    const fits=grp=>{const g=geo(slide,grp.length===1),fMin=g.W/(slide?38:28);return paginate(x,grp,g,fMin,acc).length===1;};
+    const groups=[];let cur=[];
+    secs.forEach(sc=>{if(cur.length&&cur.length<3&&fits(cur.concat([sc])))cur.push(sc);else{if(cur.length)groups.push(cur);cur=[sc];}});
+    if(cur.length)groups.push(cur);
+    PV.forEach(p=>URL.revokeObjectURL(p.url));PV=[];
+    const n=groups.length;
+    for(let k=0;k<n;k++){
+      const grp=groups[k],single=grp.length===1,g=geo(slide,single),f=g.W/g.N,nm=grp.map(s=>s.name);
+      const box=grp.every(s=>s.box)?grp[0].box:"",th=grp.every(s=>s.theme)?grp[0].theme:"";
+      const meta=Object.assign({},base,{big:(box?box+"｜":"")+nm.join("・"),theme:th?"適用主題："+th:""});
+      meta.index=[slipK?"":meta.sub,meta.title!==meta.big?meta.title:""].filter(Boolean).join("｜");
+      // 單張放不下就縮小字級，不拆到下一張
+      let ff=f,pages=paginate(x,grp,g,ff,acc);
+      while(pages.length>1&&ff>4){ff*=.94;pages=paginate(x,grp,g,ff,acc);}
+      const blob=await drawPage(pages[0],meta,g,ff,slide,k+1,n,single);
+      PV.push({blob,names:nm.join("＋"),url:URL.createObjectURL(blob),fn:`${meta.file||"截圖"}_${nm.join("＋")}${slide?"_投影片":""}.png`.replace(/[\\/:*?"<>|\s]/g,"")});
+    }
+    byId("kpvsTitle").textContent=(slide?"16:9 教學投影片":"1:1 圖片")+(n>1?`・共 ${n} 張`:"");
+    byId("kpvsTip").textContent=(coarse()?"長按圖片，就能直接存進手機相簿。":"按「下載」存檔，或在圖片上按右鍵另存。")+(n>1?"　依內容長短，每張放 1～3 個區塊。":"");
+    const lab=coarse()?"存到手機":"下載";
+    byId("kpvsList").innerHTML=PV.map((p,k)=>`<figure class="${slide?"wide":""}"><img src="${p.url}" alt="${p.names}"><figcaption><span>${n>1?`${k+1}/${n}　`:""}${p.names}</span><button type="button" data-k="${k}">${lab}</button></figcaption></figure>`).join("");
+    byId("kpvsAll").hidden=PV.length<2;byId("kpvsAll").textContent=coarse()?`全部 ${PV.length} 張存到手機`:`全部 ${PV.length} 張下載`;
+    byId("kpvMsg").textContent="";byId("kpvs").hidden=false;byId("kpvs").scrollTop=0;
+  }
+  let DLP=null;
+  const getDL=()=>DLP||(DLP=(async()=>{try{return window.claude&&typeof window.claude.use==="function"?await window.claude.use("downloads"):null;}catch(e){return null;}})());
+  async function save(list){
+    const msg=byId("kpvMsg");
+    if(coarse()&&navigator.canShare){ // 手機：系統分享面板，一次全部存進相簿
+      try{const files=list.map(p=>new File([p.blob],p.fn,{type:"image/png"}));
+        if(navigator.canShare({files})){await navigator.share({files});msg.textContent="選「儲存影像」就會存進相簿。";return;}}
+      catch(e){if(e&&e.name==="AbortError"){msg.textContent="已取消。";return;}}
+    }
+    const dl=await getDL();
+    if(!dl){msg.textContent="這裡無法直接下載，請長按或右鍵圖片儲存。";return;}
+    for(const p of list){
+      try{await dl.save({filename:p.fn,data:p.blob});msg.textContent="已送出下載。";}
+      catch(e){msg.textContent=e&&e.code==="declined"?"已取消下載。":e&&e.code==="rate_limited"?"下載視窗已開啟，請稍候再試。":"下載失敗，請長按或右鍵圖片儲存。";return;}
+    }
+  }
+  byId("kpvsList").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)save([PV[+b.dataset.k]]);});
+  byId("kpvsAll").onclick=()=>save(PV);
+  const closePv=()=>{byId("kpvs").hidden=true;};
+  byId("kpvsClose").onclick=closePv;byId("kpvsX").onclick=closePv;
+  document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(!byId("kpvs").hidden)closePv();else if(picked().length)S.reset();});
+  S.make=make;S.extract=extract;S._pg=paginate;S._geo=geo;
+})();
+
+/* ===== 共用：擁有者判定、大字護眼、上一籤／下一籤、閱讀頁、知識頁 ===== */
+(function(){
+  const K=window.KIT||(window.KIT={}), root=document.documentElement, byId=id=>document.getElementById(id);
+  const lsSet=(k,v)=>{try{localStorage.setItem(k,v);}catch(e){}};
+  const typing=ev=>/INPUT|TEXTAREA|SELECT/.test(ev.target.tagName||"");
+  const dialogOpen=()=>[...document.querySelectorAll("#kpvs,.pvs,.pv,.whodlg")].some(d=>!d.hidden);
+
+  /* --- 模式切換（只有擁有者看得到）：學生＝一般；教師＝大字護眼＋截圖；課程＝大字護眼、不顯示選取與截圖 --- */
+  const MODES=[["student","學生","一般字體與配色"],["teacher","教師","大字護眼，可選取與截圖"],["class","課程","大字護眼，隱藏選取與截圖，方便全螢幕上課"]];
+  const eb=document.createElement("div");
+  eb.className="eyebtn";eb.setAttribute("role","group");eb.setAttribute("aria-label","顯示模式");
+  eb.innerHTML=MODES.map(([k,t,d])=>`<button type="button" data-mode="${k}" title="${d}">${t}</button>`).join("");
+  document.body.appendChild(eb);
+  const curMode=()=>root.classList.contains("lecture")?"class":root.classList.contains("eye")?"teacher":"student";
+  const syncEye=()=>{const m=curMode();eb.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===m)));};
+  const setMode=m=>{root.classList.toggle("eye",m!=="student");root.classList.toggle("lecture",m==="class");lsSet("kit-mode",m);lsSet("kit-eye",m!=="student"?"1":"0");
+    if(m==="class"&&K.shot&&K.shot.reset)K.shot.reset();syncEye();};
+  // 切換時停在原本閱讀的位置：記下畫面上方的元素，切換後把它捲回同一高度
+  function anchor(){
+    for(const y of [Math.min(140,innerHeight*.25),innerHeight*.4,innerHeight*.6]){
+      let el=document.elementFromPoint(innerWidth/2,y);
+      while(el&&el!==document.body){const p=getComputedStyle(el).position;if(p==="fixed"||p==="sticky"){el=null;break;}if(el.getBoundingClientRect().height<innerHeight*1.5)break;el=el.parentElement;}
+      if(el&&el!==document.body&&el!==root)return {el,top:el.getBoundingClientRect().top};
+    }
+    return null;
+  }
+  eb.addEventListener("click",ev=>{
+    const btn=ev.target.closest("button[data-mode]");if(!btn||btn.dataset.mode===curMode())return;
+    const a=anchor();setMode(btn.dataset.mode);
+    if(a&&a.el.isConnected){const d=a.el.getBoundingClientRect().top-a.top;window.scrollTo({top:window.scrollY+d,behavior:"instant"});}
+  });
+  syncEye();
+
+  /* --- 擁有者判定（護眼與截圖只給擁有者） --- */
+  K.owner=false;
+  (async()=>{
+    let u=null;try{u=window.claude&&typeof window.claude.use==="function"?await window.claude.use("user"):null;}catch(e){}
+    try{K.owner=u?!!(await u.isOwner()):false;}catch(e){K.owner=false;}
+    document.body.classList.toggle("kit-owner",K.owner);
+    if(!K.owner){root.classList.remove("eye","lecture");syncEye();}
+    if(K.shot&&K.shot.update)K.shot.update();
+  })();
+
+  /* --- 左右滑動換籤（手機） --- */
+  function addSwipe(el,go,ok){
+    if(!el)return;let sx=0,sy=0,st=0,on=false;
+    el.addEventListener("touchstart",e=>{if(e.touches.length!==1){on=false;return;}on=true;sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();},{passive:true});
+    el.addEventListener("touchend",e=>{if(!on)return;on=false;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+      if(Date.now()-st<700&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6&&(!ok||ok()))go(dx<0?1:-1);},{passive:true});
+  }
+
+  /* --- 閱讀頁：籤紙打開後，籤筒／星盤收起來 --- */
+  const R=K.reading;
+  if(R){
+    const st=document.createElement("style");
+    st.textContent=R.hide.map(s=>"body.kit-reading "+s).join(",")+"{display:none!important}";
+    document.head.appendChild(st);
+    const slip=byId(R.slip),back=document.createElement("button");
+    back.type="button";back.className="kback";back.textContent=R.backText||"‹ 回到籤筒";
+    slip.parentNode.insertBefore(back,slip);
+    K.enterReading=()=>document.body.classList.add("kit-reading");
+    K.exitReading=()=>document.body.classList.remove("kit-reading");
+    back.addEventListener("click",()=>{
+      K.exitReading();slip.classList.remove("show");const ag=byId(R.again);if(ag)ag.classList.remove("show");
+      if(K.navRender)K.navRender();if(R.onHome)R.onHome();if(K.shot&&K.shot.reset)K.shot.reset();
+      window.scrollTo({top:0,behavior:"instant"});
+    });
+    document.addEventListener("click",e=>{if(e.target.closest(R.triggers))K.exitReading();},true);
+  }
+
+  /* --- 上一籤／下一籤 --- */
+  if(K.nav){
+    const N=K.nav, slip=byId(N.slip);
+    const mk=top=>{const n=document.createElement("nav");n.className="qnav2"+(top?" top":"");n.hidden=true;n.setAttribute("aria-label","切換上一籤、下一籤");
+      n.innerHTML='<button type="button" data-d="-1">‹ 上一籤</button><span></span><button type="button" data-d="1">下一籤 ›</button>';
+      n.addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(b)go(+b.dataset.d);});return n;};
+    const topNav=mk(true),botNav=mk(false),hint=document.createElement("p");
+    hint.className="qnav2-hint";hint.hidden=true;hint.textContent="手機可左右滑動籤紙換籤；電腦可按鍵盤 ← →";
+    slip.parentNode.insertBefore(topNav,slip);slip.parentNode.insertBefore(botNav,slip.nextSibling);botNav.after(hint);
+    function render(){
+      const i=N.cur(),n=N.count(),on=i!=null&&i>=0&&slip.classList.contains("show");
+      [topNav,botNav].forEach(el=>{el.hidden=!on;if(!on)return;
+        el.querySelector("span").innerHTML=N.label(i,n);
+        el.querySelector('[data-d="-1"]').disabled=i<=0;el.querySelector('[data-d="1"]').disabled=i>=n-1;});
+      hint.hidden=!on;
+    }
+    function go(d){if(N.busy&&N.busy())return;const i=N.cur();if(i==null||i<0)return;const j=i+d;if(j<0||j>=N.count())return;N.show(j);}
+    K.navRender=render;
+    document.addEventListener("keydown",ev=>{
+      if(!slip.classList.contains("show")||typing(ev)||dialogOpen()||(N.visible&&!N.visible()))return;
+      if(ev.key==="ArrowLeft"){ev.preventDefault();go(-1);}else if(ev.key==="ArrowRight"){ev.preventDefault();go(1);}
+    });
+    addSwipe(slip,go,N.visible);
+    render();
+  }
+  if(K.swipe) addSwipe(byId(K.swipe.el),K.swipe.go,K.swipe.ok);
+
+  /* --- 每次換籤後 --- */
+  K.afterShow=()=>{if(K.enterReading)K.enterReading();if(K.navRender)K.navRender();if(K.shot&&K.shot.reset){K.shot.reset();K.shot.retag();}};
+
+  /* --- 相關知識頁 --- */
+  K.kbucket=(label,title)=>{
+    const s=(label||"")+"｜"+(title||"");
+    if(/腦|醫|神經|生理|睡眠/.test(s))return "腦科學與醫學";
+    if(/經濟|決策|統計|賽局|傳播/.test(label||""))return "行為經濟與決策";
+    if(/認知|記憶|錯覺|偏誤|謬誤|遺忘|練習|測驗|注意|學習|思考|反芻/.test(s))return "認知心理學";
+    if(/社會|從眾|互惠|服從|旁觀|刻板|團體|群體|同儕|比較|權力|印象|歸因/.test(s))return "社會心理學";
+    if(/心理|情緒|動機|依附|教養|韌性|自我|人格|幸福|焦慮|壓力|感恩|悲傷|心流/.test(s))return "心理學";
+    return "科普與自然知識";
+  };
+  const CAT_ORDER=["心理學","認知心理學","社會心理學","腦科學與醫學","行為經濟與決策","科普與自然知識"];
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  K.knowRender=(host,items,open,intro)=>{
+    const cats=CAT_ORDER.filter(c=>items.some(i=>i.cat===c));
+    host.innerHTML=`<div class="kpage-head"><h2>相關知識</h2><p>${intro||"把各支籤裡的心理學、認知科學與科普知識集中在這裡，點籤名可回到那支籤。"}</p></div>
+      <div class="kfilter" role="group" aria-label="知識分類">${["全部",...cats].map((c,k)=>`<button type="button" data-c="${c}" aria-pressed="${k?"false":"true"}">${c}<small>${c==="全部"?items.length:items.filter(i=>i.cat===c).length}</small></button>`).join("")}</div>
+      <div class="klist">${cats.map(c=>`<section class="kgroup" data-c="${c}"><h3 class="kgroup-h">${c}</h3>${items.filter(i=>i.cat===c).map(i=>`<article class="kcard"><h3>${esc(i.title)}</h3><p class="ktag">${c}${i.label&&i.label!==c?"・"+esc(i.label):""}</p><p>${esc(i.text)}</p><div class="krefs">${i.refs.map(r=>`<button type="button" data-i="${r.i}">${esc(r.label)}</button>`).join("")}</div></article>`).join("")}</section>`).join("")}</div>`;
+    host.querySelector(".kfilter").addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;const c=b.dataset.c;
+      host.querySelectorAll(".kfilter button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+      host.querySelectorAll(".kgroup").forEach(g=>g.hidden=c!=="全部"&&g.dataset.c!==c);});
+    host.addEventListener("click",e=>{const b=e.target.closest(".krefs button[data-i]");if(b)open(+b.dataset.i);});
+  };
+  K.esc=esc;
+  if(K.shot&&K.shot.retag)K.shot.retag();
+})();
+
+{const _s=show;show=function(i){_s(i);kitWrapE();KIT.afterShow();};}
+/* 回目情節 */
+function kcn(s){const d={一:1,二:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9};if(s.startsWith("一百"))return 100+(s.length>2?kcn(s.slice(2).replace(/^零/,"")):0);const i=s.indexOf("十");if(i<0)return d[s]||0;return (i?d[s[0]]:1)*10+(s[i+1]?d[s[i+1]]:0);}
+function kch(src){const m=/第([一二三四五六七八九十百零]+)回/.exec(src||"");return m?{n:kcn(m[1]),s:m[1]}:null;}
+(function(){
+  const E=KIT.esc,items=[];
+  const add=(src,o)=>{const c=kch(src);if(c)items.push(Object.assign({ch:c.n,chs:c.s},o));};
+  Object.keys(EXTRA).forEach(n=>{const x=EXTRA[n];
+    if(x.q){const sc=QSC[n];add(x.q[1],{ord:1,type:"經典對話",who:n,html:`<p class="kq">「${E(x.q[0])}」</p><p class="kmeta">${E(x.q[1])}</p>${sc?`<p><span class="kl">情境</span>　${E(sc[1])}</p><p><span class="kl">暗喻與潛台詞</span>　${E(sc[2])}</p>`:""}`});}
+    if(x.w)add(x.w[2],{ord:2,type:"作品",who:n,title:`〈${x.w[0]}〉`,html:x.w[1].map(l=>`<p>${E(l)}</p>`).join("")+`<p class="kmeta">${E(x.w[2])}</p>`});
+    if(x.a)add(x.a[1],{ord:3,type:"外貌描寫",who:n,html:`<p>${E(x.a[0])}</p><p class="kmeta">${E(x.a[1])}</p>`});
+  });
+  Object.keys(OBJ).forEach(n=>{const o=OBJ[n];add(o[1],{ord:0,type:"關鍵情節",who:n,title:o[0],html:(o[4]?o[4].map(l=>`<p class="kq">${E(l)}</p>`).join(""):"")+`<p><span class="kl">情節</span>　${E(o[2])}</p><p><span class="kl">象徵</span>　${E(o[3])}</p>`});});
+  QIAN.forEach(q=>{
+    if(q.b==="神")add(q.jsrc,{ord:4,type:q.jl,who:q.n,html:q.j?`<p class="kq">${q.j.map(E).join("，")}</p>`:`<p>${E(q.ot)}</p>`});
+    else if(q.j)add("第五回",{ord:4,type:(q.jt||"正冊")+"判詞",who:q.n,html:`<p class="kq">${q.j.map(E).join("，")}</p><p><span class="kl">冊頁畫意</span>　${E(q.pic)}</p>${q.jn?`<p class="kmeta">${E(q.jn)}</p>`:""}`});});
+  HUA.forEach(h=>add("第六十三回",{ord:5,type:"占花名",who:h.who,title:`${h.f}・${h.t}`,html:`<p class="kq">「${E(h.v)}」</p><p class="kmeta">${E(h.src)}</p><p><span class="kl">寓意</span>　${E(h.mean)}</p>`}));
+  items.sort((a,b)=>a.ch-b.ch||a.ord-b.ord);
+  const chs=[...new Map(items.map(i=>[i.ch,i.chs])).entries()];
+  const card=i=>`<article class="kcard"><h3>${E(i.title||i.who)}</h3><p class="ktag">${E(i.type)}${i.title?"・"+E(i.who):""}</p>${i.html}${IDX[i.who]!=null?`<div class="krefs"><button type="button" data-i="${IDX[i.who]}">看${E(i.who)}的靈籤</button></div>`:""}</article>`;
+  $("huiPage").innerHTML=`<div class="kpage-head"><h2>回目情節</h2><p>依回目順序，把書中的關鍵情節、經典對話、作品與判詞抽出來。一回一回讀下去，就能串起全書。</p></div>
+    <div class="kjump"><select id="huiJump" aria-label="跳到回目"><option value="">跳到第幾回……（共 ${chs.length} 回）</option>${chs.map(([n,s])=>`<option value="${n}">第${s}回${HUI[s]?"　"+HUI[s]:""}</option>`).join("")}</select></div>
+    ${chs.map(([n,s])=>`<section class="kchap" id="kch-${n}"><h3>第${s}回${HUI[s]?`<small>${E(HUI[s])}</small>`:""}</h3>${items.filter(i=>i.ch===n).map(card).join("")}</section>`).join("")}`;
+  $("huiJump").onchange=e=>{const v=e.target.value;if(v)$("kch-"+v).scrollIntoView({behavior:"smooth",block:"start"});};
+  $("huiPage").addEventListener("click",e=>{const b=e.target.closest(".krefs button[data-i]");if(b)kOpen(+b.dataset.i);});
+  KIT.knowRender($("knowPage"),QIAN.map((q,i)=>q.psy?{cat:KIT.kbucket("心理學",q.psy[0]),title:q.psy[0],text:q.psy[1],refs:[{label:`${qLabel(i)}　${q.n}`,i}]}:null).filter(Boolean),kOpen,
+    "把每支籤的「心理學補給」集中在這裡，依主題分類；點籤名可回到那支籤。");
+})();
+</script>
+</body>
+</html>
+
+</body></html>
